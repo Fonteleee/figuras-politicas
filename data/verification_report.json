@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-10T16:23:18.792Z",
+  "generatedAt": "2026-12-20T14:09:42.429Z",
   "ceapYear": 2025,
   "sources": {
     "camara": "https://dadosabertos.camara.leg.br/api/v2",
@@ -111,11 +111,9 @@
     {
       "id": "cand-alexandre-ramagem",
       "name": "Alexandre Ramagem",
-      "positionInData": "Deputado Federal",
-      "status": "VERIFICADO",
-      "house": "camara",
-      "officialName": "Delegado Ramagem",
-      "officialId": 220619,
+      "positionInData": "Sem mandato eletivo",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais).",
       "changes": [
         {
           "field": "position",
@@ -127,26 +125,14 @@
           "from": "img/placeholder-person.svg",
           "to": "img/candidates/cand-alexandre-ramagem.jpg"
         }
-      ],
-      "situacao": "Vacância",
-      "condicaoEleitoral": "Titular",
-      "note": "Situação oficial atual: Vacância — cargo exibido pode estar desatualizado. CEAP com despesas em apenas 11 meses de 2025 (licença/suplência).",
-      "photo": "oficial",
-      "ceap": {
-        "year": 2025,
-        "totalYear": 390856.62,
-        "notas": 324,
-        "mesesComDespesa": 11,
-        "monthlyAvg": 32571.39,
-        "tetoMensalUF": 41553.77
-      }
+      ]
     },
     {
       "id": "cand-alexandre-silveira",
       "name": "Alexandre Silveira",
-      "positionInData": "Senador",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Sem mandato eletivo",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-alice-portugal",
@@ -162,10 +148,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 522461.02,
-        "notas": 284,
+        "totalYear": 521402.43,
+        "notas": 285,
         "mesesComDespesa": 12,
-        "monthlyAvg": 43538.42,
+        "monthlyAvg": 43450.2,
         "tetoMensalUF": 44804.65
       }
     },
@@ -179,9 +165,9 @@
     {
       "id": "cand-amanda-vettorazzo",
       "name": "Amanda Vettorazzo",
-      "positionInData": "Deputada Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Vereadora",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-amom-mandel",
@@ -239,9 +225,9 @@
     {
       "id": "cand-anderson-ferreira",
       "name": "Anderson Ferreira",
-      "positionInData": "Senador",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Vereador",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-andre-fernandes",
@@ -257,10 +243,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 436647.58,
-        "notas": 285,
+        "totalYear": 432892.4,
+        "notas": 288,
         "mesesComDespesa": 12,
-        "monthlyAvg": 36387.3,
+        "monthlyAvg": 36074.37,
         "tetoMensalUF": 48245.57
       }
     },
@@ -295,9 +281,9 @@
     {
       "id": "cand-antidio-lunelli",
       "name": "Antídio Lunelli",
-      "positionInData": "Deputado Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Deputado Estadual",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-antonio-reguffe",
@@ -326,10 +312,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 343212.5,
-        "notas": 505,
+        "totalYear": 338966.63,
+        "notas": 510,
         "mesesComDespesa": 12,
-        "monthlyAvg": 28601.04,
+        "monthlyAvg": 28247.22,
         "tetoMensalUF": 46669.7
       }
     },
@@ -347,10 +333,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 373470.31,
-        "notas": 261,
+        "totalYear": 372768.52,
+        "notas": 265,
         "mesesComDespesa": 12,
-        "monthlyAvg": 31122.53,
+        "monthlyAvg": 31064.04,
         "tetoMensalUF": 46737.9
       }
     },
@@ -396,10 +382,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 498640.06,
-        "notas": 382,
+        "totalYear": 493889.1,
+        "notas": 387,
         "mesesComDespesa": 12,
-        "monthlyAvg": 41553.34,
+        "monthlyAvg": 41157.42,
         "tetoMensalUF": 41553.77
       }
     },
@@ -428,10 +414,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 522223.19,
-        "notas": 812,
+        "totalYear": 522176.47,
+        "notas": 813,
         "mesesComDespesa": 12,
-        "monthlyAvg": 43518.6,
+        "monthlyAvg": 43514.71,
         "tetoMensalUF": 44665.66
       }
     },
@@ -465,7 +451,7 @@
     {
       "id": "cand-bruno-engler",
       "name": "Bruno Engler",
-      "positionInData": "Governador",
+      "positionInData": "Deputado Estadual",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
@@ -507,10 +493,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 580022.32,
-        "notas": 301,
+        "totalYear": 577454.55,
+        "notas": 304,
         "mesesComDespesa": 12,
-        "monthlyAvg": 48335.19,
+        "monthlyAvg": 48121.21,
         "tetoMensalUF": 49363.92
       }
     },
@@ -524,12 +510,18 @@
     {
       "id": "cand-carla-zambelli",
       "name": "Carla Zambelli",
-      "positionInData": "Deputada Federal",
+      "positionInData": "Sem mandato eletivo",
       "status": "VERIFICADO",
       "house": "camara",
       "officialName": "Carla Zambelli",
       "officialId": 204507,
-      "changes": [],
+      "changes": [
+        {
+          "field": "position",
+          "from": "Sem mandato eletivo",
+          "to": "Deputado Federal"
+        }
+      ],
       "situacao": "Vacância",
       "condicaoEleitoral": "Titular",
       "note": "Situação oficial atual: Vacância — cargo exibido pode estar desatualizado. CEAP com despesas em apenas 7 meses de 2025 (licença/suplência).",
@@ -619,29 +611,35 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 545896.96,
-        "notas": 955,
+        "totalYear": 543935.83,
+        "notas": 957,
         "mesesComDespesa": 12,
-        "monthlyAvg": 45491.41,
+        "monthlyAvg": 45327.99,
         "tetoMensalUF": 42837.33
       }
     },
     {
       "id": "cand-carmelo-neto",
       "name": "Carmelo Neto",
-      "positionInData": "Deputado Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Deputado Estadual",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-carmen-zanotto",
       "name": "Carmen Zanotto",
-      "positionInData": "Deputada Federal",
+      "positionInData": "Sem mandato eletivo",
       "status": "VERIFICADO",
       "house": "camara",
       "officialName": "Carmen Zanotto",
       "officialId": 164360,
-      "changes": [],
+      "changes": [
+        {
+          "field": "position",
+          "from": "Sem mandato eletivo",
+          "to": "Deputado Federal"
+        }
+      ],
       "situacao": "Vacância",
       "condicaoEleitoral": "Titular",
       "note": "Situação oficial atual: Vacância — cargo exibido pode estar desatualizado.",
@@ -669,10 +667,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 528913.49,
-        "notas": 865,
+        "totalYear": 527914.72,
+        "notas": 867,
         "mesesComDespesa": 12,
-        "monthlyAvg": 44076.12,
+        "monthlyAvg": 43992.89,
         "tetoMensalUF": 44665.66
       }
     },
@@ -691,7 +689,7 @@
       "ceap": {
         "year": 2025,
         "totalYear": 370221.1,
-        "notas": 502,
+        "notas": 503,
         "mesesComDespesa": 12,
         "monthlyAvg": 30851.76,
         "tetoMensalUF": 45671.58
@@ -732,10 +730,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 589702.81,
-        "notas": 252,
+        "totalYear": 586959.72,
+        "notas": 257,
         "mesesComDespesa": 12,
-        "monthlyAvg": 49141.9,
+        "monthlyAvg": 48913.31,
         "tetoMensalUF": 48245.57
       }
     },
@@ -753,10 +751,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 316900.37,
-        "notas": 827,
+        "totalYear": 311133.61,
+        "notas": 832,
         "mesesComDespesa": 12,
-        "monthlyAvg": 26408.36,
+        "monthlyAvg": 25927.8,
         "tetoMensalUF": 42837.33
       }
     },
@@ -795,7 +793,7 @@
     {
       "id": "cand-ciro-gomes",
       "name": "Ciro Gomes",
-      "positionInData": "Governador",
+      "positionInData": "Candidato a Governador em 2026",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
@@ -829,7 +827,7 @@
     {
       "id": "cand-claudio-castro",
       "name": "Cláudio Castro",
-      "positionInData": "Ex-Governador",
+      "positionInData": "Governador",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
@@ -847,14 +845,14 @@
     {
       "id": "cand-comandante-nadia",
       "name": "Comandante Nádia",
-      "positionInData": "Deputada Estadual",
+      "positionInData": "Vereadora",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-cristina-graeml",
       "name": "Cristina Graeml",
-      "positionInData": "Deputada Federal",
+      "positionInData": "Candidata a Senadora em 2026",
       "status": "NAO_ENCONTRADO_NA_CASA",
       "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
     },
@@ -906,14 +904,14 @@
     {
       "id": "cand-dani-portela",
       "name": "Dani Portela",
-      "positionInData": "Deputada Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Deputada Estadual",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-daniel-coelho",
       "name": "Daniel Coelho",
-      "positionInData": "Deputado Federal",
+      "positionInData": "Candidato a Deputado Federal em 2026",
       "status": "NAO_ENCONTRADO_NA_CASA",
       "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
     },
@@ -931,24 +929,24 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 564905.98,
-        "notas": 659,
+        "totalYear": 564059.73,
+        "notas": 662,
         "mesesComDespesa": 12,
-        "monthlyAvg": 47075.5,
+        "monthlyAvg": 47004.98,
         "tetoMensalUF": 45671.58
       }
     },
     {
       "id": "cand-danilo-cabral",
       "name": "Danilo Cabral",
-      "positionInData": "Deputado Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Sem mandato eletivo",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-david-almeida",
       "name": "David Almeida",
-      "positionInData": "Governador",
+      "positionInData": "Candidato a Governador em 2026",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
@@ -973,17 +971,17 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 271854.72,
-        "notas": 170,
+        "totalYear": 271821.85,
+        "notas": 171,
         "mesesComDespesa": 12,
-        "monthlyAvg": 22654.56,
+        "monthlyAvg": 22651.82,
         "tetoMensalUF": 48021.25
       }
     },
     {
       "id": "cand-deltan-dallagnol",
       "name": "Deltan Dallagnol",
-      "positionInData": "Deputado Federal",
+      "positionInData": "Candidato a Senador em 2026",
       "status": "VERIFICADO",
       "house": "camara",
       "officialName": "Deltan Dallagnol",
@@ -1033,10 +1031,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 470199.9,
-        "notas": 413,
+        "totalYear": 469548.74,
+        "notas": 416,
         "mesesComDespesa": 12,
-        "monthlyAvg": 39183.33,
+        "monthlyAvg": 39129.06,
         "tetoMensalUF": 41886.51
       }
     },
@@ -1071,26 +1069,32 @@
     {
       "id": "cand-edmilson-rodrigues",
       "name": "Edmilson Rodrigues",
-      "positionInData": "Deputado Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Sem mandato eletivo",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-eduarda-campopiano",
       "name": "Eduarda Campopiano",
-      "positionInData": "Pré-candidata a Deputada Estadual",
+      "positionInData": "Vereadora",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-eduardo-bolsonaro",
       "name": "Eduardo Bolsonaro",
-      "positionInData": "Deputado Federal",
+      "positionInData": "Sem mandato eletivo",
       "status": "VERIFICADO",
       "house": "camara",
       "officialName": "Eduardo Bolsonaro",
       "officialId": 92346,
-      "changes": [],
+      "changes": [
+        {
+          "field": "position",
+          "from": "Sem mandato eletivo",
+          "to": "Deputado Federal"
+        }
+      ],
       "situacao": "Vacância",
       "condicaoEleitoral": "Titular",
       "note": "Situação oficial atual: Vacância — cargo exibido pode estar desatualizado. CEAP com despesas em apenas 5 meses de 2025 (licença/suplência).",
@@ -1118,9 +1122,19 @@
     {
       "id": "cand-eduardo-girao",
       "name": "Eduardo Girão",
-      "positionInData": "Senador",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Sem mandato eletivo",
+      "status": "VERIFICADO",
+      "house": "senado",
+      "officialName": "Eduardo Girão",
+      "officialId": "5976",
+      "changes": [
+        {
+          "field": "position",
+          "from": "Sem mandato eletivo",
+          "to": "Senador"
+        }
+      ],
+      "photo": "oficial"
     },
     {
       "id": "cand-eduardo-leite",
@@ -1132,7 +1146,7 @@
     {
       "id": "cand-eduardo-paes",
       "name": "Eduardo Paes",
-      "positionInData": "Governador",
+      "positionInData": "Candidato a Governador em 2026",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
@@ -1157,10 +1171,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 472204.7,
-        "notas": 256,
+        "totalYear": 463920.96,
+        "notas": 260,
         "mesesComDespesa": 12,
-        "monthlyAvg": 39350.39,
+        "monthlyAvg": 38660.08,
         "tetoMensalUF": 44804.65
       }
     },
@@ -1178,10 +1192,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 446541.39,
-        "notas": 550,
+        "totalYear": 444871.49,
+        "notas": 551,
         "mesesComDespesa": 12,
-        "monthlyAvg": 37211.78,
+        "monthlyAvg": 37072.62,
         "tetoMensalUF": 42837.33
       }
     },
@@ -1247,8 +1261,9 @@
       "officialName": "Eunício Oliveira",
       "officialId": 74454,
       "changes": [],
-      "situacao": "Exercício",
+      "situacao": "Vacância",
       "condicaoEleitoral": "Titular",
+      "note": "Situação oficial atual: Vacância — cargo exibido pode estar desatualizado. CEAP com despesas em apenas 9 meses de 2025 (licença/suplência).",
       "photo": "oficial",
       "ceap": {
         "year": 2025,
@@ -1257,8 +1272,7 @@
         "mesesComDespesa": 9,
         "monthlyAvg": 32319.19,
         "tetoMensalUF": 48245.57
-      },
-      "note": "CEAP com despesas em apenas 9 meses de 2025 (licença/suplência)."
+      }
     },
     {
       "id": "cand-evandro-leitao",
@@ -1270,9 +1284,9 @@
     {
       "id": "cand-felipe-camozzato",
       "name": "Felipe Camozzato",
-      "positionInData": "Deputado Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Deputado Estadual",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-fernanda-melchionna",
@@ -1288,10 +1302,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 519951.17,
-        "notas": 540,
+        "totalYear": 519464.19,
+        "notas": 542,
         "mesesComDespesa": 12,
-        "monthlyAvg": 43329.26,
+        "monthlyAvg": 43288.68,
         "tetoMensalUF": 46669.7
       }
     },
@@ -1315,17 +1329,17 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 550345.97,
-        "notas": 735,
+        "totalYear": 550289.09,
+        "notas": 736,
         "mesesComDespesa": 12,
-        "monthlyAvg": 45862.16,
+        "monthlyAvg": 45857.42,
         "tetoMensalUF": 48245.57
       }
     },
     {
       "id": "cand-fernando-haddad",
       "name": "Fernando Haddad",
-      "positionInData": "Governador",
+      "positionInData": "Candidato a Governador em 2026",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
@@ -1360,7 +1374,7 @@
     {
       "id": "cand-flavio-bolsonaro",
       "name": "Flávio Bolsonaro",
-      "positionInData": "Presidente da República",
+      "positionInData": "Candidato a Presidente da República em 2026",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
@@ -1388,23 +1402,23 @@
     {
       "id": "cand-fred-rodrigues",
       "name": "Fred Rodrigues",
-      "positionInData": "Deputado Federal",
+      "positionInData": "Candidato a Deputado Federal em 2026",
       "status": "NAO_ENCONTRADO_NA_CASA",
       "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
     },
     {
       "id": "cand-fuad-noman",
       "name": "Fuad Noman",
-      "positionInData": "Prefeito",
+      "positionInData": "Ex-Prefeito (falecido)",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-gabriel-azevedo",
       "name": "Gabriel Azevedo",
-      "positionInData": "Deputado Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Candidato a Governador em 2026",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-gean-loureiro",
@@ -1416,14 +1430,14 @@
     {
       "id": "cand-geraldo-alckmin",
       "name": "Geraldo Alckmin",
-      "positionInData": "Governador",
+      "positionInData": "Vice-Presidente da República",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-gilson-machado",
       "name": "Gilson Machado",
-      "positionInData": "Senador",
+      "positionInData": "Candidato a Deputado Federal em 2026",
       "status": "NAO_ENCONTRADO_NA_CASA",
       "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
     },
@@ -1494,9 +1508,9 @@
     {
       "id": "cand-goura-nataraj",
       "name": "Goura Nataraj",
-      "positionInData": "Deputado Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Deputado Estadual",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-guilherme-boulos",
@@ -1523,7 +1537,7 @@
     {
       "id": "cand-guilherme-kilter",
       "name": "Guilherme Kilter",
-      "positionInData": "Deputado Estadual",
+      "positionInData": "Vereador",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
@@ -1569,7 +1583,7 @@
     {
       "id": "cand-helder-barbalho",
       "name": "Helder Barbalho",
-      "positionInData": "Senador",
+      "positionInData": "Candidato a Senador em 2026",
       "status": "NAO_ENCONTRADO_NA_CASA",
       "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
     },
@@ -1691,14 +1705,14 @@
     {
       "id": "cand-jesse-sangalli",
       "name": "Jessé Sangalli",
-      "positionInData": "Deputado Estadual",
+      "positionInData": "Vereador",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-joao-campos",
       "name": "João Campos",
-      "positionInData": "Governador",
+      "positionInData": "Candidato a Governador em 2026",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
@@ -1711,9 +1725,8 @@
       "officialName": "João Leão",
       "officialId": 74550,
       "changes": [],
-      "situacao": "Licença",
+      "situacao": "Exercício",
       "condicaoEleitoral": "Titular",
-      "note": "Situação oficial atual: Licença — cargo exibido pode estar desatualizado.",
       "photo": "oficial",
       "ceap": {
         "year": 2025,
@@ -1727,7 +1740,7 @@
     {
       "id": "cand-joao-roma",
       "name": "João Roma",
-      "positionInData": "Senador",
+      "positionInData": "Candidato a Senador em 2026",
       "status": "NAO_ENCONTRADO_NA_CASA",
       "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
     },
@@ -1745,10 +1758,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 355786.18,
-        "notas": 341,
+        "totalYear": 355370.62,
+        "notas": 342,
         "mesesComDespesa": 9,
-        "monthlyAvg": 29648.85,
+        "monthlyAvg": 29614.22,
         "tetoMensalUF": 45671.58
       },
       "note": "CEAP com despesas em apenas 9 meses de 2025 (licença/suplência)."
@@ -1796,10 +1809,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 418642.82,
-        "notas": 282,
+        "totalYear": 398771.96,
+        "notas": 293,
         "mesesComDespesa": 12,
-        "monthlyAvg": 34886.9,
+        "monthlyAvg": 33231,
         "tetoMensalUF": 48021.25
       }
     },
@@ -1817,19 +1830,19 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 522438.96,
-        "notas": 492,
+        "totalYear": 520268.6,
+        "notas": 495,
         "mesesComDespesa": 12,
-        "monthlyAvg": 43536.58,
+        "monthlyAvg": 43355.72,
         "tetoMensalUF": 45671.58
       }
     },
     {
       "id": "cand-juliana-brizola",
       "name": "Juliana Brizola",
-      "positionInData": "Deputada Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Candidata a Governadora em 2026",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-junio-amaral",
@@ -1900,24 +1913,24 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 153657.78,
-        "notas": 185,
+        "totalYear": 151751.34,
+        "notas": 189,
         "mesesComDespesa": 12,
-        "monthlyAvg": 12804.82,
+        "monthlyAvg": 12645.95,
         "tetoMensalUF": 42837.33
       }
     },
     {
       "id": "cand-leandro-de-jesus",
       "name": "Leandro de Jesus",
-      "positionInData": "Deputado Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Deputado Estadual",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-leila-do-volei",
       "name": "Leila do Vôlei",
-      "positionInData": "Senadora",
+      "positionInData": "Candidata a Senadora em 2026",
       "status": "NAO_ENCONTRADO_NA_CASA",
       "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
     },
@@ -1927,7 +1940,7 @@
       "positionInData": "Deputado Federal",
       "status": "VERIFICADO",
       "house": "camara",
-      "officialName": "Léo Prates",
+      "officialName": "Leo Prates",
       "officialId": 80815,
       "changes": [
         {
@@ -1936,16 +1949,15 @@
           "to": "REPUBLICANOS"
         }
       ],
-      "situacao": "Licença",
+      "situacao": "Exercício",
       "condicaoEleitoral": "Titular",
-      "note": "Situação oficial atual: Licença — cargo exibido pode estar desatualizado.",
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 552298.55,
-        "notas": 361,
+        "totalYear": 552196.55,
+        "notas": 362,
         "mesesComDespesa": 12,
-        "monthlyAvg": 46024.88,
+        "monthlyAvg": 46016.38,
         "tetoMensalUF": 44804.65
       }
     },
@@ -1994,9 +2006,9 @@
     {
       "id": "cand-lucas-pavanato",
       "name": "Lucas Pavanato",
-      "positionInData": "Deputado Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Vereador",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-luciano-ducci",
@@ -2012,10 +2024,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 538230.4,
-        "notas": 758,
+        "totalYear": 534976.33,
+        "notas": 765,
         "mesesComDespesa": 12,
-        "monthlyAvg": 44852.53,
+        "monthlyAvg": 44581.36,
         "tetoMensalUF": 44665.66
       }
     },
@@ -2081,10 +2093,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 576142.14,
-        "notas": 416,
+        "totalYear": 576646.14,
+        "notas": 420,
         "mesesComDespesa": 12,
-        "monthlyAvg": 48011.85,
+        "monthlyAvg": 48053.85,
         "tetoMensalUF": 48245.57
       }
     },
@@ -2098,14 +2110,14 @@
     {
       "id": "cand-major-vitor-hugo",
       "name": "Major Vitor Hugo",
-      "positionInData": "Deputado Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Vereador",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-manuela-davila",
       "name": "Manuela d Avila",
-      "positionInData": "Senadora",
+      "positionInData": "Candidata a Senadora em 2026",
       "status": "NAO_ENCONTRADO_NA_CASA",
       "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
     },
@@ -2259,19 +2271,19 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 562536.13,
-        "notas": 959,
+        "totalYear": 561998.56,
+        "notas": 960,
         "mesesComDespesa": 12,
-        "monthlyAvg": 46878.01,
+        "monthlyAvg": 46833.21,
         "tetoMensalUF": 46669.7
       }
     },
     {
       "id": "cand-maria-victoria",
       "name": "Maria Victoria",
-      "positionInData": "Deputada Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Deputada Estadual",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-marilia-arraes",
@@ -2283,7 +2295,7 @@
     {
       "id": "cand-marina-helena",
       "name": "Marina Helena",
-      "positionInData": "Deputada Federal",
+      "positionInData": "Candidata a Deputada Federal em 2026",
       "status": "NAO_ENCONTRADO_NA_CASA",
       "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
     },
@@ -2338,7 +2350,7 @@
     {
       "id": "cand-mauricio-dziedricki",
       "name": "Maurício Dziedricki",
-      "positionInData": "Deputado Federal",
+      "positionInData": "Candidato a Deputado Federal em 2026",
       "status": "NAO_ENCONTRADO_NA_CASA",
       "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
     },
@@ -2372,9 +2384,9 @@
     {
       "id": "cand-mauro-tramonte",
       "name": "Mauro Tramonte",
-      "positionInData": "Deputado Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Deputado Estadual",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-mendonca-filho",
@@ -2396,10 +2408,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 549883.78,
-        "notas": 339,
+        "totalYear": 549956.89,
+        "notas": 341,
         "mesesComDespesa": 12,
-        "monthlyAvg": 45823.65,
+        "monthlyAvg": 45829.74,
         "tetoMensalUF": 47470.6
       }
     },
@@ -2424,19 +2436,19 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 499274.71,
-        "notas": 243,
+        "totalYear": 496604.18,
+        "notas": 247,
         "mesesComDespesa": 12,
-        "monthlyAvg": 41606.23,
+        "monthlyAvg": 41383.68,
         "tetoMensalUF": 41886.51
       }
     },
     {
       "id": "cand-ney-leprevost",
       "name": "Ney Leprevost",
-      "positionInData": "Deputado Federal",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Deputado Estadual",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-nikolas-ferreira",
@@ -2507,10 +2519,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 501042.37,
-        "notas": 283,
+        "totalYear": 500948.88,
+        "notas": 285,
         "mesesComDespesa": 12,
-        "monthlyAvg": 41753.53,
+        "monthlyAvg": 41745.74,
         "tetoMensalUF": 42837.33
       }
     },
@@ -2583,16 +2595,16 @@
     {
       "id": "cand-paula-belmonte",
       "name": "Paula Belmonte",
-      "positionInData": "Governadora",
+      "positionInData": "Deputada Distrital",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-paulo-martins",
       "name": "Paulo Martins",
-      "positionInData": "Senador",
-      "status": "NAO_ENCONTRADO_NA_CASA",
-      "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
+      "positionInData": "Vice-Prefeito",
+      "status": "SEM_FONTE_API",
+      "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-paulo-pimenta",
@@ -2629,10 +2641,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 565742.72,
-        "notas": 645,
+        "totalYear": 562922.18,
+        "notas": 647,
         "mesesComDespesa": 12,
-        "monthlyAvg": 47145.23,
+        "monthlyAvg": 46910.18,
         "tetoMensalUF": 47470.6
       }
     },
@@ -2650,10 +2662,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 477630.8,
-        "notas": 185,
+        "totalYear": 476926.65,
+        "notas": 186,
         "mesesComDespesa": 12,
-        "monthlyAvg": 39802.57,
+        "monthlyAvg": 39743.89,
         "tetoMensalUF": 41553.77
       }
     },
@@ -2786,10 +2798,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 493788.89,
-        "notas": 483,
+        "totalYear": 491514.92,
+        "notas": 492,
         "mesesComDespesa": 12,
-        "monthlyAvg": 41149.07,
+        "monthlyAvg": 40959.58,
         "tetoMensalUF": 41886.51
       }
     },
@@ -2814,10 +2826,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 565059.79,
-        "notas": 211,
+        "totalYear": 564962.7,
+        "notas": 216,
         "mesesComDespesa": 12,
-        "monthlyAvg": 47088.32,
+        "monthlyAvg": 47080.23,
         "tetoMensalUF": 48021.25
       }
     },
@@ -2919,14 +2931,14 @@
     {
       "id": "cand-romeu-zema",
       "name": "Romeu Zema",
-      "positionInData": "Presidente da República",
+      "positionInData": "Candidato a Presidente da República em 2026",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
     {
       "id": "cand-ronaldo-caiado",
       "name": "Ronaldo Caiado",
-      "positionInData": "Presidente da República",
+      "positionInData": "Candidato a Presidente da República em 2026",
       "status": "SEM_FONTE_API",
       "note": "Cargo fora do Legislativo federal: verificar manualmente (TSE DivulgaCandContas / sites oficiais)."
     },
@@ -2965,10 +2977,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 517101.9,
-        "notas": 289,
+        "totalYear": 517041.28,
+        "notas": 290,
         "mesesComDespesa": 12,
-        "monthlyAvg": 43091.83,
+        "monthlyAvg": 43086.77,
         "tetoMensalUF": 42837.33
       }
     },
@@ -3042,7 +3054,7 @@
     {
       "id": "cand-simone-tebet",
       "name": "Simone Tebet",
-      "positionInData": "Senadora",
+      "positionInData": "Candidata a Senadora em 2026",
       "status": "NAO_ENCONTRADO_NA_CASA",
       "note": "Não consta como parlamentar em exercício nas listas oficiais; revisar cargo/status."
     },
@@ -3081,10 +3093,10 @@
       "photo": "oficial",
       "ceap": {
         "year": 2025,
-        "totalYear": 507347.22,
-        "notas": 512,
+        "totalYear": 507314.35,
+        "notas": 513,
         "mesesComDespesa": 12,
-        "monthlyAvg": 42278.94,
+        "monthlyAvg": 42276.2,
         "tetoMensalUF": 41553.77
       }
     },
@@ -3274,13 +3286,13 @@
   "summary": {
     "total": 214,
     "verificados": 127,
-    "naoEncontradosNaCasa": 34,
-    "semFonteApi": 53,
-    "comAlteracoes": 29
+    "naoEncontradosNaCasa": 14,
+    "semFonteApi": 73,
+    "comAlteracoes": 33
   },
   "fases": {
     "presenca": {
-      "geradoEm": "2026-10-10T16:53:32.909Z",
+      "geradoEm": "2026-12-20T14:39:36.577Z",
       "ano": 2025,
       "camara": {
         "consultados": 105,
@@ -3305,9 +3317,9 @@
         ]
       },
       "senado": {
-        "consultados": 22,
-        "comDado": 22,
-        "votacoesNoAno": 93
+        "consultados": 23,
+        "comDado": 23,
+        "votacoesNoAno": 102
       },
       "validacao": {
         "id": "cand-carlos-jordy",
@@ -3317,39 +3329,39 @@
       }
     },
     "producaoEmendas": {
-      "geradoEm": "2026-10-10T16:26:29.301Z",
+      "geradoEm": "2026-12-20T14:40:16.162Z",
       "camara": {
         "arquivos": [
           {
             "ano": 2023,
-            "proposicoes": 62437,
-            "autores": 164953
+            "proposicoes": 62465,
+            "autores": 164986
           },
           {
             "ano": 2024,
-            "proposicoes": 61536,
-            "autores": 97124
+            "proposicoes": 61563,
+            "autores": 97152
           },
           {
             "ano": 2025,
-            "proposicoes": 107587,
-            "autores": 154579
+            "proposicoes": 107640,
+            "autores": 154652
           },
           {
             "ano": 2026,
-            "proposicoes": 45445,
-            "autores": 56828
+            "proposicoes": 61930,
+            "autores": 77214
           }
         ],
         "comDado": 105
       },
       "senado": {
-        "comDado": 22,
+        "comDado": 23,
         "falhas": []
       },
       "emendas": {
         "ano": 2025,
-        "comDado": 119,
+        "comDado": 120,
         "semCorrespondencia": [
           "cand-andre-fernandes",
           "cand-camilo-santana",
@@ -3360,12 +3372,12 @@
           "cand-priscila-costa",
           "cand-marina-silva"
         ],
-        "linhas": 94663,
+        "linhas": 95239,
         "autoresNoAno": 628
       }
     },
     "executivo": {
-      "geradoEm": "2026-10-10T16:26:54.338Z",
+      "geradoEm": "2026-12-20T14:40:36.129Z",
       "ano": 2025,
       "consultados": 16,
       "comDado": 16,
@@ -3378,19 +3390,19 @@
       }
     },
     "indicadores": {
-      "geradoEm": "2026-10-10T16:53:33.746Z",
+      "geradoEm": "2026-12-20T14:40:36.206Z",
       "contagem": {
         "presenca": 101,
-        "participacaoVotacoes": 22,
+        "participacaoVotacoes": 23,
         "cotaParlamentar": 105,
-        "producaoLegislativa": 127,
-        "emendas": 119,
+        "producaoLegislativa": 128,
+        "emendas": 120,
         "gastoPessoal": 16
       },
       "problemas": []
     },
     "identidade": {
-      "geradoEm": "2026-10-10T16:28:15.094Z",
+      "geradoEm": "2026-12-20T14:12:43.535Z",
       "fontes": {
         "tse2026": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2026.zip",
         "tse2022": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2022.zip",
@@ -3398,6 +3410,78 @@
         "wikidata": "https://query.wikidata.org/sparql"
       },
       "correcoes": [
+        {
+          "id": "cand-carla-zambelli",
+          "nome": "Carla Zambelli",
+          "changes": [
+            {
+              "field": "position",
+              "from": "Deputado Federal",
+              "to": "Sem mandato eletivo",
+              "fonte": "Câmara dos Deputados"
+            }
+          ]
+        },
+        {
+          "id": "cand-eduardo-bolsonaro",
+          "nome": "Eduardo Bolsonaro",
+          "changes": [
+            {
+              "field": "position",
+              "from": "Deputado Federal",
+              "to": "Sem mandato eletivo",
+              "fonte": "Câmara dos Deputados"
+            }
+          ]
+        },
+        {
+          "id": "cand-deltan-dallagnol",
+          "nome": "Deltan Dallagnol",
+          "changes": [
+            {
+              "field": "number",
+              "from": "3030",
+              "to": "300",
+              "fonte": "TSE 2026"
+            },
+            {
+              "field": "party",
+              "from": "PODE",
+              "to": "NOVO",
+              "fonte": "TSE 2026"
+            },
+            {
+              "field": "position",
+              "from": "Deputado Federal",
+              "to": "Candidato a Senador em 2026",
+              "fonte": "Câmara dos Deputados"
+            }
+          ]
+        },
+        {
+          "id": "cand-carmen-zanotto",
+          "nome": "Carmen Zanotto",
+          "changes": [
+            {
+              "field": "position",
+              "from": "Deputado Federal",
+              "to": "Sem mandato eletivo",
+              "fonte": "Câmara dos Deputados"
+            }
+          ]
+        },
+        {
+          "id": "cand-eunicio-oliveira",
+          "nome": "Eunício Oliveira",
+          "changes": [
+            {
+              "field": "position",
+              "from": "Deputado Federal",
+              "to": "Ex-Deputado Federal (falecido)",
+              "fonte": "Wikidata (secundária, P570)"
+            }
+          ]
+        },
         {
           "id": "cand-joao-campos",
           "nome": "João Campos",
@@ -3669,18 +3753,6 @@
           ]
         },
         {
-          "id": "cand-carla-zambelli",
-          "nome": "Carla Zambelli",
-          "changes": [
-            {
-              "field": "position",
-              "from": "Deputada Federal",
-              "to": "Sem mandato eletivo",
-              "fonte": "Câmara dos Deputados"
-            }
-          ]
-        },
-        {
           "id": "cand-rodrigo-valadares",
           "nome": "Rodrigo Valadares",
           "changes": [
@@ -3689,18 +3761,6 @@
               "from": "4455",
               "to": "222",
               "fonte": "TSE 2026"
-            }
-          ]
-        },
-        {
-          "id": "cand-eduardo-bolsonaro",
-          "nome": "Eduardo Bolsonaro",
-          "changes": [
-            {
-              "field": "position",
-              "from": "Deputado Federal",
-              "to": "Sem mandato eletivo",
-              "fonte": "Câmara dos Deputados"
             }
           ]
         },
@@ -4065,30 +4125,6 @@
           ]
         },
         {
-          "id": "cand-deltan-dallagnol",
-          "nome": "Deltan Dallagnol",
-          "changes": [
-            {
-              "field": "number",
-              "from": "3030",
-              "to": "300",
-              "fonte": "TSE 2026"
-            },
-            {
-              "field": "party",
-              "from": "PODE",
-              "to": "NOVO",
-              "fonte": "TSE 2026"
-            },
-            {
-              "field": "position",
-              "from": "Deputado Federal",
-              "to": "Candidato a Senador em 2026",
-              "fonte": "Câmara dos Deputados"
-            }
-          ]
-        },
-        {
           "id": "cand-cristina-graeml",
           "nome": "Cristina Graeml",
           "changes": [
@@ -4433,18 +4469,6 @@
               "from": "1010",
               "to": "1001",
               "fonte": "TSE 2026"
-            }
-          ]
-        },
-        {
-          "id": "cand-carmen-zanotto",
-          "nome": "Carmen Zanotto",
-          "changes": [
-            {
-              "field": "position",
-              "from": "Deputada Federal",
-              "to": "Sem mandato eletivo",
-              "fonte": "Câmara dos Deputados"
             }
           ]
         },
@@ -5379,7 +5403,7 @@
           "alertas": [
             {
               "tipo": "cargo_atual",
-              "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"Governador de Goiás\".",
+              "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"governador de Goiás\".",
               "fonte": "https://www.wikidata.org/wiki/Q10364348"
             }
           ]
@@ -5456,17 +5480,6 @@
           ]
         },
         {
-          "id": "cand-flavio-bolsonaro",
-          "nome": "Flávio Bolsonaro",
-          "alertas": [
-            {
-              "tipo": "cargo_atual",
-              "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"senador do Brasil\".",
-              "fonte": "https://www.wikidata.org/wiki/Q10283057"
-            }
-          ]
-        },
-        {
           "id": "cand-carla-zambelli",
           "nome": "Carla Zambelli",
           "alertas": [
@@ -5507,17 +5520,6 @@
               "tipo": "cargo_atual",
               "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"deputado federal pelo Ceará\".",
               "fonte": "https://www.wikidata.org/wiki/Q25176027"
-            }
-          ]
-        },
-        {
-          "id": "cand-eduardo-girao",
-          "nome": "Eduardo Girão",
-          "alertas": [
-            {
-              "tipo": "cargo_atual",
-              "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"senador do Brasil\".",
-              "fonte": "https://www.wikidata.org/wiki/Q57699261"
             }
           ]
         },
@@ -5604,7 +5606,7 @@
           "alertas": [
             {
               "tipo": "cargo_atual",
-              "mensagem": "Wikidata indica cargo atual \"deputado federal do Pará\", diferente de \"Senador (PA)\".",
+              "mensagem": "Wikidata indica cargo atual \"deputado federal pelo Pará\", diferente de \"Senador (PA)\".",
               "fonte": "https://www.wikidata.org/wiki/Q48871854"
             }
           ]
@@ -5615,8 +5617,19 @@
           "alertas": [
             {
               "tipo": "cargo_atual",
-              "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"deputado federal do Pará\".",
+              "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"deputado federal pelo Pará\".",
               "fonte": "https://www.wikidata.org/wiki/Q5338816"
+            }
+          ]
+        },
+        {
+          "id": "cand-eunicio-oliveira",
+          "nome": "Eunício Oliveira",
+          "alertas": [
+            {
+              "tipo": "obito",
+              "mensagem": "Wikidata registra óbito em 2026-11-29. Perfil marcado como falecido; confirmar.",
+              "fonte": "https://www.wikidata.org/wiki/Q10278234"
             }
           ]
         },
@@ -5637,7 +5650,7 @@
           "alertas": [
             {
               "tipo": "cargo_atual",
-              "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"prefeito de Manaus\".",
+              "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"Deputado estadual de Manaus\".",
               "fonte": "https://www.wikidata.org/wiki/Q10264374"
             }
           ]
@@ -5690,21 +5703,16 @@
       "resumo": {
         "tse2026": 162,
         "numero": 0,
-        "partido": 0,
-        "cargo": 1,
+        "partido": 1,
+        "cargo": 5,
         "status": {
-          "sem_mandato": 43,
-          "em_exercicio": 164,
+          "sem_mandato": 42,
+          "em_exercicio": 166,
           "nao_verificado": 2,
-          "falecido": 1,
-          "licenciado": 4
+          "falecido": 2,
+          "licenciado": 2
         },
-        "alertas": 30,
-        "correcoesAcumuladas": {
-          "number": 119,
-          "party": 12,
-          "position": 53
-        }
+        "alertas": 29
       }
     }
   },
@@ -5728,7 +5736,7 @@
       "alertas": [
         {
           "tipo": "cargo_atual",
-          "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"Governador de Goiás\".",
+          "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"governador de Goiás\".",
           "fonte": "https://www.wikidata.org/wiki/Q10364348"
         }
       ]
@@ -5811,18 +5819,6 @@
       ]
     },
     {
-      "id": "cand-flavio-bolsonaro",
-      "nome": "Flávio Bolsonaro",
-      "status": "sem_mandato",
-      "alertas": [
-        {
-          "tipo": "cargo_atual",
-          "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"senador do Brasil\".",
-          "fonte": "https://www.wikidata.org/wiki/Q10283057"
-        }
-      ]
-    },
-    {
       "id": "cand-carla-zambelli",
       "nome": "Carla Zambelli",
       "status": "sem_mandato",
@@ -5867,18 +5863,6 @@
           "tipo": "cargo_atual",
           "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"deputado federal pelo Ceará\".",
           "fonte": "https://www.wikidata.org/wiki/Q25176027"
-        }
-      ]
-    },
-    {
-      "id": "cand-eduardo-girao",
-      "nome": "Eduardo Girão",
-      "status": "sem_mandato",
-      "alertas": [
-        {
-          "tipo": "cargo_atual",
-          "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"senador do Brasil\".",
-          "fonte": "https://www.wikidata.org/wiki/Q57699261"
         }
       ]
     },
@@ -5973,7 +5957,7 @@
       "alertas": [
         {
           "tipo": "cargo_atual",
-          "mensagem": "Wikidata indica cargo atual \"deputado federal do Pará\", diferente de \"Senador (PA)\".",
+          "mensagem": "Wikidata indica cargo atual \"deputado federal pelo Pará\", diferente de \"Senador (PA)\".",
           "fonte": "https://www.wikidata.org/wiki/Q48871854"
         }
       ]
@@ -5985,8 +5969,20 @@
       "alertas": [
         {
           "tipo": "cargo_atual",
-          "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"deputado federal do Pará\".",
+          "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"deputado federal pelo Pará\".",
           "fonte": "https://www.wikidata.org/wiki/Q5338816"
+        }
+      ]
+    },
+    {
+      "id": "cand-eunicio-oliveira",
+      "nome": "Eunício Oliveira",
+      "status": "falecido",
+      "alertas": [
+        {
+          "tipo": "obito",
+          "mensagem": "Wikidata registra óbito em 2026-11-29. Perfil marcado como falecido; confirmar.",
+          "fonte": "https://www.wikidata.org/wiki/Q10278234"
         }
       ]
     },
@@ -6009,7 +6005,7 @@
       "alertas": [
         {
           "tipo": "cargo_atual",
-          "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"prefeito de Manaus\".",
+          "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"Deputado estadual de Manaus\".",
           "fonte": "https://www.wikidata.org/wiki/Q10264374"
         }
       ]
@@ -6067,28 +6063,29 @@
     "perfis": 214,
     "indicadores": {
       "presenca": 101,
-      "participacaoVotacoes": 22,
+      "participacaoVotacoes": 23,
       "cotaParlamentar": 105,
-      "producaoLegislativa": 127,
-      "emendas": 119,
+      "producaoLegislativa": 128,
+      "emendas": 120,
       "gastoPessoal": 16
     },
     "status": {
-      "sem_mandato": 43,
-      "em_exercicio": 164,
+      "sem_mandato": 42,
+      "em_exercicio": 166,
       "nao_verificado": 2,
-      "falecido": 1,
-      "licenciado": 4
+      "falecido": 2,
+      "licenciado": 2
     },
-    "revisar": 29
+    "revisar": 28
   },
   "pipeline": {
-    "concluidoEm": "2026-10-10T16:26:55.306Z",
-    "duracaoSeg": 239,
+    "concluidoEm": "2026-12-20T14:40:36.256Z",
+    "duracaoSeg": 1861,
     "etapas": [
       "sanitize_data.js",
       "verify_official.js",
       "verify_tse.js",
+      "collect_presenca.js",
       "collect_producao.js",
       "collect_siconfi.js",
       "compute_indicators.js"

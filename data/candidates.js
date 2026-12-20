@@ -565,7 +565,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governador",
@@ -577,14 +577,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "170002537230",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PE"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Ex-Prefeito de Recife (PE): deixou o cargo para disputar Governador em 2026 (desincompatibilização, CF art. 14 §6)",
       "fonte": "TSE 2024 + TSE 2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -1057,7 +1057,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Presidente da República",
@@ -1069,19 +1069,19 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "280002551932",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BR"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Ex-Governador (GO): deixou o cargo para disputar Presidente da República em 2026 (desincompatibilização, CF art. 14 §6)",
       "fonte": "TSE 2022 + TSE 2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
         "tipo": "cargo_atual",
-        "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"Governador de Goiás\".",
+        "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"governador de Goiás\".",
         "fonte": "https://www.wikidata.org/wiki/Q10364348"
       }
     ]
@@ -1560,7 +1560,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -1569,7 +1569,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "PREFEITO",
       "uf": "BA",
       "municipio": "Salvador",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -1581,7 +1581,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Prefeitos",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=M&co_poder=E&id_ente=2927408",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 54,
         "idEnte": 2927408,
@@ -2155,7 +2155,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governador",
@@ -2167,7 +2167,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002541303",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -2176,7 +2176,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "GOVERNADOR",
       "uf": "SP",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -2188,7 +2188,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Governadores",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=E&co_poder=E&id_ente=35",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 49,
         "idEnte": 35,
@@ -2692,7 +2692,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senadora",
@@ -2704,14 +2704,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002551502",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -3204,7 +3204,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "6009",
       "nomeParlamentar": "Astronauta Marcos Pontes",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -3213,35 +3213,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 59.14,
+        "valor": 60.78,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 55 de 93 votações nominais do Plenário em 2025; 13 ausências justificadas (licença, missão, atividade parlamentar), 25 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 38,
+        "detalhe": "Votou em 62 de 102 votações nominais do Plenário em 2025; 13 ausências justificadas (licença, missão, atividade parlamentar), 27 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 32,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=6009",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 55,
+          "listadas": 102,
+          "votou": 62,
           "justif": 13,
           "naoComp": 0,
-          "presenteSemVoto": 25
+          "presenteSemVoto": 27
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
-        "valor": 80,
+        "valor": 83,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "80 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
-        "percentil": 90,
+        "detalhe": "83 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
+        "percentil": 91,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6009",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 2,
         "periodo": "2023-02-01 a hoje",
@@ -3263,47 +3263,47 @@ var candidatesData = _root.candidatesData = [
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158052"
           },
           {
-            "sigla": "PL",
-            "numero": "5357",
+            "sigla": "PEC",
+            "numero": "24",
             "ano": 2026,
-            "ementa": "Dispõe sobre a avaliação das políticas públicas no âmbito da administração pública federal, com fundamento no art. 37, § 16, da Constituição Federal.",
+            "ementa": "Altera o inciso I, alínea b, do art. 102 e insere a alínea j no inciso I do art. 105 da Constituição Federal de 1988.",
             "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175785"
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176489"
           },
           {
             "sigla": "PL",
-            "numero": "5358",
+            "numero": "5821",
             "ano": 2026,
-            "ementa": "Institui o marco legal de biossegurança, de bioproteção e de gestão do risco aplicável a atividades que envolvam agentes biológicos, materiais biológicos e ativos associados.",
-            "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175786"
+            "ementa": "Dispõe sobre a atividade de Criador Comercial de Animais da Fauna Silvestre Nativa e Exótica.",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176322"
           },
           {
-            "sigla": "PL",
-            "numero": "5186",
+            "sigla": "PLP",
+            "numero": "268",
             "ano": 2026,
-            "ementa": "Institui diretrizes para a tomada de decisões públicas baseadas em evidências científicas e tecnológicas no âmbito da Administração Pública Federal.",
+            "ementa": "Altera a Lei Complementar nº 64, de 18 de maio de 1990 (Lei das Inelegibilidades), para tornar inelegíveis, pelo prazo de 8 (oito) anos contados do afastamento, os que tenham ocupado o cargo de Ministro do Supremo Tribunal Federal.",
             "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175579"
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175966"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 61201825.74,
+        "valor": 62240700.95,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 61.201.825,74 pagos (inclui restos a pagar) de R$ 68.121.826,68 empenhados em 17 emendas de 2025; 16,53% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 30,
+        "detalhe": "R$ 62.240.700,95 pagos (inclui restos a pagar) de R$ 68.121.826,68 empenhados em 17 emendas de 2025; 16,53% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 38,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4265",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68121826.68,
         "transferenciasEspeciaisPct": 16.53,
         "codigoAutor": "4265",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -3327,7 +3327,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -3336,7 +3336,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "SP",
       "idOficial": "6009",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -3888,7 +3888,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -3900,14 +3900,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "140002550779",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PA"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Ex-Governador (PA): deixou o cargo para disputar Senador em 2026 (desincompatibilização, CF art. 14 §6)",
       "fonte": "TSE 2022 + TSE 2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -4380,26 +4380,26 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governador",
       "uf": "RJ",
       "numero": "55",
       "partido": "PSD",
-      "situacaoTurno": "2º TURNO",
+      "situacaoTurno": "NÃO ELEITO",
       "turno": 1,
       "sqCandidato": "190002543380",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RJ"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Ex-Prefeito de Rio de Janeiro (RJ): deixou o cargo para disputar Governador em 2026 (desincompatibilização, CF art. 14 §6)",
       "fonte": "TSE 2024 + TSE 2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -4883,7 +4883,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governador",
@@ -4895,14 +4895,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "60002531351",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/CE"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -5469,7 +5469,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Presidente da República",
@@ -5481,14 +5481,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "280002539826",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BR"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Ex-Governador (MG): deixou o cargo para disputar Presidente da República em 2026 (desincompatibilização, CF art. 14 §6)",
       "fonte": "TSE 2022 + TSE 2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -5981,7 +5981,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "6331",
       "nomeParlamentar": "Sergio Moro",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -5990,35 +5990,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 83.87,
+        "valor": 82.35,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 78 de 93 votações nominais do Plenário em 2025; 1 ausências justificadas (licença, missão, atividade parlamentar), 14 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 62,
+        "detalhe": "Votou em 84 de 102 votações nominais do Plenário em 2025; 1 ausências justificadas (licença, missão, atividade parlamentar), 17 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 55,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=6331",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 78,
+          "listadas": 102,
+          "votou": 84,
           "justif": 1,
           "naoComp": 0,
-          "presenteSemVoto": 14
+          "presenteSemVoto": 17
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
         "valor": 12,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "12 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 21,
+        "percentil": 14,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6331",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -6064,23 +6064,23 @@ var candidatesData = _root.candidatesData = [
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167486"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 61515116.18,
+        "valor": 61443483.25,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 61.515.116,18 pagos (inclui restos a pagar) de R$ 68.523.909,21 empenhados em 12 emendas de 2025; 30,92% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 35,
+        "detalhe": "R$ 61.443.483,25 pagos (inclui restos a pagar) de R$ 68.523.909,21 empenhados em 12 emendas de 2025; 30,92% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 29,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4277",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68523909.21,
         "transferenciasEspeciaisPct": 30.92,
         "codigoAutor": "4277",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -6104,7 +6104,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governador",
@@ -6116,7 +6116,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "160002540833",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PR"
     },
     "status": {
@@ -6126,7 +6126,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "PR",
       "idOficial": "6331",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -6612,7 +6612,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "5012",
       "nomeParlamentar": "Randolfe Rodrigues",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -6621,35 +6621,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 92.47,
+        "valor": 93.14,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 86 de 93 votações nominais do Plenário em 2025; 0 ausências justificadas (licença, missão, atividade parlamentar), 7 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "detalhe": "Votou em 95 de 102 votações nominais do Plenário em 2025; 0 ausências justificadas (licença, missão, atividade parlamentar), 7 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
         "percentil": 95,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=5012",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 86,
+          "listadas": 102,
+          "votou": 95,
           "justif": 0,
           "naoComp": 0,
           "presenteSemVoto": 7
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
-        "valor": 49,
+        "valor": 52,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "49 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
-        "percentil": 76,
+        "detalhe": "52 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
+        "percentil": 73,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5012",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 2,
         "periodo": "2023-02-01 a hoje",
@@ -6671,47 +6671,47 @@ var candidatesData = _root.candidatesData = [
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171659"
           },
           {
-            "sigla": "PL",
-            "numero": "5103",
+            "sigla": "PLP",
+            "numero": "308",
             "ano": 2026,
-            "ementa": "Institui o Programa Nacional de Empregabilidade Jovem em Setores Estratégicos (PNEJ-SE) e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, a Lei nº 7.827, de 27 de setembro de 1989, a Lei nº 8.987, de 13 de fevereiro de 1995, e a Lei nº 14.133, de 1º de abril de 2021, para adaptá-las ao novo programa.",
+            "ementa": "Institui a Contribuição Social sobre Serviços Digitais – CSSD, destinada ao financiamento de programas de renda básica.",
             "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175525"
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176440"
           },
           {
             "sigla": "PL",
-            "numero": "5104",
+            "numero": "5701",
             "ano": 2026,
-            "ementa": "Institui o Programa Nacional de Incentivo ao Empreendedorismo Feminino (PNIEF).",
-            "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175526"
+            "ementa": "Disciplina o assédio eleitoral nas relações de trabalho e contratuais com dependência econômica e social, tipifica o crime de retaliação e abuso por motivação ideológico-eleitoral, e estabelece vedações a acesso a contratos, fundos e incentivos públicos como sanções administrativas.",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176148"
           },
           {
             "sigla": "PL",
-            "numero": "5105",
+            "numero": "5648",
             "ano": 2026,
-            "ementa": "Institui o Programa de Conscientização e Prevenção à Violência contra a Mulher nas Escolas (PROVIM).",
-            "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175527"
+            "ementa": "Altera a Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), para inserir, entre os documentos que devem instruir o pedido de registro de candidatura, a autorização, do candidato e do cônjuge ou companheiro, se houver, para o compartilhamento dos respectivos dados bancários e comunicações telefônicas, nos períodos mencionados, com o órgão competente da Justiça Eleitoral.",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176045"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 56344872.86,
+        "valor": 56330636.19,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 56.344.872,86 pagos (inclui restos a pagar) de R$ 68.536.091,85 empenhados em 7 emendas de 2025; 49,81% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 10,
+        "detalhe": "R$ 56.330.636,19 pagos (inclui restos a pagar) de R$ 68.536.091,85 empenhados em 7 emendas de 2025; 49,81% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 5,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2919",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68536091.85,
         "transferenciasEspeciaisPct": 49.81,
         "codigoAutor": "2919",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -6735,7 +6735,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -6744,7 +6744,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "AP",
       "idOficial": "5012",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -7252,7 +7252,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -7260,7 +7260,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "GOVERNADOR",
       "uf": "RS",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -7272,7 +7272,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Governadores",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=E&co_poder=E&id_ente=43",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 49,
         "idEnte": 43,
@@ -7745,7 +7745,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -7754,7 +7754,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "PREFEITO",
       "uf": "SP",
       "municipio": "São Paulo",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -7766,7 +7766,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Prefeitos",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=M&co_poder=E&id_ente=3550308",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 54,
         "idEnte": 3550308,
@@ -8246,19 +8246,19 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Presidente da República",
       "uf": "BR",
       "numero": "13",
       "partido": "PT",
-      "situacaoTurno": "#NULO",
+      "situacaoTurno": "ELEITO",
       "turno": 2,
       "sqCandidato": "280002542548",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BR"
     },
     "status": {
@@ -8267,7 +8267,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "PRESIDENTE",
       "uf": "BR",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -8757,13 +8757,13 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "nao_verificado",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "nao_verificado",
       "mandatoAtual": null,
       "fonte": null,
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -9241,14 +9241,14 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "falecido",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "falecido",
       "mandatoAtual": "Falecido em 26/03/2025",
       "fonte": "Wikidata (secundária, P570)",
       "dataObito": "2025-03-26",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -9723,13 +9723,13 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -10239,7 +10239,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -10247,7 +10247,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "GOVERNADOR",
       "uf": "RJ",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -10259,7 +10259,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Governadores",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=E&co_poder=E&id_ente=33",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 49,
         "idEnte": 33,
@@ -10730,34 +10730,27 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Presidente da República",
       "uf": "BR",
       "numero": "22",
       "partido": "PL",
-      "situacaoTurno": "#NULO",
+      "situacaoTurno": "NÃO ELEITO",
       "turno": 2,
       "sqCandidato": "280002551544",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BR"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
-    },
-    "reviewAlerts": [
-      {
-        "tipo": "cargo_atual",
-        "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"senador do Brasil\".",
-        "fonte": "https://www.wikidata.org/wiki/Q10283057"
-      }
-    ]
+      "verificadoEm": "2026-12-20"
+    }
   },
   {
     "id": "cand-tabata-amaral",
@@ -10830,7 +10823,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 48808.83
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204534"
       }
@@ -11297,7 +11290,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204534",
       "nomeParlamentar": "Tabata Amaral",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -11315,7 +11308,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204534/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -11328,15 +11321,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 55,
+        "valor": 62,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "55 proposições (52 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 76,
+        "detalhe": "62 proposições (59 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 78,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204534",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -11351,49 +11344,49 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
-            "numero": "5498",
+            "numero": "6150",
             "ano": 2026,
-            "ementa": "Dispõe sobre medidas complementares de proteção de crianças e adolescentes no uso de redes sociais e altera a Lei nº 15.211, de 17 de setembro de 2025 (Estatuto Digital da Criança e do Adolescente).",
+            "ementa": "Institui o Auxílio Menopausa e estabelece medidas de apoio às mulheres no climatério e na menopausa, e altera a Consolidação das Leis do Trabalho e a Lei nº 9.656, de 3 de junho de 1998.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2662614"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6034",
+            "ano": 2026,
+            "ementa": "Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para prorrogar em 40 (quarenta) dias a duração da licença-maternidade quando o recém-nascido, a criança ou o adolescente adotado for pessoa com deficiência.",
+            "situacao": "Aguardando Chancela e Publicação do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660892"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6033",
+            "ano": 2026,
+            "ementa": "Institui o Programa Nacional de Atendimento Integrado às Crianças e aos Adolescentes Vítimas ou Testemunhas de Violência, estabelece os Centros de Atendimento Integrado como instrumentos de sua implementação e dispõe sobre as condições de realização do depoimento especial, de assistência social, de atenção à saúde e de preservação de vestígios nessas unidades.",
+            "situacao": "Aguardando Chancela e Publicação do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660889"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5930",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 14.995, de 10 de outubro de 2024, para estabelecer critérios de elegibilidade dos investimentos e aperfeiçoar a governança e a transparência do Programa Eco Invest Brasil.",
             "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2647228"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4739",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), a Lei nº 8.987, de 13 de fevereiro de 1995 (Lei de Concessões e Permissões de Serviços Públicos), a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para estabelecer normas de proteção à infância e à adolescência mediante a vedação da publicidade de plataformas de conteúdo adulto e de serviços de natureza sexual em bens públicos e em espaços cuja exploração econômica dependa de delegação, incentivo ou benefício fiscal do Poder Público, e dá outras providências.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2641441"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3228",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 11.947, de 16 de junho de 2009, para fixar limites máximos de aquisição de alimentos processados e ultraprocessados e limites mínimos de aquisição de alimentos in natura ou minimamente processados no âmbito do Programa Nacional de Alimentação Escolar – PNAE, estabelecer padrão mínimo de qualidade das compras alimentares, instituir obrigações de transparência e monitoramento, e dar outras providências.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2634428"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3227",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, para adequar o Exame Nacional do Ensino Médio (Enem) à organização curricular do ensino médio e articular a aferição da formação técnica e profissional ao processo nacional de avaliação da educação profissional técnica e tecnológica.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2634427"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2658887"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 31449873.62,
+        "valor": 32131190.68,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 31.449.873,62 pagos (inclui restos a pagar) de R$ 35.803.835,56 empenhados em 23 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "detalhe": "R$ 32.131.190,68 pagos (inclui restos a pagar) de R$ 35.803.835,56 empenhados em 23 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
         "percentil": 34,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4132",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 35803835.56,
         "transferenciasEspeciaisPct": 0,
@@ -11409,7 +11402,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204534",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 531518.93,
         "tetoAnual": 514047.96,
@@ -11438,7 +11431,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -11450,7 +11443,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002539435",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -11460,7 +11453,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "204534",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -11501,12 +11494,12 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 12.804,82",
-      "spendingCeapMonthlyNum": 12804.82,
+      "spendingCeapMonthly": "R$ 12.645,95",
+      "spendingCeapMonthlyNum": 12645.95,
       "limitCeapMonthly": "R$ 42.837,33",
       "limitCeapMonthlyNum": 42837.33,
       "spendingPercentage": 30,
-      "savedCeapTotal": "R$ 360.390,18",
+      "savedCeapTotal": "R$ 362.296,62",
       "civicConversion": {
         "costPerMinute": "R$ 0,54 / min",
         "costPerCitizenYear": "R$ 0,004 / ano",
@@ -11516,14 +11509,14 @@ var candidatesData = _root.candidatesData = [
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 153657.78,
-        "notasFiscais": 185,
+        "totalAno": 151751.34,
+        "notasFiscais": 189,
         "mesesComDespesa": 12,
         "tetoMensalUF": 42837.33,
         "maioresDespesas": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 118614.65
+            "valor": 116708.21
           },
           {
             "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
@@ -11534,7 +11527,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 6.16
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204536"
       }
@@ -11983,7 +11976,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204536",
       "nomeParlamentar": "Kim Kataguiri",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -11993,15 +11986,15 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "producaoLegislativa": {
-        "valor": 247,
+        "valor": 263,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "247 proposições (231 PL, 14 PLP, 2 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "detalhe": "263 proposições (246 PL, 15 PLP, 2 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
         "percentil": 99,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204536",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -12016,49 +12009,49 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
-            "numero": "5442",
+            "numero": "6260",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições) para proibir a restrição do alcance das redes sociais dos candidatos aos cargos eletivos, conhecido como “shadowban”, durante o período eleitoral.",
+            "ementa": "Altera a Lei nº 9.296, de 24 de julho de 1996, para dispor sobre a possibilidade de utilizar captação ambiental por um dos interlocutores, sem o consentimento prévio da outra parte.",
             "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2646929"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2664908"
           },
           {
             "sigla": "PL",
-            "numero": "5214",
+            "numero": "6259",
             "ano": 2026,
-            "ementa": "Altera a Lei n° 13.105, de 16 de março de 2015 (Código de Processo Civil), e o Decreto-Lei n° 2.848, de 7 de dezembro de 1940 (Código Penal), para facilitar a expedição de medidas cautelares de manutenção e reintegração de posse;para aumentar as penas cominadas aos delitos de esbulho possessório e de alteração de limites de linha divisória de propriedade.",
+            "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro 1940 (Código Penal), para dispor sobre a imprescritibilidade do saldo remanescente da pena do condenado que se evadir de estabelecimento prisional.",
             "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2644797"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2664906"
           },
           {
             "sigla": "PL",
-            "numero": "5213",
+            "numero": "6153",
             "ano": 2026,
-            "ementa": "Altera o Decreto-Lei 972, de 17 de outubro de 1969, para estabelecer que o exercício da profissão de jornalista  independe de diploma ou formação acadêmica específica.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2644796"
+            "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para excluir do texto legal a causa de isenção de pena para furtos contra ascendentes, descendentes e irmãos.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2662619"
           },
           {
             "sigla": "PL",
-            "numero": "5147",
+            "numero": "6152",
             "ano": 2026,
-            "ementa": "Dispõe sobre a obrigatoriedade de participação dos candidatos à eleição majoritária, com representação no congresso nacional, em debates eleitorais transmitidos por emissoras de rádio e televisão e altera a Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições).",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2644358"
+            "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, para dispor sobre o enquadramento de crime único como associação criminosa.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2662618"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 36851918.64,
+        "valor": 36878918.64,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 36.851.918,64 pagos (inclui restos a pagar) de R$ 37.274.462,00 empenhados em 7 emendas de 2025; 34,27% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 84,
+        "detalhe": "R$ 36.878.918,64 pagos (inclui restos a pagar) de R$ 37.274.462,00 empenhados em 7 emendas de 2025; 34,27% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 82,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4155",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37274462,
         "transferenciasEspeciaisPct": 34.27,
@@ -12066,17 +12059,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 29.89,
+        "valor": 29.52,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 153.657,78 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 151.751,34 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 92,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204536",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 153657.78,
+        "totalAno": 151751.34,
         "tetoAnual": 514047.96,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -12090,7 +12083,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204536/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -12124,7 +12117,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -12136,7 +12129,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002546642",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -12146,7 +12139,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "204536",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -12220,7 +12213,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 119585.12
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/209787"
       }
@@ -12651,7 +12644,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "209787",
       "nomeParlamentar": "Nikolas Ferreira",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -12669,7 +12662,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/209787/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -12682,25 +12675,49 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 41,
+        "valor": 44,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "41 proposições (39 PL, 2 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 64,
+        "detalhe": "44 proposições (41 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 66,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=209787",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
+            "sigla": "PLP",
+            "numero": "348",
+            "ano": 2026,
+            "ementa": "Altera o Anexo I da Lei Complementar nº 214, de 16 de janeiro de 2025, para incluir a água mineral natural na Cesta Básica Nacional de Alimentos, reduzindo a zero as alíquotas do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS).",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2665209"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6007",
+            "ano": 2026,
+            "ementa": "Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Análise)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660498"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6006",
+            "ano": 2026,
+            "ementa": "Veda o transporte de Ministros do Supremo Tribunal Federal em aeronaves das Forças Armadas, ressalvadas as hipóteses que especifica, e dispõe sobre o ressarcimento dos custos do transporte irregular.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660488"
+          },
+          {
             "sigla": "PL",
             "numero": "3675",
             "ano": 2026,
             "ementa": "Altera as Leis nº 13.726, de 8 de outubro de 2018, e nº 14.129, de 29 de março de 2021, para vedar a exigência de reapresentação de informações ou documentos já apresentados pelo interessado ou disponíveis em base de dados oficial acessível ao Poder Público.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2639348"
           },
           {
@@ -12710,44 +12727,20 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Altera a Consolidação das Leis do Trabalho para exigir autorização prévia, individual, expressa e por escrito do empregado para descontos destinados a entidades sindicais.",
             "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2639343"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3671",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 10.260, de 12 de julho de 2001, para instituir modalidade de financiamento estudantil mediante cessão onerosa de parcela da renda futura do beneficiário.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2639341"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3669",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 8.429, de 2 de junho de 1992, para caracterizar como ato de improbidade administrativa a prática de crime contra a dignidade sexual por agente público no exercício da função ou prevalecendo-se dela.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2639333"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3445",
-            "ano": 2026,
-            "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 — Lei de Execução Penal, para recrudescer a pena no tipo disposto no art. 349-A do Código Penal, e para tipificar a posse, o porte, o uso, a guarda, o fornecimento e a ocultação de aparelho de comunicação não autorizado em estabelecimento prisional.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2636966"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 35357717.64,
+        "valor": 36234765.54,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 35.357.717,64 pagos (inclui restos a pagar) de R$ 36.776.475,23 empenhados em 12 emendas de 2025; 30,04% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 66,
+        "detalhe": "R$ 36.234.765,54 pagos (inclui restos a pagar) de R$ 36.776.475,23 empenhados em 12 emendas de 2025; 30,04% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 69,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4439",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36776475.23,
         "transferenciasEspeciaisPct": 30.04,
@@ -12763,7 +12756,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/209787",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 463434.69,
         "tetoAnual": 502638.12,
@@ -12792,7 +12785,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -12804,7 +12797,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002542026",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -12814,7 +12807,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "MG",
       "idOficial": "209787",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -12855,12 +12848,12 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 37.211,78",
-      "spendingCeapMonthlyNum": 37211.78,
+      "spendingCeapMonthly": "R$ 37.072,62",
+      "spendingCeapMonthlyNum": 37072.62,
       "limitCeapMonthly": "R$ 42.837,33",
       "limitCeapMonthlyNum": 42837.33,
       "spendingPercentage": 87,
-      "savedCeapTotal": "R$ 67.506,57",
+      "savedCeapTotal": "R$ 69.176,47",
       "civicConversion": {
         "costPerMinute": "R$ 0,54 / min",
         "costPerCitizenYear": "R$ 0,004 / ano",
@@ -12870,14 +12863,14 @@ var candidatesData = _root.candidatesData = [
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 446541.39,
-        "notasFiscais": 550,
+        "totalAno": 444871.49,
+        "notasFiscais": 551,
         "mesesComDespesa": 12,
         "tetoMensalUF": 42837.33,
         "maioresDespesas": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 265369.72
+            "valor": 263699.82
           },
           {
             "tipo": "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.",
@@ -12888,7 +12881,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 50688.45
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220645"
       }
@@ -13328,7 +13321,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220645",
       "nomeParlamentar": "Erika Hilton",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -13346,7 +13339,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220645/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -13359,15 +13352,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 70,
+        "valor": 75,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "70 proposições (68 PL, 1 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
+        "detalhe": "75 proposições (73 PL, 1 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
         "percentil": 84,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220645",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 2,
         "periodo": "2023-02-01 a hoje",
@@ -13390,41 +13383,41 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
-            "numero": "5130",
+            "numero": "6029",
             "ano": 2026,
-            "ementa": "Dispõe sobre penalidades administrativas a serem aplicadas pela prática de atos de aporofobia",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2644239"
+            "ementa": "Altera a Lei nº 14.620, de 13 de julho de 2023, a Lei nº 11.124, de 16 de junho de 2005, e a Lei nº 15.069, de 23 de dezembro de 2024, para dispor sobre equipamentos comunitários de cuidado e convivência, como lavanderias coletivas, brinquedotecas, espaços de acolhimento de crianças e creches nos empreendimentos do Programa Minha Casa, Minha Vida e da habitação de interesse social.",
+            "situacao": "Aguardando Chancela e Publicação do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660860"
           },
           {
             "sigla": "PL",
-            "numero": "4946",
+            "numero": "5891",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 — Lei Maria da Penha, para incluir o auxílio-aluguel por benefício administrativo e instituir o Programa Auxílio-Aluguel Mulher Viver Sem Violência, destinado a mulheres em situação de violência doméstica e familiar em condição de vulnerabilidade social e econômica, e dá outras providências.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2642307"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3298",
-            "ano": 2026,
-            "ementa": "Institui a Política Nacional de Incentivo às Paradas de Orgulho LGBTQIA+ e altera a Lei nº 14.399, de 8 de julho de 2022 (Lei Aldir Blanc).",
+            "ementa": "Altera a Lei n° 14.717, de 31 de outubro de 2023, para dispor sobre hipótese de requerimento de benefício de pensão especial aos filhos e aos dependentes de mulher vítima de crime de feminicídio pela autoridade policial, Ministério Público, Defensoria Pública e Conselho Tutelar ou por determinação judicial.",
             "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2635363"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2655015"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5826",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990, para vedar a utilização de sistemas de inteligência artificial na publicidade, oferta, apresentação e divulgação comercial de produtos alimentícios em estabelecimentos comerciais e plataformas de delivery.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2652995"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 29721858.44,
+        "valor": 31745469.84,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 29.721.858,44 pagos (inclui restos a pagar) de R$ 36.141.637,87 empenhados em 12 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 25,
+        "detalhe": "R$ 31.745.469,84 pagos (inclui restos a pagar) de R$ 36.141.637,87 empenhados em 12 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 30,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4368",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36141637.87,
         "transferenciasEspeciaisPct": 0,
@@ -13432,17 +13425,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 86.87,
+        "valor": 86.54,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 446.541,39 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 444.871,49 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 69,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220645",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 446541.39,
+        "totalAno": 444871.49,
         "tetoAnual": 514047.96,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -13469,7 +13462,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -13481,7 +13474,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002539612",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -13491,7 +13484,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "220645",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -13532,8 +13525,8 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 43.091,83",
-      "spendingCeapMonthlyNum": 43091.83,
+      "spendingCeapMonthly": "R$ 43.086,77",
+      "spendingCeapMonthlyNum": 43086.77,
       "limitCeapMonthly": "R$ 42.837,33",
       "limitCeapMonthlyNum": 42837.33,
       "spendingPercentage": 100,
@@ -13547,14 +13540,14 @@ var candidatesData = _root.candidatesData = [
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 517101.9,
-        "notasFiscais": 289,
+        "totalAno": 517041.28,
+        "notasFiscais": 290,
         "mesesComDespesa": 12,
         "tetoMensalUF": 42837.33,
         "maioresDespesas": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 207803.65
+            "valor": 207743.03
           },
           {
             "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
@@ -13565,7 +13558,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 91317.49
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204535"
       }
@@ -14005,7 +13998,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204535",
       "nomeParlamentar": "Sâmia Bomfim",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -14023,7 +14016,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204535/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -14036,72 +14029,72 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 52,
+        "valor": 57,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "52 proposições (47 PL, 5 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 74,
+        "detalhe": "57 proposições (50 PL, 7 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 75,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204535",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
-            "sigla": "PL",
-            "numero": "3782",
+            "sigla": "PLP",
+            "numero": "336",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 14.597, de 14 de junho de 2023 (Lei Geral do Esporte), para vedar a publicidade comercial e o patrocínio de empresas e plataformas digitais destinadas à divulgação de conteúdo pornográfico ou à intermediação de serviços sexuais em eventos esportivos e nos uniformes de clubes e entidades esportivas.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2640428"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3654",
-            "ano": 2026,
-            "ementa": "Altera as Leis nº 9.294, de 15 de julho de 1996 e 14.790, de 29 de dezembro de 2023, para vedar a propaganda comercial de apostas de quota fixa.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2639213"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3191",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 14.192, de 4 de agosto de 2021, e a Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para aperfeiçoar a prevenção e a repressão à violência política contra a mulher praticada por meios digitais.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2633648"
+            "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para vedar a apresentação e a aprovação de emendas parlamentares por comissões permanentes da Câmara dos Deputados, do Senado Federal e do Congresso Nacional, e para estabelecer novos critérios de atualização dos limites das emendas parlamentares individuais e de bancada estadual.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2662695"
           },
           {
             "sigla": "PLP",
-            "numero": "156",
+            "numero": "334",
             "ano": 2026,
-            "ementa": "Altera a Lei Complementar nº 64, de 18 de maio de 1990, para estabelecer hipótese de inelegibilidade decorrente de condenação por crime de homotransfobia.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2629844"
+            "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para vedar a limitação de empenho e movimentação financeira e o bloqueio de dotações orçamentárias destinadas às ações de prevenção e enfrentamento à violência contra as mulheres e ao feminicídio.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2662330"
           },
           {
             "sigla": "PL",
-            "numero": "2581",
+            "numero": "5858",
             "ano": 2026,
-            "ementa": "Altera o Código de Processo Civil e a Lei Geral do Esporte para prever restrição judicial de acesso a eventos esportivos como medida executiva coercitiva em caso de inadimplemento de obrigação alimentar.",
-            "situacao": "Aguardando Parecer",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2627516"
+            "ementa": "Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, a Lei Complementar nº 150, de 1º de junho de 2015, a Lei nº 13.475, de 28 de agosto de 2017, e a Lei nº 14.597, de 14 de junho de 2023, para determinar que a duração das férias anuais seja computada em dias úteis.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2653974"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5773",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 9.504, de 30 de setembro de 1997, para exigir declaração sobre a titularidade de passaporte estrangeiro por candidatos a cargos eletivos.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2651092"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5650",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 14.601, de 19 de junho de 2023, para dispor sobre o reajuste anual dos valores do Programa Bolsa Família e instituir política de valorização real.",
+            "situacao": "Tramitando em Conjunto",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2648811"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 31477615.11,
+        "valor": 31850456.26,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 31.477.615,11 pagos (inclui restos a pagar) de R$ 35.803.445,74 empenhados em 21 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 36,
+        "detalhe": "R$ 31.850.456,26 pagos (inclui restos a pagar) de R$ 35.803.445,74 empenhados em 21 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 32,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4130",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 35803445.74,
         "transferenciasEspeciaisPct": 0,
@@ -14109,17 +14102,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 100.59,
+        "valor": 100.58,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 517.101,90 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 517.041,28 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 18,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204535",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 517101.9,
+        "totalAno": 517041.28,
         "tetoAnual": 514047.96,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -14146,7 +14139,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -14158,7 +14151,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002539604",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -14168,7 +14161,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "204535",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -14242,7 +14235,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 37103.92
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/156190"
       }
@@ -14682,7 +14675,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "156190",
       "nomeParlamentar": "Marcel van Hattem",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -14700,7 +14693,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/156190/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -14717,11 +14710,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "48 proposições (44 PL, 4 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 71,
+        "percentil": 70,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=156190",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -14747,7 +14740,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3785",
             "ano": 2026,
             "ementa": "Institui o Programa Conecta Trabalho (CONECTA), com a finalidade de ampliar o acesso à educação profissional e tecnológica e ao mercado de trabalho.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2640435"
           },
           {
@@ -14755,7 +14748,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3784",
             "ano": 2026,
             "ementa": "Altera a Lei nº 8.036, de 11 de maio de 1990, para estabelecer remuneração mínima das contas vinculadas do Fundo de Garantia do Tempo de Serviço (FGTS) correspondente à variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA) acrescida dos juros legais.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2640434"
           },
           {
@@ -14763,22 +14756,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "3752",
             "ano": 2026,
             "ementa": "Estabelece mecanismos para assegurar o atendimento tempestivo no âmbito do Sistema Único de Saúde (SUS), disciplina o aproveitamento de exames realizados na rede privada e institui medidas para os casos de descumprimento dos prazos de referência.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2640024"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 23771107.68,
+        "valor": 23841735.92,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 23.771.107,68 pagos (inclui restos a pagar) de R$ 37.245.716,72 empenhados em 8 emendas de 2025; 20,94% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "detalhe": "R$ 23.841.735,92 pagos (inclui restos a pagar) de R$ 37.245.716,72 empenhados em 8 emendas de 2025; 20,94% do empenhado em Transferências Especiais (\"emenda Pix\").",
         "percentil": 7,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4116",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37245716.72,
         "transferenciasEspeciaisPct": 20.94,
@@ -14794,7 +14787,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/156190",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 275729.25,
         "tetoAnual": 560036.4,
@@ -14823,7 +14816,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -14835,7 +14828,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "210002547819",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RS"
     },
     "status": {
@@ -14845,7 +14838,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RS",
       "idOficial": "156190",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -14919,7 +14912,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 58350.55
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/178975"
       }
@@ -15359,7 +15352,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "178975",
       "nomeParlamentar": "Baleia Rossi",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -15377,7 +15370,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/178975/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -15390,19 +15383,35 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 16,
+        "valor": 18,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "16 proposições (16 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 24,
+        "detalhe": "18 proposições (17 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 25,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=178975",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "5913",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 8.742, de 7 de dezembro de 1993 (Lei Orgânica da Assistência Social), para dispor sobre a dedução dos rendimentos do trabalho do cuidador familiar no cálculo da renda familiar para fins de concessão do benefício de prestação continuada e a manutenção temporária do benefício em caso de elevação da renda familiar decorrente de trabalho.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2655598"
+          },
+          {
+            "sigla": "PLP",
+            "numero": "281",
+            "ano": 2026,
+            "ementa": "Institui o Regime Especial de Regularização Fiscal e de Transação de Créditos Públicos para Santas Casas de Misericórdia, hospitais filantrópicos e demais entidades beneficentes de assistência à saúde; estabelece condições especiais de parcelamento de débitos federais, disciplina a repactuação de débitos do Fundo de Garantia do Tempo de Serviço — FGTS, cria regime transitório de regularidade fiscal para fins de certificação CEBAS e altera a Lei Complementar nº 187, de 16 de dezembro de 2021, e a Lei nº 13.988, de 14 de abril de 2020",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2649733"
+          },
           {
             "sigla": "PL",
             "numero": "2806",
@@ -15426,22 +15435,6 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Estabelece diretrizes para a atenção à saúde da mulher no climatério e na menopausa, no âmbito do Sistema Único de Saúde, e institui a Semana Nacional de Conscientização sobre o Climatério e a Menopausa.",
             "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2620214"
-          },
-          {
-            "sigla": "PL",
-            "numero": "707",
-            "ano": 2026,
-            "ementa": "Autoriza o sepultamento de animais domésticos de estimação em jazigos, túmulos, gavetas, carneiras ou sepulturas pertencentes à família do tutor nos cemitérios públicos e privados e dá outras providências",
-            "situacao": "Tramitando em Conjunto",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2604154"
-          },
-          {
-            "sigla": "PL",
-            "numero": "344",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 8.906, de 4 de julho de 1994 (Estatuto da Advocacia e da OAB), para delimitar o impedimento ao exercício da advocacia pelos membros do Poder Legislativo exclusivamente contra a Fazenda Pública que os remunere",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2601150"
           }
         ],
         "tamanhoGrupo": 105
@@ -15451,11 +15444,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 35.158.206,10 pagos (inclui restos a pagar) de R$ 36.659.295,22 empenhados em 11 emendas de 2025; 28,79% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 61,
+        "percentil": 56,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3052",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36659295.22,
         "transferenciasEspeciaisPct": 28.79,
@@ -15471,7 +15464,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/178975",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 377205.06,
         "tetoAnual": 514047.96,
@@ -15500,7 +15493,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -15512,7 +15505,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002533647",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -15522,7 +15515,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "178975",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -15596,7 +15589,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 14928.75
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/107283"
       }
@@ -16036,7 +16029,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "107283",
       "nomeParlamentar": "Gleisi Hoffmann",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -16054,7 +16047,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/107283/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 12,
@@ -16075,7 +16068,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=107283",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -16085,7 +16078,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "4795",
             "ano": 2026,
             "ementa": "Veda a exportação de animais vivos das espécies bovina, bubalina, ovina, caprina, suína e equídea destinados ao abate ou à engorda para abate no exterior e dispõe sobre as infrações e sanções administrativas correspondentes.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2641610"
           },
           {
@@ -16109,7 +16102,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "2000",
             "ano": 2026,
             "ementa": "Declara persona non grata, em todo o território nacional, o senhor Paolo Zampolli, e estabelece impedimento de ingresso e permanência no Brasil, em razão de manifestações discriminatórias, misóginas e ofensivas à dignidade do povo brasileiro.",
-            "situacao": "Ag. Análise de Inconstitucionalidade",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
             "url": "https://www.camara.leg.br/propostas-legislativas/2618657"
           },
           {
@@ -16124,15 +16117,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 29966003.75,
+        "valor": 31109510.58,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 29.966.003,75 pagos (inclui restos a pagar) de R$ 33.270.944,05 empenhados em 19 emendas de 2025; 15,17% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "detalhe": "R$ 31.109.510,58 pagos (inclui restos a pagar) de R$ 33.270.944,05 empenhados em 19 emendas de 2025; 15,17% do empenhado em Transferências Especiais (\"emenda Pix\").",
         "percentil": 27,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4011",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 33270944.05,
         "transferenciasEspeciaisPct": 15.17,
@@ -16148,7 +16141,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/107283",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 91691.78,
         "tetoAnual": 535987.92,
@@ -16177,7 +16170,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -16186,7 +16179,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PR",
       "idOficial": "107283",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -16260,7 +16253,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 104015.91
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/74784"
       }
@@ -16691,7 +16684,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "74784",
       "nomeParlamentar": "Luiza Erundina",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -16709,7 +16702,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/74784/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -16730,7 +16723,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=74784",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -16771,15 +16764,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 27575148.06,
+        "valor": 28267411.71,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 27.575.148,06 pagos (inclui restos a pagar) de R$ 35.600.895,90 empenhados em 18 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "detalhe": "R$ 28.267.411,71 pagos (inclui restos a pagar) de R$ 35.600.895,90 empenhados em 18 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
         "percentil": 14,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3611",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 35600895.9,
         "transferenciasEspeciaisPct": 0,
@@ -16791,11 +16784,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 480.299,12 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 62,
+        "percentil": 61,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/74784",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 480299.12,
         "tetoAnual": 514047.96,
@@ -16824,7 +16817,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Estadual",
@@ -16836,7 +16829,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002539934",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -16846,7 +16839,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "74784",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -16887,12 +16880,12 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 39.183,33",
-      "spendingCeapMonthlyNum": 39183.33,
+      "spendingCeapMonthly": "R$ 39.129,06",
+      "spendingCeapMonthlyNum": 39129.06,
       "limitCeapMonthly": "R$ 41.886,51",
       "limitCeapMonthlyNum": 41886.51,
-      "spendingPercentage": 94,
-      "savedCeapTotal": "R$ 32.438,22",
+      "spendingPercentage": 93,
+      "savedCeapTotal": "R$ 33.089,38",
       "civicConversion": {
         "costPerMinute": "R$ 0,54 / min",
         "costPerCitizenYear": "R$ 0,004 / ano",
@@ -16902,14 +16895,14 @@ var candidatesData = _root.candidatesData = [
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 470199.9,
-        "notasFiscais": 413,
+        "totalAno": 469548.74,
+        "notasFiscais": 416,
         "mesesComDespesa": 12,
         "tetoMensalUF": 41886.51,
         "maioresDespesas": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 184226.63
+            "valor": 183575.47
           },
           {
             "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
@@ -16920,7 +16913,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 88974.88
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220623"
       }
@@ -17360,7 +17353,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220623",
       "nomeParlamentar": "Duda Salabert",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -17378,7 +17371,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220623/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -17391,15 +17384,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 125,
+        "valor": 132,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "125 proposições (123 PL, 2 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
+        "detalhe": "132 proposições (130 PL, 2 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
         "percentil": 96,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220623",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 2,
         "periodo": "2023-02-01 a hoje",
@@ -17422,41 +17415,41 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
-            "numero": "5515",
+            "numero": "6082",
             "ano": 2026,
-            "ementa": "Denomina “Aeroporto Internacional de São Paulo/Guarulhos – Lito Sousa” o aeroporto internacional localizado no Município de Guarulhos, Estado de São Paulo.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2647292"
+            "ementa": "Altera a Lei nº 14.850, de 2 de maio de 2024, que institui a Política Nacional de Qualidade do Ar, para dispor sobre o conteúdo mínimo do Plano para Episódios Críticos de Poluição do Ar e instituir o Protocolo Nacional de Resposta à Fumaça, e a Lei nº 11.947, de 16 de junho de 2009, para assegurar a alimentação escolar durante a suspensão de aulas em razão de episódio crítico de poluição do ar.",
+            "situacao": "Aguardando Chancela e Publicação do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2661729"
           },
           {
             "sigla": "PL",
-            "numero": "5514",
+            "numero": "6050",
             "ano": 2026,
-            "ementa": "Altera o Decreto-Lei nº 5452, de 1º maio de 1943, a Lei nº 8.112, de 11 de dezembro de 1990, a Lei nº 8.213, de 24 de julho de 1991 e a Lei nº 11.770, de 9 de setembro de 2008, para instituir a licença parentalidade compartilhada.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2647291"
+            "ementa": "Altera a Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para fixar em dezoito anos a idade mínima para o casamento e suprimir a possibilidade de casamento de adolescentes mediante autorização dos pais ou representantes legais ou suprimento judicial.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2661003"
           },
           {
             "sigla": "PL",
-            "numero": "5504",
+            "numero": "6023",
             "ano": 2026,
-            "ementa": "Dispõe sobre o incentivo e a regulamentação da Mineração Urbana; institui a prioridade de aproveitamento de recursos de fontes secundárias; estabelece a obrigatoriedade de se considerar a disponibilidade de minerais a partir de fontes secundárias; e, estabelece a restrição de concessão de lavra e de licença ambiental para a extração de minerais disponíveis no passivo urbano.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2647275"
+            "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, para determinar que os dias de trabalho educacional e de efetivo trabalho escolar na educação básica ocorram exclusivamente em dias úteis.",
+            "situacao": "Aguardando Chancela e Publicação do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660729"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 28762028.16,
+        "valor": 29767789.18,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 28.762.028,16 pagos (inclui restos a pagar) de R$ 37.257.154,73 empenhados em 23 emendas de 2025; 7,86% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 20,
+        "detalhe": "R$ 29.767.789,18 pagos (inclui restos a pagar) de R$ 37.257.154,73 empenhados em 23 emendas de 2025; 7,86% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 16,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4366",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37257154.73,
         "transferenciasEspeciaisPct": 7.86,
@@ -17464,17 +17457,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 93.55,
+        "valor": 93.42,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 470.199,90 gastos de um teto anual de R$ 502.638,12 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 60,
+        "detalhe": "R$ 469.548,74 gastos de um teto anual de R$ 502.638,12 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 62,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220623",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 470199.9,
+        "totalAno": 469548.74,
         "tetoAnual": 502638.12,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -17501,7 +17494,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -17513,7 +17506,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002539728",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -17523,7 +17516,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "MG",
       "idOficial": "220623",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -17597,7 +17590,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 80643.3
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/160601"
       }
@@ -18037,7 +18030,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "160601",
       "nomeParlamentar": "Pr. Marco Feliciano",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -18055,7 +18048,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/160601/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -18072,11 +18065,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "25 proposições (25 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 43,
+        "percentil": 40,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=160601",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -18086,7 +18079,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5046",
             "ano": 2026,
             "ementa": "Altera a Lei nº 11.340, de 07 de agosto de 2006, e a Lei nº 14.344, de 24 de maio de 2022, para estabelecer avaliação obrigatória de risco e proteção imediata de crianças e adolescentes em contexto de violência doméstica e familiar, e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2643364"
           },
           {
@@ -18133,7 +18126,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2812",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275983.08,
         "transferenciasEspeciaisPct": 23.88,
@@ -18145,11 +18138,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 508.248,34 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 36,
+        "percentil": 34,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/160601",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 508248.34,
         "tetoAnual": 514047.96,
@@ -18178,7 +18171,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -18187,7 +18180,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "160601",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -18261,7 +18254,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 63925.86
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220655"
       }
@@ -18701,7 +18694,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220655",
       "nomeParlamentar": "Mario Frias",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -18719,7 +18712,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220655/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -18736,11 +18729,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "20 proposições (20 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 32,
+        "percentil": 30,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220655",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -18750,7 +18743,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3778",
             "ano": 2026,
             "ementa": "Altera a Lei nº 7.960, de 21 de dezembro de 1989, para disciplinar prazo diferenciado da prisão temporária em investigações de organizações criminosas e associações criminosas de elevada complexidade, que demandem técnicas especiais de obtenção de prova.",
-            "situacao": "Aguardando Designação de Relator(a)",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2640325"
           },
           {
@@ -18774,7 +18767,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "4823",
             "ano": 2025,
             "ementa": "Institui, em âmbito nacional, o Sistema de Alerta Infantil Imediato (SAII) para difusão célere de informações sobre crianças e adolescentes desaparecidos em risco, e para recebimento e encaminhamento de denúncias de aliciamento infantil em ambientes digitais, por meio das redes de telefonia celular, plataformas digitais e meios oficiais, e dá outras providências.",
-            "situacao": "Aguardando Parecer",
+            "situacao": "Pronta para Pauta",
             "url": "https://www.camara.leg.br/propostas-legislativas/2565464"
           },
           {
@@ -18789,15 +18782,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 33056020.39,
+        "valor": 37074020.39,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 33.056.020,39 pagos (inclui restos a pagar) de R$ 37.270.472,89 empenhados em 12 emendas de 2025; 1,07% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 41,
+        "detalhe": "R$ 37.074.020,39 pagos (inclui restos a pagar) de R$ 37.270.472,89 empenhados em 12 emendas de 2025; 1,07% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 87,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4423",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37270472.89,
         "transferenciasEspeciaisPct": 1.07,
@@ -18813,7 +18806,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220655",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 423299.42,
         "tetoAnual": 514047.96,
@@ -18842,7 +18835,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -18854,7 +18847,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002535959",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -18864,7 +18857,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "220655",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -18938,7 +18931,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 84751.54
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204526"
       }
@@ -19378,7 +19371,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204526",
       "nomeParlamentar": "Luiz Philippe de Orleans e Bragança",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -19396,7 +19389,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204526/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -19409,25 +19402,33 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 45,
+        "valor": 46,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "45 proposições (38 PL, 7 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "detalhe": "46 proposições (39 PL, 7 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
         "percentil": 68,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204526",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PL",
+            "numero": "6076",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 10.826, de 22 de dezembro de 2003, para simplificar a burocracia dos procedimentos administrativos de aquisição, transferência de propriedade e renovação do registro de armas de fogo, e dá outras providências.",
+            "situacao": "Aguardando Chancela e Publicação do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2661650"
+          },
+          {
+            "sigla": "PL",
             "numero": "5476",
             "ano": 2026,
             "ementa": "Altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), para disciplinar a concessão de tutela provisória e de decisões judiciais que suspendam a eficácia de leis e de atos normativos de efeito geral.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2647153"
           },
           {
@@ -19443,7 +19444,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5233",
             "ano": 2026,
             "ementa": "Dispõe sobre o cancelamento de tombamento de bens integrantes do patrimônio cultural brasileiro no âmbito federal, estabelece requisitos para a transferência definitiva de bens culturais da União ao exterior e revoga o Decreto-Lei nº 3.866, de 29 de novembro de 1941.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2644975"
           },
           {
@@ -19453,28 +19454,20 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Altera o Código Penal e a legislação penal especial para estabelecer causas de aumento de pena aos crimes praticados com emprego de aeronave remotamente pilotada, veículo aéreo não tripulado ou sistema remoto equivalente.",
             "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2638938"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3297",
-            "ano": 2026,
-            "ementa": "Dispõe sobre o uso civil de aeromodelos, fixa regras proporcionais para sua operação e dá outras providências.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2635352"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 20350246.56,
+        "valor": 22527257.11,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 20.350.246,56 pagos (inclui restos a pagar) de R$ 33.530.823,42 empenhados em 21 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 3,
+        "detalhe": "R$ 22.527.257,11 pagos (inclui restos a pagar) de R$ 33.530.823,42 empenhados em 21 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 4,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4036",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 33530823.42,
         "transferenciasEspeciaisPct": 0,
@@ -19490,7 +19483,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204526",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 517874.96,
         "tetoAnual": 514047.96,
@@ -19519,7 +19512,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -19528,7 +19521,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "204526",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -19602,7 +19595,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 105916.61
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/206018"
       }
@@ -20042,7 +20035,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "206018",
       "nomeParlamentar": "Célia Xakriabá",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -20060,7 +20053,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/206018/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -20073,15 +20066,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 46,
+        "valor": 47,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "46 proposições (45 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
+        "detalhe": "47 proposições (46 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
         "percentil": 69,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=206018",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 2,
         "periodo": "2023-02-01 a hoje",
@@ -20104,10 +20097,18 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "5553",
+            "ano": 2026,
+            "ementa": "Institui diretrizes nacionais para a prevenção e a gestão de riscos psicossociais no trabalho dos profissionais do Sistema Único de Assistência Social – SUAS.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2647525"
+          },
+          {
+            "sigla": "PL",
             "numero": "5326",
             "ano": 2026,
             "ementa": "Dispõe sobre vedação aos empreendedores minerários de patrocinarem e apoiarem eventos e iniciativas culturais, esportivas, educacionais e comunitárias, promovidas por entidades públicas e/ou privadas, durante a tramitação do licenciamento ambiental.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646284"
           },
           {
@@ -20115,30 +20116,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "5313",
             "ano": 2026,
             "ementa": "Institui a Política Nacional de Atenção Integral à Saúde das Mulheres no Climatério e na Menopausa, no âmbito do Sistema Único de Saúde – SUS.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646217"
-          },
-          {
-            "sigla": "PL",
-            "numero": "5312",
-            "ano": 2026,
-            "ementa": "Acrescenta os §§ 3º a 6º ao art. 12 da Lei nº 9.433, de 8 de janeiro de 1997, que tratam de outorga de uso de águas subterrâneas no semiárido brasileiro.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2646216"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 31147345.43,
+        "valor": 33228185.66,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 31.147.345,43 pagos (inclui restos a pagar) de R$ 36.475.309,07 empenhados em 24 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 33,
+        "detalhe": "R$ 33.228.185,66 pagos (inclui restos a pagar) de R$ 36.475.309,07 empenhados em 24 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 37,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4322",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36475309.07,
         "transferenciasEspeciaisPct": 0,
@@ -20150,11 +20143,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 491.539,49 gastos de um teto anual de R$ 502.638,12 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 41,
+        "percentil": 40,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/206018",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 491539.49,
         "tetoAnual": 502638.12,
@@ -20183,7 +20176,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -20195,7 +20188,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002539741",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -20205,7 +20198,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "MG",
       "idOficial": "206018",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -20279,7 +20272,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 31669.5
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/74171"
       }
@@ -20719,7 +20712,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "74171",
       "nomeParlamentar": "Chico Alencar",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -20737,7 +20730,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/74171/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -20750,25 +20743,33 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 50,
+        "valor": 51,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "50 proposições (47 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 73,
+        "detalhe": "51 proposições (47 PL, 4 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 72,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=74171",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
+            "sigla": "PLP",
+            "numero": "276",
+            "ano": 2026,
+            "ementa": "Altera a Lei Complementar nº 64, de 18 de maio de 1990, para estabelecer prazo para o julgamento definitivo dos processos relativos à elegibilidade de candidatas e candidatos.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2649538"
+          },
+          {
             "sigla": "PL",
             "numero": "5483",
             "ano": 2026,
             "ementa": "Reconhece as expressões culturais e populares dedicadas a Nossa Senhora Aparecida, Padroeira do Brasil, como Patrimônio Cultural Imaterial do Brasil.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2647188"
           },
           {
@@ -20776,7 +20777,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5401",
             "ano": 2026,
             "ementa": "Proíbe, em todo o território nacional, a exploração de jogos de cassino on-line, na modalidade de apostas de quota fixa ou similares,com objetivo central de proteção da família, e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646821"
           },
           {
@@ -20784,7 +20785,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "232",
             "ano": 2026,
             "ementa": "Altera a Lei Complementar nº 210, de 2024, para estabelecer a obrigatoriedade de apresentação e aprovação prévia de plano de trabalho como condição indispensável para a liberação de recursos de emendas individuais impositivas executadas na modalidade de transferências especiais, e dá outras providências.",
-            "situacao": "Aguardando Autorização do Despacho",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2642856"
           },
           {
@@ -20792,30 +20793,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "3589",
             "ano": 2026,
             "ementa": "Dispõe sobre a alteração da Lei nº 8.987, de 13 de fevereiro de 1995, e da Lei nº 8.078, de 11 de setembro de 1990, para garantir o desconto proporcional automático em caso de interrupção de serviço prestado pelas concessionárias e permissionárias de serviços públicos essenciais.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2638374"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3526",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 8.429, de 2 de junho de 1992 (Lei de Improbidade Administrativa), para caracterizar como ato de improbidade administrativa que importa em enriquecimento ilícito o recebimento, por agente público detentor de mandato eletivo, de vantagens pessoais custeadas por interessado perante os Poderes da República, bem como para estabelecer a obrigatoriedade de comprovação da origem lícita de valores em espécie mantidos por agentes públicos, e dá outras providências.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2637613"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 28995643.08,
+        "valor": 29787354.22,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 28.995.643,08 pagos (inclui restos a pagar) de R$ 36.672.111,57 empenhados em 25 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 21,
+        "detalhe": "R$ 29.787.354,22 pagos (inclui restos a pagar) de R$ 36.672.111,57 empenhados em 25 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 18,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=1468",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36672111.57,
         "transferenciasEspeciaisPct": 0,
@@ -20831,7 +20824,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/74171",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 504842.38,
         "tetoAnual": 498645.24,
@@ -20860,7 +20853,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -20872,7 +20865,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "190002536144",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RJ"
     },
     "status": {
@@ -20882,7 +20875,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RJ",
       "idOficial": "74171",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -20956,7 +20949,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 103219.97
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220639"
       }
@@ -21387,7 +21380,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220639",
       "nomeParlamentar": "Guilherme Boulos",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Licença",
       "campos": [
         "identidade",
@@ -21405,7 +21398,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220639/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 100,
@@ -21421,16 +21414,24 @@ var candidatesData = _root.candidatesData = [
         "valor": 33,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "33 proposições (29 PL, 4 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 55,
+        "detalhe": "33 proposições (29 PL, 4 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 51,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220639",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
-        "transformadasEmLei": 0,
+        "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "4035",
+            "ano": 2023,
+            "ementa": "Institui Agosto como mês de combate às desigualdades.",
+            "situacao": "Transformado em Norma Jurídica",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2381043"
+          },
           {
             "sigla": "PL",
             "numero": "4788",
@@ -21444,7 +21445,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "157",
             "ano": 2025,
             "ementa": "Institui a Contribuição Social Digital – CSD, destinada a financiar iniciativas de fortalecimento da infraestrutura, desenvolvimento e capacitação tecnológicos e de novo instrumento de transferência de renda a ser criado nomeado PIX das big techs para os usuários de plataformas brasileiros.",
-            "situacao": "Aguardando Parecer",
+            "situacao": "Pronta para Pauta",
             "url": "https://www.camara.leg.br/propostas-legislativas/2538793"
           },
           {
@@ -21462,28 +21463,20 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Dispõe sobre o valor mínimo de remuneração para serviços de trabalhadores de plataformas digitais de entregas e mototaxistas, estabelece regras de transparência, cria obrigação de seguro de acidentes e dá outras providências.",
             "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2515591"
-          },
-          {
-            "sigla": "PLP",
-            "numero": "101",
-            "ano": 2025,
-            "ementa": "Dispõe sobre a equiparação dos critérios de cálculo do benefício de seguro-desemprego das empregadas domésticas às demais categorias de empregados.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2500531"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 25533476.49,
+        "valor": 28466113.18,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 25.533.476,49 pagos (inclui restos a pagar) de R$ 29.863.841,25 empenhados em 22 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 8,
+        "detalhe": "R$ 28.466.113,18 pagos (inclui restos a pagar) de R$ 29.863.841,25 empenhados em 22 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 15,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4386",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 29863841.25,
         "transferenciasEspeciaisPct": 0,
@@ -21499,7 +21492,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220639",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 426092.31,
         "tetoAnual": 514047.96,
@@ -21528,7 +21521,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "licenciado",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "licenciado",
@@ -21537,7 +21530,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "220639",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -21611,7 +21604,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 137645.9
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/74646"
       }
@@ -22051,7 +22044,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "74646",
       "nomeParlamentar": "Aécio Neves",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -22065,11 +22058,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "8 proposições (6 PL, 2 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 17,
+        "percentil": 16,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=74646",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -22079,7 +22072,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3545",
             "ano": 2026,
             "ementa": "Altera a Lei nº 14.790, de 29 de dezembro de 2023, para proibir, em todos os meios de comunicação social e de comunicação em massa, incluídos o rádio, a televisão, os serviços de acesso condicionado, os serviços de streaming, as redes sociais e os demais provedores de aplicação de internet e os outdoors, quaisquer ações de comunicação social, de publicidade, de propaganda, de marketing, de merchandising e de patrocínio envolvendo agentes operadores de apostas de quota fixa, excetuadas as hipóteses expressamente previstas nesta Lei.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2637990"
           },
           {
@@ -22118,15 +22111,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 36110041.48,
+        "valor": 36135041.48,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 36.110.041,48 pagos (inclui restos a pagar) de R$ 36.629.006,98 empenhados em 6 emendas de 2025; 31,21% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 72,
+        "detalhe": "R$ 36.135.041,48 pagos (inclui restos a pagar) de R$ 36.629.006,98 empenhados em 6 emendas de 2025; 31,21% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 68,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=1349",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36629006.98,
         "transferenciasEspeciaisPct": 31.21,
@@ -22142,7 +22135,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/74646",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 500228.85,
         "tetoAnual": 502638.12,
@@ -22158,7 +22151,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/74646/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -22192,7 +22185,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -22204,7 +22197,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002554332",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -22214,7 +22207,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "MG",
       "idOficial": "74646",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -22288,7 +22281,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 115676.97
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/74848"
       }
@@ -22728,7 +22721,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "74848",
       "nomeParlamentar": "Jandira Feghali",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -22746,7 +22739,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/74848/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -22759,15 +22752,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 17,
+        "valor": 18,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "17 proposições (17 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 26,
+        "detalhe": "18 proposições (18 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 25,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=74848",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -22782,10 +22775,18 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "5914",
+            "ano": 2026,
+            "ementa": "Institui o Fundo Soberano de Desenvolvimento Nacional (FSDN) e estabelece diretrizes para sua organização, governança, gestão e aplicação de recursos.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2655613"
+          },
+          {
+            "sigla": "PL",
             "numero": "5493",
             "ano": 2026,
             "ementa": "Veda o controle ou a limitação, pelo empregador, do uso do banheiro durante a jornada de trabalho do empregado.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2647206"
           },
           {
@@ -22793,7 +22794,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5411",
             "ano": 2026,
             "ementa": "Dispõe sobre as empresas de contratação e colocação de gente do mar, sobre o emprego da gente do mar brasileira em embarcações de bandeira estrangeira autorizadas a operar em águas jurisdicionais brasileiras, sobre o direito ao desembarque ou à repatriação e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646837"
           },
           {
@@ -22801,30 +22802,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "5072",
             "ano": 2026,
             "ementa": "Institui o Passe Enem, benefício tarifário destinado a assegurar gratuidade no transporte público coletivo aos participantes do Exame Nacional do Ensino Médio nos dias de aplicação das provas, e dispõe sobre seu custeio pela União.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Apreciação pelo Senado Federal",
             "url": "https://www.camara.leg.br/propostas-legislativas/2643736"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3612",
-            "ano": 2026,
-            "ementa": "Dispõe sobre a proteção dos consumidores adquirentes de jogos eletrônicos, a preservação do patrimônio cultural digital brasileiro, estabelece obrigações aos fornecedores em caso de descontinuidade de serviços essenciais ao funcionamento de jogos digitais, e altera as Leis nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor) e nº 14.852, de 3 de maio de 2024 (Marco Legal para a Indústria de Jogos Eletrônicos).",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2638495"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 21309775.42,
+        "valor": 22618946.97,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 21.309.775,42 pagos (inclui restos a pagar) de R$ 36.275.218,07 empenhados em 24 emendas de 2025; 3,86% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 4,
+        "detalhe": "R$ 22.618.946,97 pagos (inclui restos a pagar) de R$ 36.275.218,07 empenhados em 24 emendas de 2025; 3,86% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 5,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=1775",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36275218.07,
         "transferenciasEspeciaisPct": 3.86,
@@ -22836,11 +22829,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 493.951,95 gastos de um teto anual de R$ 498.645,24 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 35,
+        "percentil": 32,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/74848",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 493951.95,
         "tetoAnual": 498645.24,
@@ -22869,7 +22862,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -22881,7 +22874,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "190002543096",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RJ"
     },
     "status": {
@@ -22891,7 +22884,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RJ",
       "idOficial": "74848",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -22965,7 +22958,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 52050.9
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220633"
       }
@@ -23405,7 +23398,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220633",
       "nomeParlamentar": "Ricardo Salles",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -23423,7 +23416,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220633/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -23444,7 +23437,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220633",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -23477,15 +23470,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 22377129.48,
+        "valor": 23691056.28,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 22.377.129,48 pagos (inclui restos a pagar) de R$ 36.885.832,00 empenhados em 5 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "detalhe": "R$ 23.691.056,28 pagos (inclui restos a pagar) de R$ 36.885.832,00 empenhados em 5 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
         "percentil": 6,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4461",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36885832,
         "transferenciasEspeciaisPct": 0,
@@ -23497,11 +23490,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 522.678,85 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 13,
+        "percentil": 12,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220633",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 522678.85,
         "tetoAnual": 514047.96,
@@ -23530,7 +23523,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -23539,7 +23532,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "220633",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -23580,12 +23573,12 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 41.753,53",
-      "spendingCeapMonthlyNum": 41753.53,
+      "spendingCeapMonthly": "R$ 41.745,74",
+      "spendingCeapMonthlyNum": 41745.74,
       "limitCeapMonthly": "R$ 42.837,33",
       "limitCeapMonthlyNum": 42837.33,
       "spendingPercentage": 97,
-      "savedCeapTotal": "R$ 13.005,59",
+      "savedCeapTotal": "R$ 13.099,08",
       "civicConversion": {
         "costPerMinute": "R$ 0,54 / min",
         "costPerCitizenYear": "R$ 0,004 / ano",
@@ -23595,8 +23588,8 @@ var candidatesData = _root.candidatesData = [
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 501042.37,
-        "notasFiscais": 283,
+        "totalAno": 500948.88,
+        "notasFiscais": 285,
         "mesesComDespesa": 12,
         "tetoMensalUF": 42837.33,
         "maioresDespesas": [
@@ -23606,14 +23599,14 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 118840
+            "valor": 118746.51
           },
           {
             "tipo": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
             "valor": 53131.94
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/178987"
       }
@@ -24053,7 +24046,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "178987",
       "nomeParlamentar": "Orlando Silva",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -24071,7 +24064,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/178987/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -24084,19 +24077,27 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 17,
+        "valor": 18,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "17 proposições (16 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 26,
+        "detalhe": "18 proposições (17 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 25,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=178987",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "6431",
+            "ano": 2026,
+            "ementa": "Acrescenta o Capítulo IV-A à Lei nº 13.848, de 25 de junho de 2019, para instituir as Câmaras Técnicas Intersetoriais como mecanismo de coordenação vinculante de competências concorrentes entre agências reguladoras federais em matérias transversais.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2667307"
+          },
           {
             "sigla": "PL",
             "numero": "3690",
@@ -24118,7 +24119,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "2607",
             "ano": 2026,
             "ementa": "Institui o Dia Nacional das Batalhas de Rima, das Rodas Culturais, da Cultura Hip Hop e das Culturas Urbanas Populares, estabelece diretrizes para sua valorização e reconhecimento como manifestações culturais de interesse social e dá outras providências.",
-            "situacao": "Aguardando Parecer",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2627759"
           },
           {
@@ -24128,14 +24129,6 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Institui a Política Nacional de Incentivo ao Passe Livre no Transporte Público Coletivo Urbano, cria o Programa Nacional de Incentivo ao Passe Livre – PNIPL, altera a Lei nº 12.587, de 3 de janeiro de 2012, e dá outras providências.",
             "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2623257"
-          },
-          {
-            "sigla": "PL",
-            "numero": "2282",
-            "ano": 2026,
-            "ementa": "Altera a Consolidação das Leis do Trabalho – CLT, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, para dispor sobre os intervalos intrajornada aplicáveis aos trabalhadores em atividades de teleatendimento, telemarketing e serviços correlatos.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2623253"
           }
         ],
         "tamanhoGrupo": 105
@@ -24145,11 +24138,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 36.776.307,94 pagos (inclui restos a pagar) de R$ 37.275.922,90 empenhados em 15 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 82,
+        "percentil": 80,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3737",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275922.9,
         "transferenciasEspeciaisPct": 0,
@@ -24157,17 +24150,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 97.47,
+        "valor": 97.45,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 501.042,37 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 500.948,88 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 44,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/178987",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 501042.37,
+        "totalAno": 500948.88,
         "tetoAnual": 514047.96,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -24194,7 +24187,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -24206,7 +24199,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002536755",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -24216,7 +24209,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "178987",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -24290,7 +24283,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 26144
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204507"
       }
@@ -24730,7 +24723,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204507",
       "nomeParlamentar": "Carla Zambelli",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Vacância",
       "campos": [
         "identidade",
@@ -24748,7 +24741,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204507/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 76,
@@ -24765,11 +24758,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "19 proposições (19 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 29,
+        "percentil": 27,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204507",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -24822,11 +24815,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 26.600.000,00 pagos (inclui restos a pagar) de R$ 27.100.000,00 empenhados em 4 emendas de 2025; 32,84% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 13,
+        "percentil": 10,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3928",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 27100000,
         "transferenciasEspeciaisPct": 32.84,
@@ -24842,7 +24835,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204507",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 227775.02,
         "tetoAnual": 514047.96,
@@ -24871,13 +24864,13 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato em exercício (Câmara dos Deputados: Vacância)",
       "fonte": "Câmara dos Deputados",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -24925,8 +24918,8 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 46.878,01",
-      "spendingCeapMonthlyNum": 46878.01,
+      "spendingCeapMonthly": "R$ 46.833,21",
+      "spendingCeapMonthlyNum": 46833.21,
       "limitCeapMonthly": "R$ 46.669,70",
       "limitCeapMonthlyNum": 46669.7,
       "spendingPercentage": 100,
@@ -24940,8 +24933,8 @@ var candidatesData = _root.candidatesData = [
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 562536.13,
-        "notasFiscais": 959,
+        "totalAno": 561998.56,
+        "notasFiscais": 960,
         "mesesComDespesa": 12,
         "tetoMensalUF": 46669.7,
         "maioresDespesas": [
@@ -24958,7 +24951,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 95854.43
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/74398"
       }
@@ -25398,7 +25391,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "74398",
       "nomeParlamentar": "Maria do Rosário",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -25416,7 +25409,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/74398/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -25429,15 +25422,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 41,
+        "valor": 42,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "41 proposições (40 PL, 0 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 64,
+        "detalhe": "42 proposições (41 PL, 0 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 63,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=74398",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -25452,10 +25445,18 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "5677",
+            "ano": 2026,
+            "ementa": "Altera os arts. 1º e 2º da Lei nº 9.029, de 13 de abril de 1995, para vedar práticas discriminatórias fundadas em convicções políticas e eleitorais e proibir a exigência ou devassa de redes sociais privadas de empregados ou candidatos a emprego.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2649196"
+          },
+          {
+            "sigla": "PL",
             "numero": "5030",
             "ano": 2026,
             "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021, para instituir, em âmbito nacional, o mecanismo da \"Conta Vinculada de Adimplemento Social",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2643179"
           },
           {
@@ -25463,7 +25464,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "2493",
             "ano": 2026,
             "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica",
-            "situacao": "Aguardando Parecer",
+            "situacao": "Aguardando Autógrafos na Mesa",
             "url": "https://www.camara.leg.br/propostas-legislativas/2626137"
           },
           {
@@ -25471,30 +25472,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "2016",
             "ano": 2026,
             "ementa": "Declara a Parada Livre de Porto Alegre como Patrimônio Cultural Imaterial do Brasil.",
-            "situacao": "Aguardando Designação de Relator(a)",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2618814"
-          },
-          {
-            "sigla": "PL",
-            "numero": "2015",
-            "ano": 2026,
-            "ementa": "Institui a Política Nacional de Fortalecimento da Cadeia Produtiva da Moda Urbana (Streetwear) e dá outras providências",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2618811"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 30281676.3,
+        "valor": 31563930.27,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 30.281.676,30 pagos (inclui restos a pagar) de R$ 36.076.003,13 empenhados em 24 emendas de 2025; 8,04% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 30,
+        "detalhe": "R$ 31.563.930,27 pagos (inclui restos a pagar) de R$ 36.076.003,13 empenhados em 24 emendas de 2025; 8,04% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 29,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=1983",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36076003.13,
         "transferenciasEspeciaisPct": 8.04,
@@ -25502,17 +25495,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 100.45,
+        "valor": 100.35,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 562.536,13 gastos de um teto anual de R$ 560.036,40 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 20,
+        "detalhe": "R$ 561.998,56 gastos de um teto anual de R$ 560.036,40 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 22,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/74398",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 562536.13,
+        "totalAno": 561998.56,
         "tetoAnual": 560036.4,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -25539,7 +25532,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -25551,7 +25544,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "210002534604",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RS"
     },
     "status": {
@@ -25561,7 +25554,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RS",
       "idOficial": "74398",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -25635,7 +25628,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 78000
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/160976"
       }
@@ -26075,7 +26068,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "160976",
       "nomeParlamentar": "Tiririca",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -26093,7 +26086,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/160976/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -26114,7 +26107,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=160976",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -26159,11 +26152,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 34.289.221,25 pagos (inclui restos a pagar) de R$ 37.275.985,00 empenhados em 3 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 53,
+        "percentil": 44,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2818",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275985,
         "transferenciasEspeciaisPct": 0,
@@ -26179,7 +26172,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/160976",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 482667.29,
         "tetoAnual": 514047.96,
@@ -26208,7 +26201,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -26217,7 +26210,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "160976",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -26291,7 +26284,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 58500
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/165470"
       }
@@ -26731,7 +26724,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "165470",
       "nomeParlamentar": "Rodrigo Valadares",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -26749,7 +26742,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/165470/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -26762,19 +26755,35 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 44,
+        "valor": 46,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "44 proposições (40 PL, 4 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 67,
+        "detalhe": "46 proposições (41 PL, 5 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 68,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=165470",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "6463",
+            "ano": 2026,
+            "ementa": "",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2667434"
+          },
+          {
+            "sigla": "PLP",
+            "numero": "280",
+            "ano": 2026,
+            "ementa": "Altera o art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2649712"
+          },
           {
             "sigla": "PL",
             "numero": "3059",
@@ -26798,22 +26807,6 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei 5.452, de 1º de maio de 1943, e a Lei 8.213, de 24 de julho de 1991, para aperfeiçoar a legislação que trata da aprendizagem, e dá outras providências.",
             "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2617406"
-          },
-          {
-            "sigla": "PL",
-            "numero": "1779",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 14.754, de 12 de dezembro de 2023, para excluir da apuração dos lucros de controladas no exterior os resultados decorrentes da avaliação a valor justo de ativos e passivos.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2615512"
-          },
-          {
-            "sigla": "PLP",
-            "numero": "70",
-            "ano": 2026,
-            "ementa": "Dispõe sobre os procedimentos para o emprego de medidas coercitivas, inclusive o tiro de neutralização, contra embarcações estrangeiras que violem leis e regulamentos de pesca em águas jurisdicionais brasileiras, institui normas de cooperação interagências, e dá outras providências.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2610869"
           }
         ],
         "tamanhoGrupo": 105
@@ -26823,11 +26816,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 37.121.609,47 pagos (inclui restos a pagar) de R$ 37.275.509,47 empenhados em 8 emendas de 2025; 34,88% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 91,
+        "percentil": 89,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4469",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275509.47,
         "transferenciasEspeciaisPct": 34.88,
@@ -26843,7 +26836,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/165470",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 459954.52,
         "tetoAnual": 551196.72,
@@ -26872,7 +26865,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -26884,7 +26877,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "260002551362",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SE"
     },
     "status": {
@@ -26894,7 +26887,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SE",
       "idOficial": "165470",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -26968,7 +26961,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 3819.43
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/92346"
       }
@@ -27435,7 +27428,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "92346",
       "nomeParlamentar": "Eduardo Bolsonaro",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Vacância",
       "campos": [
         "identidade",
@@ -27453,7 +27446,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/92346/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 73,
@@ -27474,7 +27467,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=92346",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -27523,15 +27516,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 25663744.14,
+        "valor": 25882539.74,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 25.663.744,14 pagos (inclui restos a pagar) de R$ 32.644.805,09 empenhados em 13 emendas de 2025; 11,22% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 9,
+        "detalhe": "R$ 25.882.539,74 pagos (inclui restos a pagar) de R$ 32.644.805,09 empenhados em 13 emendas de 2025; 11,22% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 8,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3088",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 32644805.09,
         "transferenciasEspeciaisPct": 11.22,
@@ -27547,7 +27540,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/92346",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 55549.81,
         "tetoAnual": 514047.96,
@@ -27576,13 +27569,13 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato em exercício (Câmara dos Deputados: Vacância)",
       "fonte": "Câmara dos Deputados",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -28060,7 +28053,7 @@ var candidatesData = _root.candidatesData = [
         "attendance"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -28068,7 +28061,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "GOVERNADOR",
       "uf": "PR",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -28080,7 +28073,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Governadores",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=E&co_poder=E&id_ente=41",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 49,
         "idEnte": 41,
@@ -28516,7 +28509,7 @@ var candidatesData = _root.candidatesData = [
         "attendance"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governador",
@@ -28528,7 +28521,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "240002537073",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SC"
     },
     "status": {
@@ -28537,7 +28530,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "GOVERNADOR",
       "uf": "SC",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -28549,7 +28542,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Governadores",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=E&co_poder=E&id_ente=42",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 49,
         "idEnte": 42,
@@ -28985,7 +28978,7 @@ var candidatesData = _root.candidatesData = [
         "attendance"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -28993,7 +28986,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "GOVERNADOR",
       "uf": "DF",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -29005,7 +28998,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Governadores",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=E&co_poder=E&id_ente=53",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 49,
         "idEnte": 53,
@@ -29513,7 +29506,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "6335",
       "nomeParlamentar": "Damares Alves",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -29522,35 +29515,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 89.25,
+        "valor": 89.22,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 83 de 93 votações nominais do Plenário em 2025; 4 ausências justificadas (licença, missão, atividade parlamentar), 6 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 90,
+        "detalhe": "Votou em 91 de 102 votações nominais do Plenário em 2025; 4 ausências justificadas (licença, missão, atividade parlamentar), 7 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 91,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=6335",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 83,
+          "listadas": 102,
+          "votou": 91,
           "justif": 4,
           "naoComp": 0,
-          "presenteSemVoto": 6
+          "presenteSemVoto": 7
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
-        "valor": 64,
+        "valor": 69,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "64 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 3 transformadas em norma jurídica.",
-        "percentil": 86,
+        "detalhe": "69 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 3 transformadas em norma jurídica.",
+        "percentil": 82,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6335",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 3,
         "periodo": "2023-02-01 a hoje",
@@ -29581,38 +29574,38 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
-            "numero": "5497",
+            "numero": "6048",
             "ano": 2026,
-            "ementa": "Altera as Leis nº 8.078, de 11 de setembro de 1990, e nº 10.741, de 1º de outubro de 2003, para promover a acessibilidade, inclusão e segurança da pessoa idosa nos ambientes digitais.",
-            "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175887"
+            "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para dispor sobre o conforto térmico nas escolas de educação básica.",
+            "situacao": "AGUARDANDO RECEBIMENTO DE EMENDAS",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176661"
           },
           {
             "sigla": "PL",
-            "numero": "5453",
+            "numero": "6049",
             "ano": 2026,
-            "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 12.965, de 23 de abril de 2014, para assegurar proteção à dignidade de pessoas falecidas e evitar a exposição indevida de cadáveres, restos mortais e registros relacionados à morte.",
-            "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175854"
+            "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para incluir o ensino da Língua Brasileira de Sinais (Libras) como componente curricular obrigatório nos anos finais do ensino fundamental e no ensino médio.",
+            "situacao": "AGUARDANDO RECEBIMENTO DE EMENDAS",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176662"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 47296499.13,
+        "valor": 48546139.13,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 47.296.499,13 pagos (inclui restos a pagar) de R$ 68.483.464,95 empenhados em 24 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "detalhe": "R$ 48.546.139,13 pagos (inclui restos a pagar) de R$ 68.483.464,95 empenhados em 24 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
         "percentil": 0,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4268",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68483464.95,
         "transferenciasEspeciaisPct": 0,
         "codigoAutor": "4268",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -29635,7 +29628,7 @@ var candidatesData = _root.candidatesData = [
         "attendance"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -29644,7 +29637,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "DF",
       "idOficial": "6335",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -30094,7 +30087,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "6337",
       "nomeParlamentar": "Cleitinho",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -30103,24 +30096,24 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 87.1,
+        "valor": 88.24,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 81 de 93 votações nominais do Plenário em 2025; 0 ausências justificadas (licença, missão, atividade parlamentar), 12 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 81,
+        "detalhe": "Votou em 90 de 102 votações nominais do Plenário em 2025; 0 ausências justificadas (licença, missão, atividade parlamentar), 12 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 84,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=6337",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 81,
+          "listadas": 102,
+          "votou": 90,
           "justif": 0,
           "naoComp": 0,
           "presenteSemVoto": 12
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
         "valor": 183,
@@ -30131,7 +30124,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6337",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -30149,7 +30142,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "2693",
             "ano": 2026,
             "ementa": "Institui a Lei de Proteção da Produção Artesanal e da Agricultura Familiar, estabelece tratamento diferenciado ao pequeno produtor artesanal de alimentos de origem animal e vegetal, dispõe sobre critérios de fiscalização sanitária proporcional e dá outras providências.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174370"
           },
           {
@@ -30173,27 +30166,27 @@ var candidatesData = _root.candidatesData = [
             "numero": "937",
             "ano": 2026,
             "ementa": "Altera a Lei nº 7.116, de 29 de agosto de 1983, para assegurar gratuidade na expedição da segunda via da Carteira de Identidade Nacional (CIN), mediante compensação financeira integral da União aos Estados e ao Distrito Federal.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172907"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
         "valor": 65327559.85,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 65.327.559,85 pagos (inclui restos a pagar) de R$ 67.502.477,85 empenhados em 5 emendas de 2025; 45,44% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 65,
+        "percentil": 67,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4267",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 67502477.85,
         "transferenciasEspeciaisPct": 45.44,
         "codigoAutor": "4267",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -30216,7 +30209,7 @@ var candidatesData = _root.candidatesData = [
         "attendance"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governador",
@@ -30228,7 +30221,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002552296",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -30238,7 +30231,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "MG",
       "idOficial": "6337",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -30327,7 +30320,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 108554.35
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/157130"
       },
@@ -30714,7 +30707,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "157130",
       "nomeParlamentar": "Túlio Gadêlha",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -30732,7 +30725,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/157130/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -30749,11 +30742,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "34 proposições (33 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
-        "percentil": 57,
+        "percentil": 54,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=157130",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 2,
         "periodo": "2023-02-01 a hoje",
@@ -30802,15 +30795,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 32578709.03,
+        "valor": 32881972.8,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 32.578.709,03 pagos (inclui restos a pagar) de R$ 36.772.014,23 empenhados em 14 emendas de 2025; 28,77% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 39,
+        "detalhe": "R$ 32.881.972,80 pagos (inclui restos a pagar) de R$ 36.772.014,23 empenhados em 14 emendas de 2025; 28,77% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 36,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4175",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36772014.23,
         "transferenciasEspeciaisPct": 28.77,
@@ -30822,11 +30815,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 542.228,32 gastos de um teto anual de R$ 569.647,20 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 54,
+        "percentil": 53,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/157130",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 542228.32,
         "tetoAnual": 569647.2,
@@ -30854,7 +30847,7 @@ var candidatesData = _root.candidatesData = [
         "aiSummary"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -30866,7 +30859,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "170002552097",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PE"
     },
     "status": {
@@ -30876,7 +30869,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PE",
       "idOficial": "157130",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -30935,7 +30928,7 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 36.387,30",
+      "spendingCeapMonthly": "R$ 36.074,37",
       "spendingPercentage": 75,
       "civicConversion": {
         "costPerMinute": "R$ 0,52 / min",
@@ -30943,12 +30936,12 @@ var candidatesData = _root.candidatesData = [
         "salariosMinimos": 180,
         "roiText": "R$ 28,50 por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 36387.3,
+      "spendingCeapMonthlyNum": 36074.37,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 436647.58,
-        "notasFiscais": 285,
+        "totalAno": 432892.4,
+        "notasFiscais": 288,
         "mesesComDespesa": 12,
         "tetoMensalUF": 48245.57,
         "maioresDespesas": [
@@ -30958,20 +30951,20 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 170367.17
+            "valor": 166611.99
           },
           {
             "tipo": "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.",
             "valor": 43500
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220657"
       },
       "limitCeapMonthlyNum": 48245.57,
       "limitCeapMonthly": "R$ 48.245,57",
-      "savedCeapTotal": "R$ 142.299,26"
+      "savedCeapTotal": "R$ 146.054,44"
     },
     "campaignFinance": {
       "electionYear": 2022,
@@ -31343,7 +31336,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220657",
       "nomeParlamentar": "André Fernandes",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -31361,7 +31354,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220657/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -31378,11 +31371,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "94 proposições (94 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 92,
+        "percentil": 90,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220657",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -31392,7 +31385,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3603",
             "ano": 2026,
             "ementa": "Altera a Lei nº 11.343, de 23 de agosto de 2006 (Lei de Drogas), para estabelecer a incineração como único meio de destruição de plantações ilícitas e de drogas apreendidas, exigir a inutilização completa do material por combustão, vedar de forma taxativa o enterramento, o soterramento e qualquer método diverso, e assegurar a observância da cadeia de custódia, nos termos dos arts. 158-A a 158-F do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), e dá outras providências.",
-            "situacao": "Aguardando Designação de Relator(a)",
+            "situacao": "Pronta para Pauta",
             "url": "https://www.camara.leg.br/propostas-legislativas/2638440"
           },
           {
@@ -31431,17 +31424,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "cotaParlamentar": {
-        "valor": 75.42,
+        "valor": 74.77,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 436.647,58 gastos de um teto anual de R$ 578.946,84 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 432.892,40 gastos de um teto anual de R$ 578.946,84 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 79,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220657",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 436647.58,
+        "totalAno": 432892.4,
         "tetoAnual": 578946.84,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -31466,7 +31459,7 @@ var candidatesData = _root.candidatesData = [
         "aiSummary"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -31478,7 +31471,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "60002536979",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/CE"
     },
     "status": {
@@ -31488,7 +31481,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "CE",
       "idOficial": "220657",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -31577,7 +31570,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 120000
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/178908"
       },
@@ -31964,7 +31957,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "178908",
       "nomeParlamentar": "Delegado Éder Mauro",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -31982,7 +31975,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/178908/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -31999,11 +31992,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "20 proposições (20 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 32,
+        "percentil": 30,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=178908",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -32013,7 +32006,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "2225",
             "ano": 2026,
             "ementa": "DISPÕE SOBRE A PROFISSIONALIZAÇÃO E INSERÇÃO NO MERCADO DE TRABALHO DE PAIS OU RESPONSÁVEIS POR PESSOAS COM DEFICIÊNCIA, EM CASO DE ÓBITO DESTAS.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2622262"
           },
           {
@@ -32037,7 +32030,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "2217",
             "ano": 2026,
             "ementa": "INSTITUI A CAMPANHA PERMANENTE DE COMBATE E PREVENÇÃO À IMPORTUNAÇÃO SEXUAL NO TRANSPORTE COLETIVO",
-            "situacao": "Tramitando em Conjunto",
+            "situacao": "Sem situação informada",
             "url": "https://www.camara.leg.br/propostas-legislativas/2622244"
           },
           {
@@ -32052,15 +32045,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 36996601.18,
+        "valor": 37017173.46,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 36.996.601,18 pagos (inclui restos a pagar) de R$ 37.275.860,93 empenhados em 4 emendas de 2025; 47% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 87,
+        "detalhe": "R$ 37.017.173,46 pagos (inclui restos a pagar) de R$ 37.275.860,93 empenhados em 4 emendas de 2025; 47% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 85,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3082",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275860.93,
         "transferenciasEspeciaisPct": 47,
@@ -32072,11 +32065,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 573.060,98 gastos de um teto anual de R$ 576.255,00 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 31,
+        "percentil": 30,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/178908",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 573060.98,
         "tetoAnual": 576255,
@@ -32104,7 +32097,7 @@ var candidatesData = _root.candidatesData = [
         "aiSummary"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -32116,7 +32109,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "140002544855",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PA"
     },
     "status": {
@@ -32126,7 +32119,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PA",
       "idOficial": "178908",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -32440,7 +32433,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governador",
@@ -32452,14 +32445,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "50002533190",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BA"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -32777,7 +32770,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governador",
@@ -32789,7 +32782,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "50002536314",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BA"
     },
     "status": {
@@ -32798,7 +32791,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "GOVERNADOR",
       "uf": "BA",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -32810,7 +32803,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Governadores",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=E&co_poder=E&id_ente=29",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 49,
         "idEnte": 29,
@@ -33143,7 +33136,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "581",
       "nomeParlamentar": "Jaques Wagner",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -33152,39 +33145,55 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 64.52,
+        "valor": 67.65,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 60 de 93 votações nominais do Plenário em 2025; 27 ausências justificadas (licença, missão, atividade parlamentar), 6 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 43,
+        "detalhe": "Votou em 69 de 102 votações nominais do Plenário em 2025; 27 ausências justificadas (licença, missão, atividade parlamentar), 6 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 41,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=581",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 60,
+          "listadas": 102,
+          "votou": 69,
           "justif": 27,
           "naoComp": 0,
           "presenteSemVoto": 6
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
-        "valor": 11,
+        "valor": 14,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "11 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 14,
+        "detalhe": "14 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 3 transformadas em norma jurídica.",
+        "percentil": 18,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/581",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
-        "transformadasEmLei": 1,
+        "transformadasEmLei": 3,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
+          {
+            "sigla": "PEC",
+            "numero": "26",
+            "ano": 2026,
+            "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências.",
+            "situacao": "TRANSFORMADA EM NORMA JURÍDICA",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176820"
+          },
+          {
+            "sigla": "PLP",
+            "numero": "299",
+            "ano": 2026,
+            "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico; e dá outras providências.",
+            "situacao": "TRANSFORMADA EM NORMA JURÍDICA",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176328"
+          },
           {
             "sigla": "PL",
             "numero": "847",
@@ -33195,54 +33204,38 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "6060",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 6.385, de 7 de dezembro de 1976, e a Lei nº 6.404, de 15 de dezembro de 1976, para dispor sobre a transparência em processos arbitrais e o sistema de tutela privada de direitos de investidores do mercado de valores mobiliários.",
+            "situacao": "AGUARDANDO RECEBIMENTO DE EMENDAS",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176696"
+          },
+          {
+            "sigla": "PL",
             "numero": "2003",
             "ano": 2026,
             "ementa": "Institui a Política Nacional de Cidades Verdes e Resilientes e estabelece diretrizes para a promoção de infraestrutura verde e azul, soluções baseadas na natureza, arborização urbana, proteção da fauna silvestre nativa e conectividade ecológica no meio urbano.",
-            "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173759"
-          },
-          {
-            "sigla": "PL",
-            "numero": "1681",
-            "ano": 2026,
-            "ementa": "Institui a Semana Nacional de Economia Circular e dá outras providências.",
-            "situacao": "REMETIDA À CÂMARA DOS DEPUTADOS",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173532"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4132",
-            "ano": 2025,
-            "ementa": "Dispõe sobre a Política Nacional de Transformação Digital na Agricultura.",
-            "situacao": "PRONTA PARA A PAUTA NA COMISSÃO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169979"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4057",
-            "ano": 2025,
-            "ementa": "Estabelece diretrizes, incentivos e normas para a prática da meliponicultura sustentável no Brasil, e dá outras providências.",
             "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169940"
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173759"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 64621394.39,
+        "valor": 64976508.96,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 64.621.394,39 pagos (inclui restos a pagar) de R$ 68.034.373,77 empenhados em 21 emendas de 2025; 25,53% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 60,
+        "detalhe": "R$ 64.976.508,96 pagos (inclui restos a pagar) de R$ 68.034.373,77 empenhados em 21 emendas de 2025; 25,53% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 57,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4080",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68034373.77,
         "transferenciasEspeciaisPct": 25.53,
         "codigoAutor": "4080",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -33265,7 +33258,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -33277,7 +33270,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "50002536317",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BA"
     },
     "status": {
@@ -33287,7 +33280,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "BA",
       "idOficial": "581",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -33615,7 +33608,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "5523",
       "nomeParlamentar": "Otto Alencar",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -33624,35 +33617,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 80.65,
+        "valor": 82.35,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 75 de 93 votações nominais do Plenário em 2025; 4 ausências justificadas (licença, missão, atividade parlamentar), 14 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "detalhe": "Votou em 84 de 102 votações nominais do Plenário em 2025; 4 ausências justificadas (licença, missão, atividade parlamentar), 14 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
         "percentil": 55,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=5523",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 75,
+          "listadas": 102,
+          "votou": 84,
           "justif": 4,
           "naoComp": 0,
           "presenteSemVoto": 14
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
-        "valor": 7,
+        "valor": 8,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "7 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 0,
+        "detalhe": "8 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 2,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5523",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -33667,10 +33660,18 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "6230",
+            "ano": 2026,
+            "ementa": "Estabelece normas para a promoção da economia circular dos plásticos de uso único e a prevenção da poluição por resíduos plásticos e altera as Leis nº 9.605, de 12 de fevereiro de 1998, nº 12.351, de 22 de dezembro de 2010, nº 14.119, de 13 de janeiro de 2021, e nº 14.133, de 1º de abril de 2021.",
+            "situacao": "AGUARDANDO DESPACHO",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176888"
+          },
+          {
+            "sigla": "PL",
             "numero": "2467",
             "ano": 2026,
-            "ementa": "Dispõe sobre a obrigatoriedade da análise do perímetro cefálico e da avaliação do formato craniano nas consultas de puericultura do primeiro ano de vida, institui protocolo padronizado de triagem para pediatras e médicos de família e comunidade, estabelece encaminhamento prioritário para centros de referência craniofacial, assegura tratamento integral da craniossinostose pelo Sistema Único de Saúde – SUS, e dá outras providências.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "ementa": "Dispõe sobre a obrigatoriedade da análise do perímetro cefálico e da avaliação do formato craniano nas consultas de puericultura do primeiro ano de vida, institui protocolo padronizado de triagem para pediatras e médicos de família e comunidade, estabelece encaminhamento prioritário para centros de referência craniofacial, assegura tratamento integral da craniossinostose pelo Sistema Único de Saúde - SUS, e dá outras providências.",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174216"
           },
           {
@@ -33688,33 +33689,25 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Institui a Política Nacional de Governança Climática, estabelece diretrizes e mecanismos de implementação da governança climática e dá outras providências.",
             "situacao": "AGUARDANDO AUDIÊNCIA PÚBLICA",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/168990"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3373",
-            "ano": 2023,
-            "ementa": "Transfere a sede do governo federal para a cidade de Salvador, na Bahia, anualmente, por ocasião do dia 2 de julho.",
-            "situacao": "MATÉRIA COM A RELATORIA",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/158576"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 65513254.42,
+        "valor": 65765766.85,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 65.513.254,42 pagos (inclui restos a pagar) de R$ 67.741.852,85 empenhados em 5 emendas de 2025; 45,09% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 70,
+        "detalhe": "R$ 65.765.766,85 pagos (inclui restos a pagar) de R$ 67.741.852,85 empenhados em 5 emendas de 2025; 45,09% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 71,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3795",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 67741852.85,
         "transferenciasEspeciaisPct": 45.09,
         "codigoAutor": "3795",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -33737,7 +33730,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -33746,7 +33739,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "BA",
       "idOficial": "5523",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -33779,26 +33772,26 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 83
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 39.350,39",
-      "savedCeapTotal": "R$ 65.451,10",
+      "spendingCeapMonthly": "R$ 38.660,08",
+      "savedCeapTotal": "R$ 73.734,84",
       "civicConversion": {
         "costPerMinute": "R$ 0,44/min",
         "costPerCitizenYear": "R$ 0,08/ano",
         "salariosMinimos": "161 salários/ano",
         "roiText": "R$ 40,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 39350.39,
+      "spendingCeapMonthlyNum": 38660.08,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 472204.7,
-        "notasFiscais": 256,
+        "totalAno": 463920.96,
+        "notasFiscais": 260,
         "mesesComDespesa": 12,
         "tetoMensalUF": 44804.65,
         "maioresDespesas": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 200980.51
+            "valor": 192696.77
           },
           {
             "tipo": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
@@ -33809,13 +33802,13 @@ var candidatesData = _root.candidatesData = [
             "valor": 82600.93
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/178854"
       },
       "limitCeapMonthlyNum": 44804.65,
       "limitCeapMonthly": "R$ 44.804,65",
-      "spendingPercentage": 88
+      "spendingPercentage": 86
     },
     "attendance": {
       "totalSessions": 121,
@@ -34096,7 +34089,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "178854",
       "nomeParlamentar": "Elmar Nascimento",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -34114,7 +34107,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/178854/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -34135,7 +34128,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=178854",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -34164,11 +34157,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 35.353.281,08 pagos (inclui restos a pagar) de R$ 36.721.737,70 empenhados em 8 emendas de 2025; 26,8% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 65,
+        "percentil": 58,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3091",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36721737.7,
         "transferenciasEspeciaisPct": 26.8,
@@ -34176,17 +34169,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 87.83,
+        "valor": 86.29,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 472.204,70 gastos de um teto anual de R$ 537.655,80 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 68,
+        "detalhe": "R$ 463.920,96 gastos de um teto anual de R$ 537.655,80 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 70,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/178854",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 472204.7,
+        "totalAno": 463920.96,
         "tetoAnual": 537655.8,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -34212,7 +34205,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -34221,7 +34214,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "BA",
       "idOficial": "178854",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -34284,7 +34277,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 107915.31
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/139285"
       },
@@ -34571,7 +34564,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "139285",
       "nomeParlamentar": "Lídice da Mata",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -34589,7 +34582,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/139285/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -34602,15 +34595,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 32,
+        "valor": 33,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "32 proposições (32 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 3 transformadas em norma jurídica.",
-        "percentil": 53,
+        "detalhe": "33 proposições (33 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 3 transformadas em norma jurídica.",
+        "percentil": 51,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=139285",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 3,
         "periodo": "2023-02-01 a hoje",
@@ -34641,33 +34634,33 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
-            "numero": "5469",
+            "numero": "5846",
             "ano": 2026,
-            "ementa": "Dispõe sobre a regulamentação da profissão de Criminólogo e dá outras  providências.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2646991"
+            "ementa": "Institui o Símbolo da Criminologia Brasileira e estabelece disposições relativas à sua representação.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2653814"
           },
           {
             "sigla": "PL",
-            "numero": "5466",
+            "numero": "5469",
             "ano": 2026,
-            "ementa": "Institui o Dia Nacional do Criminólogo, a ser celebrado anualmente em 15 de abril.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2646986"
+            "ementa": "Dispõe sobre a regulamentação da profissão de Criminólogo e dá outras  providências.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2646991"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 29390862.96,
+        "valor": 29910186.96,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 29.390.862,96 pagos (inclui restos a pagar) de R$ 35.491.131,54 empenhados em 25 emendas de 2025; 16,91% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 23,
+        "detalhe": "R$ 29.910.186,96 pagos (inclui restos a pagar) de R$ 35.491.131,54 empenhados em 25 emendas de 2025; 16,91% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 19,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2468",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 35491131.54,
         "transferenciasEspeciaisPct": 16.91,
@@ -34683,7 +34676,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/139285",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 561582.94,
         "tetoAnual": 537655.8,
@@ -34711,7 +34704,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -34723,7 +34716,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "50002537372",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BA"
     },
     "status": {
@@ -34733,7 +34726,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "BA",
       "idOficial": "139285",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -34796,7 +34789,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 97005.4
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/74550"
       },
@@ -35083,8 +35076,8 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "74550",
       "nomeParlamentar": "João Leão",
-      "verificadoEm": "2026-10-10",
-      "situacao": "Licença",
+      "verificadoEm": "2026-12-20",
+      "situacao": "Exercício",
       "campos": [
         "identidade",
         "foto",
@@ -35101,7 +35094,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=74550",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -35134,15 +35127,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 29380537.36,
+        "valor": 30419905.66,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 29.380.537,36 pagos (inclui restos a pagar) de R$ 37.272.332,71 empenhados em 5 emendas de 2025; 16,17% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "detalhe": "R$ 30.419.905,66 pagos (inclui restos a pagar) de R$ 37.272.332,71 empenhados em 5 emendas de 2025; 16,17% do empenhado em Transferências Especiais (\"emenda Pix\").",
         "percentil": 22,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3239",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37272332.71,
         "transferenciasEspeciaisPct": 16.17,
@@ -35154,11 +35147,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 537.246,73 gastos de um teto anual de R$ 537.655,80 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 27,
+        "percentil": 25,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/74550",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 537246.73,
         "tetoAnual": 537655.8,
@@ -35174,7 +35167,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/74550/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -35206,17 +35199,17 @@ var candidatesData = _root.candidatesData = [
         "aiSummary",
         "parliamentaryAmendments"
       ],
-      "status": "licenciado",
-      "atualizadoEm": "2026-10-10"
+      "status": "em_exercicio",
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
-      "situacao": "licenciado",
-      "mandatoAtual": "Deputado Federal (BA) — Licença",
+      "situacao": "em_exercicio",
+      "mandatoAtual": "Deputado Federal (BA)",
       "fonte": "Câmara dos Deputados",
       "cargo": "DEPUTADO FEDERAL",
       "uf": "BA",
       "idOficial": "74550",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -35249,20 +35242,20 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 77
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 43.538,42",
-      "savedCeapTotal": "R$ 15.194,78",
+      "spendingCeapMonthly": "R$ 43.450,20",
+      "savedCeapTotal": "R$ 16.253,37",
       "civicConversion": {
         "costPerMinute": "R$ 0,58/min",
         "costPerCitizenYear": "R$ 0,09/ano",
         "salariosMinimos": "174 salários/ano",
         "roiText": "R$ 31,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 43538.42,
+      "spendingCeapMonthlyNum": 43450.2,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 522461.02,
-        "notasFiscais": 284,
+        "totalAno": 521402.43,
+        "notasFiscais": 285,
         "mesesComDespesa": 12,
         "tetoMensalUF": 44804.65,
         "maioresDespesas": [
@@ -35272,14 +35265,14 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 143908.83
+            "valor": 142850.24
           },
           {
             "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
             "valor": 26504.82
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/74057"
       },
@@ -35566,7 +35559,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "74057",
       "nomeParlamentar": "Alice Portugal",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -35584,7 +35577,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/74057/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -35597,15 +35590,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 26,
+        "valor": 32,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "26 proposições (26 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 46,
+        "detalhe": "32 proposições (31 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 50,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=74057",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -35619,50 +35612,50 @@ var candidatesData = _root.candidatesData = [
             "url": "https://www.camara.leg.br/propostas-legislativas/2383537"
           },
           {
-            "sigla": "PL",
-            "numero": "5451",
+            "sigla": "PLP",
+            "numero": "351",
             "ano": 2026,
-            "ementa": "Autoriza a criação do Instituto Nacional de Supervisão e Avaliação da Educação Superior – INSAES.",
+            "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para incluir os povos indígenas entre as políticas públicas prioritárias e determinar que ao menos uma das emendas de bancada estadual seja destinada a políticas públicas voltadas às mulheres, à igualdade racial, aos direitos humanos ou aos povos indígenas.",
             "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2646961"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2665702"
           },
           {
             "sigla": "PL",
-            "numero": "5315",
+            "numero": "6282",
             "ano": 2026,
-            "ementa": "Altera dispositivos da Lei nº 8.159, de 8 de janeiro de 1991, que dispõe sobre a Política Nacional de Arquivos públicos e privados e dá outras providências.",
+            "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para recrudescer o tratamento legal e inserir a forma qualificada do crime de tráfico de pessoas, previsto no art. 149-A.",
             "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2646229"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2665438"
           },
           {
             "sigla": "PL",
-            "numero": "5251",
+            "numero": "6281",
             "ano": 2026,
-            "ementa": "Dispõe sobre o reconhecimento da profissão de seleiro e artesão em couro.",
+            "ementa": "Institui o Comitê Nacional de Revisão de Mortes por Feminicídio (CNRF), estabelece diretrizes para comitês estaduais e distrital, dispõe sobre financiamento com recursos do Fundo Nacional de Segurança Pública e dá outras providências",
             "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2645168"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2665434"
           },
           {
             "sigla": "PL",
-            "numero": "3508",
+            "numero": "6280",
             "ano": 2026,
-            "ementa": "Estabelece diretrizes nacionais para a atuação de Coordenador Pedagógico no âmbito da Educação Básica e assegura direitos de valorização profissional.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2637489"
+            "ementa": "Altera a redação dos artigos 2º e 2º-C da Lei nº 7.998, de 11 de janeiro de 1990, a fim de assegurar a concessão do seguro-desemprego a todos os trabalhadores resgatados da condição análoga à de escravo.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2665432"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 36005377.41,
+        "valor": 36046396.14,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 36.005.377,41 pagos (inclui restos a pagar) de R$ 37.275.980,74 empenhados em 25 emendas de 2025; 45,07% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 70,
+        "detalhe": "R$ 36.046.396,14 pagos (inclui restos a pagar) de R$ 37.275.980,74 empenhados em 25 emendas de 2025; 45,07% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 67,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=1331",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275980.74,
         "transferenciasEspeciaisPct": 45.07,
@@ -35670,17 +35663,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 97.17,
+        "valor": 96.98,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 522.461,02 gastos de um teto anual de R$ 537.655,80 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 521.402,43 gastos de um teto anual de R$ 537.655,80 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 46,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/74057",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 522461.02,
+        "totalAno": 521402.43,
         "tetoAnual": 537655.8,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -35706,7 +35699,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -35718,7 +35711,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "50002538772",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BA"
     },
     "status": {
@@ -35728,7 +35721,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "BA",
       "idOficial": "74057",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -36068,7 +36061,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -36080,14 +36073,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "50002533123",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BA"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -36427,7 +36420,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -36439,7 +36432,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "50002532902",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BA"
     },
     "status": {
@@ -36448,7 +36441,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO ESTADUAL",
       "uf": "BA",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -36776,7 +36769,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "6338",
       "nomeParlamentar": "Teresa Leitão",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -36785,35 +36778,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 87.1,
+        "valor": 88.24,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 81 de 93 votações nominais do Plenário em 2025; 4 ausências justificadas (licença, missão, atividade parlamentar), 8 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 81,
+        "detalhe": "Votou em 90 de 102 votações nominais do Plenário em 2025; 4 ausências justificadas (licença, missão, atividade parlamentar), 8 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 84,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=6338",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 81,
+          "listadas": 102,
+          "votou": 90,
           "justif": 4,
           "naoComp": 0,
           "presenteSemVoto": 8
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
-        "valor": 22,
+        "valor": 23,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "22 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 3 transformadas em norma jurídica.",
-        "percentil": 38,
+        "detalhe": "23 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 3 transformadas em norma jurídica.",
+        "percentil": 36,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6338",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 3,
         "periodo": "2023-02-01 a hoje",
@@ -36844,38 +36837,38 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
-            "numero": "2288",
+            "numero": "5789",
             "ano": 2026,
-            "ementa": "Inscreve o nome de Herbert José de Souza, o Betinho, no Livro dos Heróis e Heroínas da Pátria.",
-            "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174084"
+            "ementa": "Altera a Lei nº 13.431, de 4 de abril de 2017, que estabelece o sistema de garantia de direitos da criança e do adolescente vítima ou testemunha de violência, para a inclusão de diretrizes e o aperfeiçoamento dos procedimentos.",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176233"
           },
           {
             "sigla": "PL",
-            "numero": "2295",
+            "numero": "2288",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para determinar a instalação de dispositivo de alerta contra a presença de pessoas e animais esquecidos no interior dos veículos.",
-            "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174087"
+            "ementa": "Inscreve o nome de Herbert José de Souza, o Betinho, no Livro dos Heróis e Heroínas da Pátria.",
+            "situacao": "REMETIDA À CÂMARA DOS DEPUTADOS",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174084"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 56822171.79,
+        "valor": 58366049.06,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 56.822.171,79 pagos (inclui restos a pagar) de R$ 67.922.815,10 empenhados em 25 emendas de 2025; 5,45% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 15,
+        "detalhe": "R$ 58.366.049,06 pagos (inclui restos a pagar) de R$ 67.922.815,10 empenhados em 25 emendas de 2025; 5,45% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 14,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4278",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 67922815.1,
         "transferenciasEspeciaisPct": 5.45,
         "codigoAutor": "4278",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -36898,7 +36891,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -36907,7 +36900,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "PE",
       "idOficial": "6338",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -37235,7 +37228,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "5008",
       "nomeParlamentar": "Humberto Costa",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -37244,35 +37237,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 48.39,
+        "valor": 50,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 45 de 93 votações nominais do Plenário em 2025; 17 ausências justificadas (licença, missão, atividade parlamentar), 31 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 29,
+        "detalhe": "Votou em 51 de 102 votações nominais do Plenário em 2025; 20 ausências justificadas (licença, missão, atividade parlamentar), 31 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 25,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=5008",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 45,
-          "justif": 17,
+          "listadas": 102,
+          "votou": 51,
+          "justif": 20,
           "naoComp": 0,
           "presenteSemVoto": 31
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
         "valor": 10,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "10 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 10,
+        "percentil": 9,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5008",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -37282,7 +37275,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "199",
             "ano": 2026,
             "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para dispor sobre a destinação de recursos para os Corpos de Bombeiros Militares dos Estados e do Distrito Federal.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174996"
           },
           {
@@ -37290,7 +37283,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "2899",
             "ano": 2026,
             "ementa": "Declara o Município de Condado, no Estado de Pernambuco, como \"Capital Nacional do Folguedo Cavalo-Marinho\".",
-            "situacao": "MATÉRIA COM A RELATORIA",
+            "situacao": "REMETIDA À CÂMARA DOS DEPUTADOS",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174463"
           },
           {
@@ -37318,23 +37311,23 @@ var candidatesData = _root.candidatesData = [
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169741"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 63135937.04,
+        "valor": 63973316.11,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 63.135.937,04 pagos (inclui restos a pagar) de R$ 67.402.877,98 empenhados em 16 emendas de 2025; 26,29% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 50,
+        "detalhe": "R$ 63.973.316,11 pagos (inclui restos a pagar) de R$ 67.402.877,98 empenhados em 16 emendas de 2025; 26,29% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 48,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2885",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 67402877.98,
         "transferenciasEspeciaisPct": 26.29,
         "codigoAutor": "2885",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -37357,7 +37350,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -37369,7 +37362,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "170002547773",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PE"
     },
     "status": {
@@ -37379,7 +37372,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "PE",
       "idOficial": "5008",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -37693,7 +37686,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senadora",
@@ -37705,14 +37698,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "170002547771",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PE"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -38052,7 +38045,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -38064,14 +38057,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "170002534911",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PE"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -38385,7 +38378,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -38397,14 +38390,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "170002544065",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PE"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -38437,20 +38430,20 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 86
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 45.823,65",
-      "savedCeapTotal": "R$ 19.763,42",
+      "spendingCeapMonthly": "R$ 45.829,74",
+      "savedCeapTotal": "R$ 19.690,31",
       "civicConversion": {
         "costPerMinute": "R$ 0,55/min",
         "costPerCitizenYear": "R$ 0,08/ano",
         "salariosMinimos": "185 salários/ano",
         "roiText": "R$ 40,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 45823.65,
+      "spendingCeapMonthlyNum": 45829.74,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 549883.78,
-        "notasFiscais": 339,
+        "totalAno": 549956.89,
+        "notasFiscais": 341,
         "mesesComDespesa": 12,
         "tetoMensalUF": 47470.6,
         "maioresDespesas": [
@@ -38464,10 +38457,10 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 119824.47
+            "valor": 119897.58
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/74428"
       },
@@ -38754,7 +38747,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "74428",
       "nomeParlamentar": "Mendonça Filho",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -38772,7 +38765,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/74428/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -38785,19 +38778,27 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 28,
+        "valor": 29,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "28 proposições (22 PL, 5 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 50,
+        "detalhe": "29 proposições (23 PL, 5 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 46,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=74428",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "6375",
+            "ano": 2026,
+            "ementa": "Revoga o § 1º-A do art. 3º da Lei nº 11.457, de 16 de março de 2007, incluído pela Lei nº 15.588, de 15 de dezembro de 2026, para restabelecer o percentual de 3,5% (três inteiros e cinco décimos por cento) a título de retribuição pela arrecadação das contribuições devidas a terceiros, relativas às entidades do Sistema S.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2667057"
+          },
           {
             "sigla": "PL",
             "numero": "2873",
@@ -38829,28 +38830,20 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Dispõe sobre a isenção de contribuição ao FG-Fies por parte de instituições de ensino superior (IES) públicas municipais que se enquadram no disposto no art. 242 da Constituição Federal.",
             "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2477412"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4784",
-            "ano": 2024,
-            "ementa": "Regula a prática de wheeling e demais manobras de motocicletas como prática esportiva.",
-            "situacao": "Aguardando Parecer",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2477399"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 36248795.31,
+        "valor": 36544690.93,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 36.248.795,31 pagos (inclui restos a pagar) de R$ 36.874.930,40 empenhados em 13 emendas de 2025; 36,41% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 75,
+        "detalhe": "R$ 36.544.690,93 pagos (inclui restos a pagar) de R$ 36.874.930,40 empenhados em 13 emendas de 2025; 36,41% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 77,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3299",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36874930.4,
         "transferenciasEspeciaisPct": 36.41,
@@ -38858,17 +38851,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 96.53,
+        "valor": 96.54,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 549.883,78 gastos de um teto anual de R$ 569.647,20 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 549.956,89 gastos de um teto anual de R$ 569.647,20 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 47,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/74428",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 549883.78,
+        "totalAno": 549956.89,
         "tetoAnual": 569647.2,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -38894,7 +38887,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -38906,7 +38899,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "170002539456",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PE"
     },
     "status": {
@@ -38916,7 +38909,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PE",
       "idOficial": "74428",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -39256,13 +39249,13 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -39602,7 +39595,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -39614,7 +39607,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "170002539181",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PE"
     },
     "status": {
@@ -39624,7 +39617,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "VEREADOR",
       "uf": "PE",
       "municipio": "Caetés",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -39964,7 +39957,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -39976,14 +39969,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "170002540314",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PE"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -40053,7 +40046,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 108963.33
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220665"
       },
@@ -40340,7 +40333,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220665",
       "nomeParlamentar": "Clarissa Tércio",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -40358,7 +40351,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220665/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -40371,58 +40364,58 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 48,
+        "valor": 52,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "48 proposições (48 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 71,
+        "detalhe": "52 proposições (52 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 73,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220665",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PL",
+            "numero": "6024",
+            "ano": 2026,
+            "ementa": "Altera o Código de Trânsito Brasileiro para prever plano de saída segura em eventos com impacto viário relevante e estabelecer critério de prioridade para a fiscalização de alcoolemia.",
+            "situacao": "Aguardando Chancela e Publicação do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660730"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5809",
+            "ano": 2026,
+            "ementa": "Veda proibições administrativas genéricas ao consumo de refeições por profissionais da educação nas unidades públicas de educação básica.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2652209"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5786",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 12.594, de 18 de janeiro de 2012, para vedar a visita íntima a adolescente privado de liberdade no âmbito do Sistema Nacional de Atendimento Socioeducativo (Sinase), e revoga o art. 68 da mesma Lei.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2651263"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5751",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para assegurar ajuda de custo ou transporte a pacientes do Sistema Único de Saúde que necessitem realizar tratamento em outro município.",
+            "situacao": "Tramitando em Conjunto",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2650489"
+          },
+          {
+            "sigla": "PL",
             "numero": "5436",
             "ano": 2026,
             "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para coibir práticas de maus-tratos contra animais vivos destinados à comercialização.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646915"
-          },
-          {
-            "sigla": "PL",
-            "numero": "5084",
-            "ano": 2026,
-            "ementa": "Dispõe sobre o recolhimento e a destinação ambientalmente adequada de materiais utilizados em oferendas, rituais, cerimônias religiosas, manifestações culturais e atividades similares realizadas em espaços públicos e áreas ambientalmente sensíveis.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2643816"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3706",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (LDB), para incluir o estudo dos princípios e fundamentos da Constituição Federal na educação básica.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2639648"
-          },
-          {
-            "sigla": "PL",
-            "numero": "1323",
-            "ano": 2026,
-            "ementa": "Dispõe sobre a inclusão da Bíblia Sagrada editada em Braille no acervo das bibliotecas públicas no território nacional e dá outras providências.",
-            "situacao": "Tramitando em Conjunto",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2611196"
-          },
-          {
-            "sigla": "PL",
-            "numero": "1322",
-            "ano": 2026,
-            "ementa": "Dispõe sobre a criação de plataforma tecnológica para notificação em tempo real às vítimas de violência doméstica e familiar acerca da aproximação de agressores submetidos a medidas protetivas de urgência e monitoramento eletrônico.",
-            "situacao": "Pronta para Pauta",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2611195"
           }
         ],
         "tamanhoGrupo": 105
@@ -40432,11 +40425,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 35.935.937,45 pagos (inclui restos a pagar) de R$ 37.275.937,45 empenhados em 8 emendas de 2025; 37,56% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 68,
+        "percentil": 64,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4323",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275937.45,
         "transferenciasEspeciaisPct": 37.56,
@@ -40452,7 +40445,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220665",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 535644.97,
         "tetoAnual": 569647.2,
@@ -40480,7 +40473,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -40492,7 +40485,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "170002544062",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PE"
     },
     "status": {
@@ -40502,7 +40495,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PE",
       "idOficial": "220665",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -40816,7 +40809,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -40828,14 +40821,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "60002540753",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/CE"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -40851,7 +40844,7 @@ var candidatesData = _root.candidatesData = [
     "ballotName": "Eduardo Girão",
     "party": "NOVO",
     "number": "300",
-    "position": "Sem mandato eletivo",
+    "position": "Senador",
     "state": "CE",
     "city": "Fortaleza",
     "age": 52,
@@ -41167,7 +41160,11 @@ var candidatesData = _root.candidatesData = [
       "badgeLabel": "Ficha Limpa Plena / Certidão Negativa"
     },
     "dataQuality": {
-      "indicadoresOficiais": [],
+      "indicadoresOficiais": [
+        "participacaoVotacoes",
+        "producaoLegislativa",
+        "emendas"
+      ],
       "semFonte": [
         "overallScore",
         "radar",
@@ -41181,22 +41178,124 @@ var candidatesData = _root.candidatesData = [
         "attendance",
         "parliamentaryAmendments"
       ],
-      "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "status": "em_exercicio",
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
-      "situacao": "sem_mandato",
-      "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
-      "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "situacao": "em_exercicio",
+      "mandatoAtual": "Senador (CE)",
+      "fonte": "Senado Federal",
+      "cargo": "SENADOR",
+      "uf": "CE",
+      "idOficial": "5976",
+      "verificadoEm": "2026-12-20"
     },
-    "reviewAlerts": [
-      {
-        "tipo": "cargo_atual",
-        "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"senador do Brasil\".",
-        "fonte": "https://www.wikidata.org/wiki/Q57699261"
+    "dataVerification": {
+      "fonte": "Senado Federal",
+      "idOficial": "5976",
+      "nomeParlamentar": "Eduardo Girão",
+      "verificadoEm": "2026-12-20",
+      "situacao": null,
+      "campos": [
+        "identidade",
+        "foto"
+      ]
+    },
+    "indicators": {
+      "participacaoVotacoes": {
+        "valor": 82.98,
+        "unidade": "%",
+        "rotulo": "Participação em votações nominais",
+        "detalhe": "Votou em 78 de 94 votações nominais do Plenário em 2025; 0 ausências justificadas (licença, missão, atividade parlamentar), 16 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 64,
+        "grupoComparacao": "Senadores",
+        "fonte": "Senado Federal — dados abertos de votações nominais",
+        "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=5976",
+        "consultadoEm": "2026-12-20",
+        "ano": 2025,
+        "bruto": {
+          "listadas": 94,
+          "votou": 78,
+          "justif": 0,
+          "naoComp": 0,
+          "presenteSemVoto": 16
+        },
+        "tamanhoGrupo": 23
+      },
+      "producaoLegislativa": {
+        "valor": 78,
+        "unidade": "qtd",
+        "rotulo": "Proposições como primeiro autor",
+        "detalhe": "78 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 86,
+        "grupoComparacao": "Senadores",
+        "fonte": "Senado Federal — dados abertos de processos legislativos",
+        "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5976",
+        "consultadoEm": "2026-12-20",
+        "ano": 2026,
+        "transformadasEmLei": 0,
+        "periodo": "2023-02-01 a hoje",
+        "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "6398",
+            "ano": 2026,
+            "ementa": "Institui a Política de Prevenção ao Aliciamento Criminoso e de Proteção Social de Familiares de Pessoas Privadas de Liberdade e de Pessoas Egressas do Sistema Prisional (Família Protegida), e altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 13.675, de 11 de junho de 2018, e 13.756, de 12 de dezembro de 2018.",
+            "situacao": "AGUARDANDO DESPACHO",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177158"
+          },
+          {
+            "sigla": "PLP",
+            "numero": "343",
+            "ano": 2026,
+            "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para vedar a utilização de recursos do Fundo de Participação dos Estados e do Distrito Federal e do Fundo de Participação dos Municípios no pagamento de ocupantes de cargos em comissão que não sejam titulares de cargo público efetivo.",
+            "situacao": "AGUARDANDO DESPACHO",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176891"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6232",
+            "ano": 2026,
+            "ementa": "Dispõe sobre a atividade de facilitação de Constelação Familiar ou Sistêmica e estabelece requisitos de formação, certificação, transparência e proteção do público para o uso das denominações que especifica.",
+            "situacao": "AGUARDANDO RECEBIMENTO DE EMENDAS",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176893"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6233",
+            "ano": 2026,
+            "ementa": "Veda a realização de votações na Câmara dos Deputados, no Senado Federal e no Congresso Nacional entre o dia seguinte ao primeiro turno das eleições gerais e o encerramento da legislatura.",
+            "situacao": "AGUARDANDO DESPACHO",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176894"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6234",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 9.096, de 19 de setembro de 1995, para estabelecer mandato de dois anos para o presidente do órgão de direção nacional de partido político e vedar sua reeleição ou recondução imediata.",
+            "situacao": "AGUARDANDO DESPACHO",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176895"
+          }
+        ],
+        "tamanhoGrupo": 23
+      },
+      "emendas": {
+        "valor": 61916376.54,
+        "unidade": "R$",
+        "rotulo": "Emendas pagas em 2025",
+        "detalhe": "R$ 61.916.376,54 pagos (inclui restos a pagar) de R$ 68.168.666,62 empenhados em 24 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 33,
+        "grupoComparacao": "Senadores",
+        "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
+        "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4138",
+        "consultadoEm": "2026-12-20",
+        "ano": 2025,
+        "empenhado": 68168666.62,
+        "transferenciasEspeciaisPct": 0,
+        "codigoAutor": "4138",
+        "tamanhoGrupo": 22
       }
-    ]
+    }
   },
   {
     "id": "cand-cid-gomes",
@@ -41523,7 +41622,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "5973",
       "nomeParlamentar": "Cid Gomes",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -41532,35 +41631,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 38.71,
+        "valor": 42.16,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 36 de 93 votações nominais do Plenário em 2025; 43 ausências justificadas (licença, missão, atividade parlamentar), 14 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 12,
+        "detalhe": "Votou em 43 de 102 votações nominais do Plenário em 2025; 43 ausências justificadas (licença, missão, atividade parlamentar), 16 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 9,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=5973",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 36,
+          "listadas": 102,
+          "votou": 43,
           "justif": 43,
           "naoComp": 0,
-          "presenteSemVoto": 14
+          "presenteSemVoto": 16
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
         "valor": 8,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "8 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 5,
+        "percentil": 2,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5973",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -41570,7 +41669,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5279",
             "ano": 2026,
             "ementa": "Altera o art. 9º do Decreto-Lei nº 1.001, de 21 de outubro de 1969 (Código Penal Militar), para prever a competência da justiça comum para processar e julgar crimes praticados no contexto de violência doméstica e familiar contra a mulher, ainda que autor e vítima sejam militares das Forças Armadas ou militares dos Estados, do Distrito Federal e dos Territórios, e estejam em serviço ou atuando em razão da função.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175697"
           },
           {
@@ -41586,7 +41685,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3696",
             "ano": 2026,
             "ementa": "Altera a Lei nº 15.358, de 24 de março de 2026 (Lei Raul Jungmann), o Decreto-Lei nº 2.848 de 7 de dezembro de 1940 (Código Penal) e a Lei nº 8.072, de 25 de julho de 1990 (Lei de Crimes Hediondos), para criar o crime de homicídio instrumental praticado por organizações criminosas ultraviolentas, grupo paramilitar ou milícia privada e tornar esse crime hediondo.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "MATÉRIA COM A RELATORIA",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175157"
           },
           {
@@ -41606,7 +41705,7 @@ var candidatesData = _root.candidatesData = [
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/159035"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
         "valor": 68386815,
@@ -41617,12 +41716,12 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4081",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68539715,
         "transferenciasEspeciaisPct": 22.31,
         "codigoAutor": "4081",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -41645,7 +41744,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -41657,7 +41756,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "60002542479",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/CE"
     },
     "status": {
@@ -41667,7 +41766,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "CE",
       "idOficial": "5973",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -41981,13 +42080,13 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -42305,7 +42404,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -42314,7 +42413,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "PREFEITO",
       "uf": "CE",
       "municipio": "Fortaleza",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -42326,7 +42425,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Prefeitos",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=M&co_poder=E&id_ente=2304400",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 54,
         "idEnte": 2304400,
@@ -42364,20 +42463,20 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 86
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 48.011,85",
-      "savedCeapTotal": "R$ 2.804,70",
+      "spendingCeapMonthly": "R$ 48.053,85",
+      "savedCeapTotal": "R$ 2.300,70",
       "civicConversion": {
         "costPerMinute": "R$ 0,59/min",
         "costPerCitizenYear": "R$ 0,05/ano",
         "salariosMinimos": "162 salários/ano",
         "roiText": "R$ 39,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 48011.85,
+      "spendingCeapMonthlyNum": 48053.85,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 576142.14,
-        "notasFiscais": 416,
+        "totalAno": 576646.14,
+        "notasFiscais": 420,
         "mesesComDespesa": 12,
         "tetoMensalUF": 48245.57,
         "maioresDespesas": [
@@ -42387,14 +42486,14 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 136710.91
+            "valor": 137214.91
           },
           {
             "tipo": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
             "valor": 87181.33
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/178866"
       },
@@ -42681,7 +42780,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "178866",
       "nomeParlamentar": "Luizianne Lins",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -42699,7 +42798,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/178866/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -42716,11 +42815,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "22 proposições (22 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 37,
+        "percentil": 35,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=178866",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -42730,7 +42829,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5409",
             "ano": 2026,
             "ementa": "Institui a Política Nacional de Incentivo à Modernização de Zoológicos e Aquários e à Transição para Santuários e Centros de Conservação da Fauna (Programa Santuário Verde), disciplina o Selo Nacional de Bem-Estar Animal e Proteção da Fauna, estabelece diretrizes para a visitação pública consciente e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646835"
           },
           {
@@ -42738,7 +42837,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3611",
             "ano": 2026,
             "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para reestruturar o tipo penal de redução a condição análoga à de escravo, majorar a pena e classificá-lo como crime hediondo e inafiançável.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2638484"
           },
           {
@@ -42769,15 +42868,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 34636987.62,
+        "valor": 34950565.07,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 34.636.987,62 pagos (inclui restos a pagar) de R$ 37.266.128,82 empenhados em 20 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 56,
+        "detalhe": "R$ 34.950.565,07 pagos (inclui restos a pagar) de R$ 37.266.128,82 empenhados em 20 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 52,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3710",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37266128.82,
         "transferenciasEspeciaisPct": 0,
@@ -42785,17 +42884,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 99.52,
+        "valor": 99.6,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 576.142,14 gastos de um teto anual de R$ 578.946,84 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 29,
+        "detalhe": "R$ 576.646,14 gastos de um teto anual de R$ 578.946,84 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 28,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/178866",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 576142.14,
+        "totalAno": 576646.14,
         "tetoAnual": 578946.84,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -42821,7 +42920,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senadora",
@@ -42833,7 +42932,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "60002542476",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/CE"
     },
     "status": {
@@ -42843,7 +42942,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "CE",
       "idOficial": "178866",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -42906,7 +43005,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 139196.34
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/141470"
       },
@@ -43193,7 +43292,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "141470",
       "nomeParlamentar": "José Guimarães",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Licença",
       "campos": [
         "identidade",
@@ -43211,7 +43310,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/141470/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -43228,11 +43327,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "61 proposições (57 PL, 4 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 16 transformadas em norma jurídica.",
-        "percentil": 80,
+        "percentil": 77,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=141470",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 16,
         "periodo": "2023-02-01 a hoje",
@@ -43281,15 +43380,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 30935961.43,
+        "valor": 31775314.04,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 30.935.961,43 pagos (inclui restos a pagar) de R$ 36.721.086,00 empenhados em 18 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 32,
+        "detalhe": "R$ 31.775.314,04 pagos (inclui restos a pagar) de R$ 36.721.086,00 empenhados em 18 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 31,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2442",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36721086,
         "transferenciasEspeciaisPct": 0,
@@ -43305,7 +43404,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/141470",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 594733.58,
         "tetoAnual": 578946.84,
@@ -43333,7 +43432,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "licenciado",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "licenciado",
@@ -43342,7 +43441,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "CE",
       "idOficial": "141470",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -43375,20 +43474,20 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 77
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 45.862,16",
-      "savedCeapTotal": "R$ 28.600,87",
+      "spendingCeapMonthly": "R$ 45.857,42",
+      "savedCeapTotal": "R$ 28.657,75",
       "civicConversion": {
         "costPerMinute": "R$ 0,49/min",
         "costPerCitizenYear": "R$ 0,09/ano",
         "salariosMinimos": "192 salários/ano",
         "roiText": "R$ 36,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 45862.16,
+      "spendingCeapMonthlyNum": 45857.42,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 550345.97,
-        "notasFiscais": 735,
+        "totalAno": 550289.09,
+        "notasFiscais": 736,
         "mesesComDespesa": 12,
         "tetoMensalUF": 48245.57,
         "maioresDespesas": [
@@ -43398,14 +43497,14 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 109608.77
+            "valor": 109551.89
           },
           {
             "tipo": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
             "valor": 98132.5
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220656"
       },
@@ -43692,7 +43791,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220656",
       "nomeParlamentar": "Fernanda Pessoa",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -43710,7 +43809,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220656/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 111,
@@ -43723,15 +43822,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 69,
+        "valor": 70,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "69 proposições (66 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "detalhe": "70 proposições (67 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
         "percentil": 83,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220656",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -43746,10 +43845,18 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "6026",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 8.036, de 11 de maio de 1990, para autorizar a movimentação da conta vinculada do Fundo de Garantia do Tempo de Serviço para custeio de fertilização in vitro e de criopreservação de óvulos.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660810"
+          },
+          {
+            "sigla": "PL",
             "numero": "3209",
             "ano": 2026,
             "ementa": "Dispõe sobre a política nacional de prevenção da infecção pelo Vírus Sincicial Respiratório (VSR), mediante a incorporação e oferta do anticorpo monoclonal nirsevimabe no Sistema Único de Saúde – SUS, para crianças em seu primeiro ano de vida e para crianças no segundo ano de vida pertencentes a grupos de maior risco para doença grave.",
-            "situacao": "Aguardando Parecer",
+            "situacao": "Pronta para Pauta",
             "url": "https://www.camara.leg.br/propostas-legislativas/2634051"
           },
           {
@@ -43767,14 +43874,6 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Dispõe sobre a restrição de acesso de devedores de pensão alimentícia a eventos esportivos, sobre a suspensão e impedimento de emissão de passaporte, e altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), a Lei nº 14.597, de 14 de junho de 2023 (Lei Geral do Esporte), e a Lei nº 13.445, de 24 de maio de 2017 (Lei de Migração).",
             "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2630532"
-          },
-          {
-            "sigla": "PL",
-            "numero": "2138",
-            "ano": 2026,
-            "ementa": "Dispõe sobre a obrigatoriedade de veiculação de campanhas educativas sobre a vacinação contra o HPV em salas de cinema e dá outras providências.",
-            "situacao": "Aguardando Parecer",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2620766"
           }
         ],
         "tamanhoGrupo": 105
@@ -43784,11 +43883,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 34.710.959,86 pagos (inclui restos a pagar) de R$ 37.275.421,89 empenhados em 8 emendas de 2025; 12,07% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 57,
+        "percentil": 48,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4373",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275421.89,
         "transferenciasEspeciaisPct": 12.07,
@@ -43796,17 +43895,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 95.06,
+        "valor": 95.05,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 550.345,97 gastos de um teto anual de R$ 578.946,84 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 55,
+        "detalhe": "R$ 550.289,09 gastos de um teto anual de R$ 578.946,84 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 54,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220656",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 550345.97,
+        "totalAno": 550289.09,
         "tetoAnual": 578946.84,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -43832,7 +43931,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -43844,7 +43943,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "60002537021",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/CE"
     },
     "status": {
@@ -43854,7 +43953,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "CE",
       "idOficial": "220656",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -43917,7 +44016,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 117800
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204486"
       },
@@ -44204,7 +44303,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204486",
       "nomeParlamentar": "Mauro Benevides Filho",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -44222,7 +44321,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204486/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -44235,15 +44334,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 7,
+        "valor": 8,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "7 proposições (4 PL, 2 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
-        "percentil": 13,
+        "detalhe": "8 proposições (4 PL, 3 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
+        "percentil": 16,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204486",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 2,
         "periodo": "2023-02-01 a hoje",
@@ -44265,6 +44364,14 @@ var candidatesData = _root.candidatesData = [
             "url": "https://www.camara.leg.br/propostas-legislativas/2486199"
           },
           {
+            "sigla": "PLP",
+            "numero": "298",
+            "ano": 2026,
+            "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, para reduzir o crescimento real dos limites da despesa primária, altera a Lei Complementar nº 101, de 4 de maio de 2000, para ressalvar da limitação de empenho e pagamento apenas as despesas que constituam obrigações constitucionais do ente, que constituam obrigações legais do ente relativas ao pagamento de pessoal e ao pagamento do serviço da dívida, relativas à inovação e ao desenvolvimento científico e tecnológico custeadas por fundo criado para tal finalidade, e as ressalvadas pela lei de diretrizes orçamentárias, e altera a Lei Complementar nº 235, de 27 de agosto de 2026, para vedar a contabilização, para efeito de cálculo de obrigações de programação de despesa previstas em legislação específica, indexadas ao disposto no inciso IV do art. 2º da Lei Complementar nº 101, de 4 de maio de 2000, da receita de que trata o art. 46 da Lei nº 12.351, de 22 de dezembro de 2010, observadas as vinculações da referida lei.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2652890"
+          },
+          {
             "sigla": "PL",
             "numero": "4321",
             "ano": 2025,
@@ -44279,14 +44386,6 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Suspende o desconto para o pagamento de empréstimos, financiamentos e operações de arrendamento mercantil e revoga o desconto de associações sobre os benefícios da Previdência Social.",
             "situacao": "Arquivada",
             "url": "https://www.camara.leg.br/propostas-legislativas/2504353"
-          },
-          {
-            "sigla": "PEC",
-            "numero": "12",
-            "ano": 2025,
-            "ementa": "Altera o art. 50 da Constituição da República, para incluir o Presidente do Banco Central no rol das autoridades, que a Câmara dos Deputados e o Senado Federal, ou quaisquer de suas Comissões, podem convocar para prestar informações sobre assunto previamente determinado.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2487818"
           }
         ],
         "tamanhoGrupo": 105
@@ -44300,7 +44399,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204486",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 517146.97,
         "tetoAnual": 578946.84,
@@ -44308,15 +44407,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 32180285.63,
+        "valor": 32628285.63,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 32.180.285,63 pagos (inclui restos a pagar) de R$ 37.132.972,14 empenhados em 7 emendas de 2025; 33,33% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 38,
+        "detalhe": "R$ 32.628.285,63 pagos (inclui restos a pagar) de R$ 37.132.972,14 empenhados em 7 emendas de 2025; 33,33% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 35,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4046",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37132972.14,
         "transferenciasEspeciaisPct": 33.33,
@@ -44344,7 +44443,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -44356,7 +44455,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "60002534879",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/CE"
     },
     "status": {
@@ -44366,7 +44465,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "CE",
       "idOficial": "204486",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -44694,7 +44793,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "6336",
       "nomeParlamentar": "Camilo Santana",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -44703,35 +44802,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 59.09,
+        "valor": 70.97,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 13 de 22 votações nominais do Plenário em 2025; 5 ausências justificadas (licença, missão, atividade parlamentar), 4 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 33,
+        "detalhe": "Votou em 22 de 31 votações nominais do Plenário em 2025; 5 ausências justificadas (licença, missão, atividade parlamentar), 4 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 45,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=6336",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 22,
-          "votou": 13,
+          "listadas": 31,
+          "votou": 22,
           "justif": 5,
           "naoComp": 0,
           "presenteSemVoto": 4
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
-        "valor": 12,
+        "valor": 19,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "12 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 21,
+        "detalhe": "19 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 32,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6336",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -44746,38 +44845,38 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
-            "numero": "4978",
+            "numero": "6432",
             "ano": 2026,
-            "ementa": "Institui a Política Nacional de Equidade, Educação para as Relações Étnico-Raciais e Educação Escolar Quilombola (PNEERQ).",
-            "situacao": "MATÉRIA COM A RELATORIA",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175404"
+            "ementa": "Dispõe sobre a Medalha Paulo Freire, para reconhecimento de boas práticas voltadas à superação do analfabetismo e à qualificação da Educação de Jovens e Adultos (EJA) no País.",
+            "situacao": "AGUARDANDO DESPACHO",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177162"
           },
           {
             "sigla": "PL",
-            "numero": "4979",
+            "numero": "6455",
             "ano": 2026,
-            "ementa": "Institui a Política Nacional de Apoio ao Transporte do Escolar para estudantes do Ensino Superior Público e da Rede Federal de Educação Profissional, Científica e Tecnológica (PNATES).",
-            "situacao": "MATÉRIA COM A RELATORIA",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175405"
+            "ementa": "Institui a Estratégia Nacional de Escolas Conectadas, com o objetivo de universalizar a conectividade de qualidade para uso pedagógico e administrativo nos estabelecimentos públicos de educação básica.",
+            "situacao": "AGUARDANDO DESPACHO",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177163"
           },
           {
             "sigla": "PL",
-            "numero": "4980",
+            "numero": "6460",
             "ano": 2026,
-            "ementa": "Institui a Política Nacional de Educação Escolar Indígena nos Territórios Etnoeducacionais – PNEEITEE.",
-            "situacao": "MATÉRIA COM A RELATORIA",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175407"
+            "ementa": "Fica instituída a Bolsa de Atratividade e Formação para a Docência – Pé-de-Meia Licenciaturas.",
+            "situacao": "AGUARDANDO DESPACHO",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177164"
           },
           {
             "sigla": "PL",
-            "numero": "3758",
+            "numero": "6083",
             "ano": 2026,
-            "ementa": "Institui a Política Nacional de Educação do Campo, das Águas e das Florestas (NOVO PRONACAMPO).",
-            "situacao": "MATÉRIA COM A RELATORIA",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175199"
+            "ementa": "Denomina Campus Senador Eunício Oliveira o campus do Instituto Federal de Educação, Ciência e Tecnologia do Ceará situado no município de Lavras da Mangabeira, no estado do Ceará.",
+            "situacao": "AGUARDANDO RECEBIMENTO DE EMENDAS",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176724"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       }
     },
     "dataQuality": {
@@ -44799,7 +44898,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -44808,7 +44907,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "CE",
       "idOficial": "6336",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -44848,20 +44947,20 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 86
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 43.518,60",
-      "savedCeapTotal": "R$ 13.764,73",
+      "spendingCeapMonthly": "R$ 43.514,71",
+      "savedCeapTotal": "R$ 13.811,45",
       "civicConversion": {
         "costPerMinute": "R$ 0,59/min",
         "costPerCitizenYear": "R$ 0,05/ano",
         "salariosMinimos": "190 salários/ano",
         "roiText": "R$ 36,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 43518.6,
+      "spendingCeapMonthlyNum": 43514.71,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 522223.19,
-        "notasFiscais": 812,
+        "totalAno": 522176.47,
+        "notasFiscais": 813,
         "mesesComDespesa": 12,
         "tetoMensalUF": 44665.66,
         "maioresDespesas": [
@@ -44875,10 +44974,10 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 94593.09
+            "valor": 94546.37
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220683"
       },
@@ -45165,7 +45264,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220683",
       "nomeParlamentar": "Beto Richa",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -45183,7 +45282,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220683/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -45200,11 +45299,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "30 proposições (27 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 51,
+        "percentil": 48,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220683",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -45222,7 +45321,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3134",
             "ano": 2026,
             "ementa": "Denomina \"Rodovia Engenheiro Paulinho Dalmaz\" o trecho da rodovia BR-487 compreendido entre o distrito de Serra dos Dourados (Município de Umuarama) e o Município de Cruzeiro do Oeste, no Estado do Paraná.",
-            "situacao": "Tramitando em Conjunto",
+            "situacao": "Sem situação informada",
             "url": "https://www.camara.leg.br/propostas-legislativas/2632629"
           },
           {
@@ -45257,11 +45356,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 33.830.092,00 pagos (inclui restos a pagar) de R$ 34.948.522,00 empenhados em 4 emendas de 2025; 18,76% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 47,
+        "percentil": 42,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4314",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 34948522,
         "transferenciasEspeciaisPct": 18.76,
@@ -45269,17 +45368,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 97.43,
+        "valor": 97.42,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 522.223,19 gastos de um teto anual de R$ 535.987,92 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 522.176,47 gastos de um teto anual de R$ 535.987,92 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 45,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220683",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 522223.19,
+        "totalAno": 522176.47,
         "tetoAnual": 535987.92,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -45305,7 +45404,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -45317,7 +45416,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "160002549533",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PR"
     },
     "status": {
@@ -45327,7 +45426,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PR",
       "idOficial": "220683",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -45667,7 +45766,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Estadual",
@@ -45679,7 +45778,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "160002546872",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PR"
     },
     "status": {
@@ -45688,7 +45787,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO ESTADUAL",
       "uf": "PR",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -46028,7 +46127,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -46040,7 +46139,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "160002542297",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PR"
     },
     "status": {
@@ -46050,7 +46149,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "VICE PREFEITO",
       "uf": "PR",
       "municipio": "Curitiba",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -46113,7 +46212,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 115175.57
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/178933"
       },
@@ -46400,7 +46499,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "178933",
       "nomeParlamentar": "Sergio Souza",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -46418,7 +46517,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/178933/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -46431,72 +46530,72 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 26,
+        "valor": 30,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "26 proposições (25 PL, 0 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 46,
+        "detalhe": "30 proposições (29 PL, 0 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 48,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=178933",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PL",
+            "numero": "6266",
+            "ano": 2026,
+            "ementa": "Institui a Letra de Crédito para Seguro Rural (LCSR), estabelece normas para sua emissão, tributação e aplicação no financiamento de prêmios de seguro rural e de investimentos de prevenção, mitigação e adaptação a riscos climáticos, e altera as Leis nº 11.076, de 30 de dezembro de 2004, e nº 8.171, de 17 de janeiro de 1991.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2665046"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6035",
+            "ano": 2026,
+            "ementa": "Acrescenta dispositivos na Lei nº 14.601, de 19 de junho de 2023, para autorizar os municípios desenvolverem ações de inclusão socioeconômica destinadas às famílias inscritas no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico) e alterar a regra de transição aplicável às famílias beneficiárias do Programa Bolsa Família que ultrapassarem o limite de elegibilidade.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660929"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5669",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 9.504, de 30 de setembro de 1997, para dispor sobre a forma de distribuição do Fundo Especial de Financiamento de Campanha (FEFC) entre os cargos em disputa e a aplicação das regras de cotas.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2649018"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5596",
+            "ano": 2026,
+            "ementa": "Altera as Leis nºs 11.076, de 30 de dezembro de 2004 e 11.033, de 21 de dezembro de 2004 para instituir o Certificado de Recebíveis do Seguro Rural (CRSR).",
+            "situacao": "Aguardando Parecer",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2648382"
+          },
+          {
+            "sigla": "PL",
             "numero": "5391",
             "ano": 2026,
             "ementa": "Altera a Lei nº 12.608, de 10 de abril de 2012, para fortalecer a cooperação entre os Estados e os Municípios na prevenção de riscos de desastres associados a eventos climáticos extremos, respeitadas a autonomia municipal e as características de cada território, e altera a Lei nº 10.257, de 10 de julho de 2001, para determinar que informações técnicas oficiais sobre esses riscos sejam consideradas na elaboração e na revisão dos planos diretores.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646539"
-          },
-          {
-            "sigla": "PL",
-            "numero": "5373",
-            "ano": 2026,
-            "ementa": "Institui o Dia Nacional do Sericultor e dá outras providências.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2646446"
-          },
-          {
-            "sigla": "PEC",
-            "numero": "16",
-            "ano": 2026,
-            "ementa": "Acrescenta os art. 68-A no Ato das Disposições Constitucionais Transitórias para ratificar os registros de imóveis rurais em faixa de fronteira concedidos pelos estados antes da promulgação desta Constituição Federal e dá outras providências.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2644800"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4828",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 8.072, de 25 de julho de 1990, Lei de Crimes Hediondos, para dispor sobre a execução da pena após acórdão condenatório em segundo grau.",
-            "situacao": "Aguardando Autorização do Despacho",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2641722"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3593",
-            "ano": 2026,
-            "ementa": "Institui a Política Nacional de Desenvolvimento da Cadeia Produtiva do Leite e Derivados e dá outras providências.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2638385"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 34728974.05,
+        "valor": 35747757.25,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 34.728.974,05 pagos (inclui restos a pagar) de R$ 37.181.498,92 empenhados em 10 emendas de 2025; 41,25% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 58,
+        "detalhe": "R$ 35.747.757,25 pagos (inclui restos a pagar) de R$ 37.181.498,92 empenhados em 10 emendas de 2025; 41,25% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 61,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3809",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37181498.92,
         "transferenciasEspeciaisPct": 41.25,
@@ -46512,7 +46611,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/178933",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 512113.68,
         "tetoAnual": 535987.92,
@@ -46540,7 +46639,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -46552,7 +46651,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "160002540782",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PR"
     },
     "status": {
@@ -46562,7 +46661,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PR",
       "idOficial": "178933",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -46880,7 +46979,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -46889,7 +46988,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "PREFEITO",
       "uf": "PR",
       "municipio": "Curitiba",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -46901,7 +47000,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Prefeitos",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=M&co_poder=E&id_ente=4106902",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 54,
         "idEnte": 4106902,
@@ -46939,26 +47038,26 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 86
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 44.852,53",
-      "savedCeapTotal": "R$ 0,00",
+      "spendingCeapMonthly": "R$ 44.581,36",
+      "savedCeapTotal": "R$ 1.011,59",
       "civicConversion": {
         "costPerMinute": "R$ 0,58/min",
         "costPerCitizenYear": "R$ 0,05/ano",
         "salariosMinimos": "167 salários/ano",
         "roiText": "R$ 27,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 44852.53,
+      "spendingCeapMonthlyNum": 44581.36,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 538230.4,
-        "notasFiscais": 758,
+        "totalAno": 534976.33,
+        "notasFiscais": 765,
         "mesesComDespesa": 12,
         "tetoMensalUF": 44665.66,
         "maioresDespesas": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 141404.4
+            "valor": 138150.33
           },
           {
             "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
@@ -46969,7 +47068,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 82668.19
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/178931"
       },
@@ -47256,7 +47355,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "178931",
       "nomeParlamentar": "Luciano Ducci",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -47274,7 +47373,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/178931/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -47287,15 +47386,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 31,
+        "valor": 34,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "31 proposições (30 PL, 0 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 52,
+        "detalhe": "34 proposições (33 PL, 0 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 54,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=178931",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -47310,35 +47409,35 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "6277",
+            "ano": 2026,
+            "ementa": "Dispõe sobre a obrigatoriedade de implementação de medidas de prevenção à violência ocupacional, capacitação em Comunicação Não Violenta e desescalada de conflitos, protocolos de acolhimento e suporte psicológico e jurídico aos profissionais de enfermagem nos estabelecimentos públicos e privados de saúde, prevê sistema de notificação consolidada, disciplina a participação sindical e estabelece penalidades administrativas.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2665345"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6213",
+            "ano": 2026,
+            "ementa": "Veda a utilização de recursos públicos para o impulsionamento de conteúdo ou a promoção paga de perfis, canais ou contas de titularidade de pessoa natural em plataformas digitais, e define, para esse fim, patrimônio digital privado.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2663687"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6013",
+            "ano": 2026,
+            "ementa": "Institui a Política Nacional de Incentivo à Municipalização Integral do Ensino Fundamental, e altera a Lei nº 9.394, de 20 de dezembro de 1996.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660534"
+          },
+          {
+            "sigla": "PL",
             "numero": "5071",
             "ano": 2026,
             "ementa": "Altera o art. 21 da Lei nº 8.213, de 24 de julho de 1991, para equiparar ao acidente de trabalho a doença decorrente de agressão verbal não provocada, assédio ou outras formas de violência laborais.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2643728"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4967",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 7.498, de 25 de junho de 1986, para fixar em 6 (seis) horas diárias e 30 (trinta) horas semanais a jornada máxima de trabalho dos profissionais de enfermagem, para determinar que o piso salarial nacional instituído pela Lei nº 14.434, de 4 de agosto de 2022, corresponde a essa jornada, e para vedar a redução proporcional do piso salarial em razão da diminuição da jornada de trabalho.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2642471"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4847",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para vedar a utilização de critério de idade máxima de fabricação como requisito para autorização e renovação do transporte coletivo de escolares, e dá outras providências.",
-            "situacao": "Aguardando Autorização do Despacho",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2641763"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3474",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 14.811, de 12 de janeiro de 2024, para instituir, no ensino fundamental, a Política Escolar de Prevenção à Violência Sexual contra Crianças e Adolescentes.",
             "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2637137"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2643728"
           }
         ],
         "tamanhoGrupo": 105
@@ -47348,11 +47447,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 36.745.642,07 pagos (inclui restos a pagar) de R$ 37.275.985,00 empenhados em 13 emendas de 2025; 34,07% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 81,
+        "percentil": 79,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3705",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275985,
         "transferenciasEspeciaisPct": 34.07,
@@ -47360,17 +47459,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 100.42,
+        "valor": 99.81,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 538.230,40 gastos de um teto anual de R$ 535.987,92 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 22,
+        "detalhe": "R$ 534.976,33 gastos de um teto anual de R$ 535.987,92 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 26,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/178931",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 538230.4,
+        "totalAno": 534976.33,
         "tetoAnual": 535987.92,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -47396,7 +47495,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -47408,7 +47507,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "160002532596",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PR"
     },
     "status": {
@@ -47418,7 +47517,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PR",
       "idOficial": "178931",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -47451,20 +47550,20 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 74
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 44.076,12",
-      "savedCeapTotal": "R$ 7.074,43",
+      "spendingCeapMonthly": "R$ 43.992,89",
+      "savedCeapTotal": "R$ 8.073,20",
       "civicConversion": {
         "costPerMinute": "R$ 0,52/min",
         "costPerCitizenYear": "R$ 0,05/ano",
         "salariosMinimos": "163 salários/ano",
         "roiText": "R$ 39,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 44076.12,
+      "spendingCeapMonthlyNum": 43992.89,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 528913.49,
-        "notasFiscais": 865,
+        "totalAno": 527914.72,
+        "notasFiscais": 867,
         "mesesComDespesa": 12,
         "tetoMensalUF": 44665.66,
         "maioresDespesas": [
@@ -47481,13 +47580,13 @@ var candidatesData = _root.candidatesData = [
             "valor": 98400
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220704"
       },
       "limitCeapMonthlyNum": 44665.66,
       "limitCeapMonthly": "R$ 44.665,66",
-      "spendingPercentage": 99
+      "spendingPercentage": 98
     },
     "attendance": {
       "totalSessions": 121,
@@ -47768,7 +47867,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220704",
       "nomeParlamentar": "Carol Dartora",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -47778,19 +47877,27 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "producaoLegislativa": {
-        "valor": 23,
+        "valor": 24,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "23 proposições (22 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "detalhe": "24 proposições (23 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
         "percentil": 38,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220704",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "5906",
+            "ano": 2026,
+            "ementa": "Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, a Lei nº 14.457, de 21 de setembro de 2022, e a Lei nº 8.213, de 24 de julho de 1991, para dispor sobre a prevenção do assédio moral no trabalho, a distribuição do ônus da prova, o prazo prescricional e a proteção processual de quem o denuncia.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2655528"
+          },
           {
             "sigla": "PL",
             "numero": "2766",
@@ -47822,28 +47929,20 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Institui o Benefício de Cuidado Intensivo de Pessoa com Transtorno do Espectro Autista (BCITEA), destinado a cuidadores (as) primários (as) não remunerados (as) de pessoas com Transtorno do Espectro Autista (TEA) de nível de suporte 2 ou 3; regulamenta dispositivos da Lei nº 15.069, de 23 de dezembro de 2024; e dá outras providências.",
             "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2628557"
-          },
-          {
-            "sigla": "PL",
-            "numero": "2678",
-            "ano": 2026,
-            "ementa": "Institui o Benefício de Reconhecimento do Trabalho de Cuidado Não Remunerado (BRTCNR) e altera a Lei nº 8.742, de 7 de dezembro de 1993.",
-            "situacao": "Tramitando em Conjunto",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2628555"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 31832096.29,
+        "valor": 33306780.11,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 31.832.096,29 pagos (inclui restos a pagar) de R$ 36.543.788,08 empenhados em 24 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 37,
+        "detalhe": "R$ 33.306.780,11 pagos (inclui restos a pagar) de R$ 36.543.788,08 empenhados em 24 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 38,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4320",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36543788.08,
         "transferenciasEspeciaisPct": 0,
@@ -47851,17 +47950,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 98.68,
+        "valor": 98.49,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 528.913,49 gastos de um teto anual de R$ 535.987,92 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 527.914,72 gastos de um teto anual de R$ 535.987,92 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 37,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220704",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 528913.49,
+        "totalAno": 527914.72,
         "tetoAnual": 535987.92,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -47875,7 +47974,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220704/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -47908,7 +48007,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -47920,7 +48019,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "160002536512",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PR"
     },
     "status": {
@@ -47930,7 +48029,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PR",
       "idOficial": "220704",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -47993,7 +48092,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 57422.15
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/160592"
       },
@@ -48280,7 +48379,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "160592",
       "nomeParlamentar": "Zeca Dirceu",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -48298,7 +48397,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/160592/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -48315,11 +48414,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "8 proposições (6 PL, 2 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 17,
+        "percentil": 16,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=160592",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -48337,7 +48436,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "1480",
             "ano": 2025,
             "ementa": "Altera a Lei nº 15.084, de 2 de janeiro de 2025, para estender a homenagem a Pedro Gurgacz na rodovia BR-163 até a Ponte Ayrton Senna no município de Guaíra, no Estado do Paraná.",
-            "situacao": "Aguardando Designação de Relator(a)",
+            "situacao": "Pronta para Pauta",
             "url": "https://www.camara.leg.br/propostas-legislativas/2494537"
           },
           {
@@ -48368,15 +48467,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 33990055.68,
+        "valor": 35144876.97,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 33.990.055,68 pagos (inclui restos a pagar) de R$ 37.274.866,71 empenhados em 16 emendas de 2025; 18,85% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 51,
+        "detalhe": "R$ 35.144.876,97 pagos (inclui restos a pagar) de R$ 37.274.866,71 empenhados em 16 emendas de 2025; 18,85% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 54,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2849",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37274866.71,
         "transferenciasEspeciaisPct": 18.85,
@@ -48388,11 +48487,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 500.885,24 gastos de um teto anual de R$ 535.987,92 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 61,
+        "percentil": 60,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/160592",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 500885.24,
         "tetoAnual": 535987.92,
@@ -48420,7 +48519,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -48432,7 +48531,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "160002536519",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PR"
     },
     "status": {
@@ -48442,7 +48541,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PR",
       "idOficial": "160592",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -48492,7 +48591,7 @@ var candidatesData = _root.candidatesData = [
         "mesesComDespesa": 0,
         "tetoMensalUF": 44665.66,
         "maioresDespesas": [],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220705"
       },
@@ -48786,7 +48885,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220705",
       "nomeParlamentar": "Deltan Dallagnol",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Vacância",
       "campos": [
         "identidade",
@@ -48804,7 +48903,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220705",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -48853,7 +48952,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220705",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 0,
         "tetoAnual": 535987.92,
@@ -48880,7 +48979,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -48892,14 +48991,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "160002547661",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PR"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato em exercício (Câmara dos Deputados: Vacância)",
       "fonte": "Câmara dos Deputados",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -49239,7 +49338,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senadora",
@@ -49251,14 +49350,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "160002549555",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PR"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -49572,13 +49671,13 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -49918,7 +50017,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senadora",
@@ -49930,14 +50029,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "210002533581",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RS"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -50277,7 +50376,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governadora",
@@ -50289,14 +50388,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "210002551508",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RS"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -50614,7 +50713,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -50623,7 +50722,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "PREFEITO",
       "uf": "RS",
       "municipio": "Porto Alegre",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -50635,7 +50734,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Prefeitos",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=M&co_poder=E&id_ente=4314902",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 54,
         "idEnte": 4314902,
@@ -50703,7 +50802,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 35047.12
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/74400"
       },
@@ -50990,7 +51089,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "74400",
       "nomeParlamentar": "Paulo Pimenta",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -51008,7 +51107,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/74400/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -51021,15 +51120,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 11,
+        "valor": 12,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "11 proposições (10 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
-        "percentil": 22,
+        "detalhe": "12 proposições (11 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
+        "percentil": 21,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=74400",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 2,
         "periodo": "2023-02-01 a hoje",
@@ -51052,10 +51151,18 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "6155",
+            "ano": 2026,
+            "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+            "situacao": "Aguardando Autógrafos na Mesa",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2662639"
+          },
+          {
+            "sigla": "PL",
             "numero": "2258",
             "ano": 2026,
             "ementa": "Veda a exploração, a oferta e a publicidade de jogos de azar baseados em resultado gerado por sistema eletrônico ou algoritmo, operados por meio digital ou pela internet no território nacional, revoga o art. 3º, inciso II, da Lei nº 14.790, de 29 de dezembro de 2023, e dá outras providências.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2622868"
           },
           {
@@ -51065,14 +51172,6 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Acrescenta os arts. 209-B, 209-C e 209-D à Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), e o art. 15-A à Lei nº 8.987, de 13 de fevereiro de 1995 (Lei de Concessões), para estabelecer normas de transparência, notificação prévia e acessibilidade nos sistemas de pedágio de livre passagem (free flow), determinar o cancelamento de multas aplicadas sem notificação prévia, a restituição dos valores pagos e a anulação dos pontos na Carteira Nacional de Habilitação, e dá outras providências.",
             "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2615648"
-          },
-          {
-            "sigla": "PL",
-            "numero": "1794",
-            "ano": 2026,
-            "ementa": "Institui o Programa Nacional de Autonomia e Proteção à Mulher em Situação de Violência Doméstica e Familiar – “Recomeçar Mulher” –, cria o Benefício Assistencial Temporário de Proteção à Mulher e autoriza a concessão de parcela emergencial em favor de mulheres vítimas de violência doméstica e familiar.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2615647"
           }
         ],
         "tamanhoGrupo": 105
@@ -51086,7 +51185,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/74400",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 534113.64,
         "tetoAnual": 560036.4,
@@ -51113,7 +51212,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -51125,7 +51224,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "210002533584",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RS"
     },
     "status": {
@@ -51135,7 +51234,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RS",
       "idOficial": "74400",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -51205,7 +51304,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 105139.84
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204406"
       },
@@ -51492,7 +51591,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204406",
       "nomeParlamentar": "Pedro Westphalen",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -51510,7 +51609,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204406/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -51523,19 +51622,27 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 21,
+        "valor": 22,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "21 proposições (18 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "detalhe": "22 proposições (19 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
         "percentil": 35,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204406",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "5830",
+            "ano": 2026,
+            "ementa": "Dispõe sobre o regime especial de organização da jornada de trabalho nos serviços de saúde, nos termos do § 3º do art. 7º da Constituição Federal, e dá outras providências.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2653050"
+          },
           {
             "sigla": "PLP",
             "numero": "261",
@@ -51557,7 +51664,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5478",
             "ano": 2025,
             "ementa": "Institui a Política Nacional de Diagnóstico Laboratorial (PNDL), estabelece diretrizes para sua implementação no Sistema Único de Saúde (SUS) e dá outras providências.",
-            "situacao": "Aguardando Designação de Relator(a)",
+            "situacao": "Aguardando Apreciação pelo Senado Federal",
             "url": "https://www.camara.leg.br/propostas-legislativas/2578689"
           },
           {
@@ -51567,14 +51674,6 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Altera a Lei nº 5.517, de 23 de outubro de 1968, e a Lei n° 11.903, de 14 de janeiro de 2009, para dispor sobre o comércio de antibióticos de uso veterinário.",
             "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2538206"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3037",
-            "ano": 2025,
-            "ementa": "Institui a Política Nacional de Cuidado Integral às Pessoas com Doença de Parkinson",
-            "situacao": "Aguardando Parecer",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2528001"
           }
         ],
         "tamanhoGrupo": 105
@@ -51588,7 +51687,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4168",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37268503.98,
         "transferenciasEspeciaisPct": 40.25,
@@ -51604,7 +51703,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204406",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 579517.34,
         "tetoAnual": 560036.4,
@@ -51632,7 +51731,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -51644,7 +51743,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "210002537717",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RS"
     },
     "status": {
@@ -51654,7 +51753,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RS",
       "idOficial": "204406",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -51687,20 +51786,20 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 74
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 43.329,26",
-      "savedCeapTotal": "R$ 40.085,23",
+      "spendingCeapMonthly": "R$ 43.288,68",
+      "savedCeapTotal": "R$ 40.572,21",
       "civicConversion": {
         "costPerMinute": "R$ 0,53/min",
         "costPerCitizenYear": "R$ 0,06/ano",
         "salariosMinimos": "191 salários/ano",
         "roiText": "R$ 29,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 43329.26,
+      "spendingCeapMonthlyNum": 43288.68,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 519951.17,
-        "notasFiscais": 540,
+        "totalAno": 519464.19,
+        "notasFiscais": 542,
         "mesesComDespesa": 12,
         "tetoMensalUF": 46669.7,
         "maioresDespesas": [
@@ -51710,14 +51809,14 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 117452.99
+            "valor": 116966.01
           },
           {
             "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
             "valor": 89702.56
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204407"
       },
@@ -52004,7 +52103,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204407",
       "nomeParlamentar": "Fernanda Melchionna",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -52022,7 +52121,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204407/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -52039,11 +52138,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "60 proposições (52 PL, 7 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 79,
+        "percentil": 76,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204407",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -52053,7 +52152,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5330",
             "ano": 2026,
             "ementa": "Dispõe sobre o direito dos usuários de redes sociais à escolha de forma de ordenação de conteúdo não baseada em perfilamento, estabelece deveres de transparência e controle sobre sistemas de recomendação personalizada e altera as Leis nº 12.965, de 23 de abril de 2014, nº 13.709, de 14 de agosto de 2018, e nº 15.211, de 17 de setembro de 2025.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646307"
           },
           {
@@ -52061,7 +52160,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "4940",
             "ano": 2026,
             "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, para incluir, entre as finalidades da educação superior, a promoção dos direitos das mulheres, da igualdade de gênero e do enfrentamento às discriminações e às violências contra as mulheres.",
-            "situacao": "Aguardando Autorização do Despacho",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2642236"
           },
           {
@@ -52092,15 +52191,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 29816497.51,
+        "valor": 30491288.35,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 29.816.497,51 pagos (inclui restos a pagar) de R$ 34.924.783,58 empenhados em 25 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 26,
+        "detalhe": "R$ 30.491.288,35 pagos (inclui restos a pagar) de R$ 34.924.783,58 empenhados em 25 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 25,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3984",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 34924783.58,
         "transferenciasEspeciaisPct": 0,
@@ -52108,17 +52207,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 92.84,
+        "valor": 92.76,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 519.951,17 gastos de um teto anual de R$ 560.036,40 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 519.464,19 gastos de um teto anual de R$ 560.036,40 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 63,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204407",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 519951.17,
+        "totalAno": 519464.19,
         "tetoAnual": 560036.4,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -52144,7 +52243,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -52156,7 +52255,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "210002533902",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RS"
     },
     "status": {
@@ -52166,7 +52265,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RS",
       "idOficial": "204407",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -52229,7 +52328,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 125113
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/160673"
       },
@@ -52516,7 +52615,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "160673",
       "nomeParlamentar": "Giovani Cherini",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -52534,7 +52633,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/160673/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -52547,25 +52646,41 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 35,
+        "valor": 37,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "35 proposições (32 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 58,
+        "detalhe": "37 proposições (34 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 59,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=160673",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PL",
+            "numero": "6073",
+            "ano": 2026,
+            "ementa": "Institui o Comitê Nacional de Investigação Técnico-Científica sobre Tecnologias de Modificação Ambiental, estabelece diretrizes para a investigação de seus efeitos e dá outras providências.",
+            "situacao": "Ag. Análise de Inconstitucionalidade",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2661638"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5883",
+            "ano": 2026,
+            "ementa": "Institui diretrizes para a oferta voluntária de abordagens especializadas destinadas à redução da libido de pessoas condenadas por crimes sexuais contra crianças e adolescentes.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2654744"
+          },
+          {
+            "sigla": "PL",
             "numero": "3135",
             "ano": 2026,
             "ementa": "Declara a profissão de Biólogo como  profissão da área da saúde para fins legais, regulatórios, fiscalizatórios, educacionais e administrativos.",
-            "situacao": "Aguardando Parecer",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2632705"
           },
           {
@@ -52581,38 +52696,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "1429",
             "ano": 2026,
             "ementa": "Dispõe sobre atenção integral à saúde das pessoas com condições pós-covid no âmbito Sistema Único de Saúde.",
-            "situacao": "Pronta para Pauta",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2612353"
-          },
-          {
-            "sigla": "PL",
-            "numero": "293",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação) para estabelecer requisitos mais rígidos para classificação de informações relacionadas a despesas públicas e ao exercício funcional de agentes públicos.",
-            "situacao": "Arquivada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2600975"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4765",
-            "ano": 2025,
-            "ementa": "Declara o Município de Vicente Dutra – RS, ”Capital Nacional da Cuia”",
             "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2564496"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2612353"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 33639011.75,
+        "valor": 33746311.55,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 33.639.011,75 pagos (inclui restos a pagar) de R$ 37.273.832,32 empenhados em 10 emendas de 2025; 41,93% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 46,
+        "detalhe": "R$ 33.746.311,55 pagos (inclui restos a pagar) de R$ 37.273.832,32 empenhados em 10 emendas de 2025; 41,93% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 41,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2863",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37273832.32,
         "transferenciasEspeciaisPct": 41.93,
@@ -52628,7 +52727,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/160673",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 562669.97,
         "tetoAnual": 560036.4,
@@ -52656,7 +52755,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -52668,7 +52767,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "210002534897",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RS"
     },
     "status": {
@@ -52678,7 +52777,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RS",
       "idOficial": "160673",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -52711,26 +52810,26 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 80
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 28.601,04",
-      "savedCeapTotal": "R$ 216.823,90",
+      "spendingCeapMonthly": "R$ 28.247,22",
+      "savedCeapTotal": "R$ 221.069,77",
       "civicConversion": {
         "costPerMinute": "R$ 0,37/min",
         "costPerCitizenYear": "R$ 0,06/ano",
         "salariosMinimos": "189 salários/ano",
         "roiText": "R$ 35,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 28601.04,
+      "spendingCeapMonthlyNum": 28247.22,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 343212.5,
-        "notasFiscais": 505,
+        "totalAno": 338966.63,
+        "notasFiscais": 510,
         "mesesComDespesa": 12,
         "tetoMensalUF": 46669.7,
         "maioresDespesas": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 129601.38
+            "valor": 125355.51
           },
           {
             "tipo": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
@@ -52741,7 +52840,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 81768
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220549"
       },
@@ -53028,7 +53127,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220549",
       "nomeParlamentar": "Any Ortiz",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -53046,7 +53145,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220549/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -53062,22 +53161,30 @@ var candidatesData = _root.candidatesData = [
         "valor": 36,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "36 proposições (34 PL, 2 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 60,
+        "detalhe": "36 proposições (34 PL, 2 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 58,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220549",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
-        "transformadasEmLei": 0,
+        "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "3481",
+            "ano": 2026,
+            "ementa": "Altera o art. 67 da Lei n. 15.421, de 1º de Junho de 2026, que dispôs sobre as medidas relativas à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association (FIFA) 2027 na República Federativa do Brasil.",
+            "situacao": "Transformado em Norma Jurídica",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2637279"
+          },
           {
             "sigla": "PL",
             "numero": "5193",
             "ano": 2026,
             "ementa": "Institui o Programa Nacional de Reestruturação Financeira da Cadeia de Grãos (PNRFCG), estabelece medidas para a reestruturação das operações de crédito rural, disciplina a bancarização dos créditos privados da cadeia de grãos, cria mecanismos de recuperação da capacidade de financiamento do agronegócio e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2644661"
           },
           {
@@ -53085,7 +53192,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5191",
             "ano": 2026,
             "ementa": "Dispõe sobre o procedimento de apuração, formalização e regularização de divergências de quantidade em operações de importação compartilhada de mercadorias a granel transportadas por um mesmo navio, com descarga em um ou mais portos brasileiros, e dá outras providências",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2644653"
           },
           {
@@ -53093,7 +53200,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "4890",
             "ano": 2026,
             "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para dispor sobre o método de pagamento de órteses próteses e materiais especiais",
-            "situacao": "Aguardando Autorização do Despacho",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2641975"
           },
           {
@@ -53101,30 +53208,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "4800",
             "ano": 2026,
             "ementa": "Dispõe sobre medidas adicionais de Jogo Responsável aplicáveis à modalidade de loteria de apostas de quota fixa autorizadas no território nacional, estabelece mecanismos de proteção aos apostadores, especialmente aos jovens adultos, e dá outras providências.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2641634"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3481",
-            "ano": 2026,
-            "ementa": "Altera o art. 67 da Lei n. 15.421, de 1º de Junho de 2026, que dispôs sobre as medidas relativas à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association (FIFA) 2027 na República Federativa do Brasil.",
-            "situacao": "Aguardando Apreciação pelo Senado Federal",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2637279"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 30155429.49,
+        "valor": 30194429.49,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 30.155.429,49 pagos (inclui restos a pagar) de R$ 37.106.912,91 empenhados em 7 emendas de 2025; 38,2% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 29,
+        "detalhe": "R$ 30.194.429,49 pagos (inclui restos a pagar) de R$ 37.106.912,91 empenhados em 7 emendas de 2025; 38,2% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 21,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4308",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37106912.91,
         "transferenciasEspeciaisPct": 38.2,
@@ -53132,17 +53231,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 61.28,
+        "valor": 60.53,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 343.212,50 gastos de um teto anual de R$ 560.036,40 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 88,
+        "detalhe": "R$ 338.966,63 gastos de um teto anual de R$ 560.036,40 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 87,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220549",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 343212.5,
+        "totalAno": 338966.63,
         "tetoAnual": 560036.4,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -53168,7 +53267,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -53180,7 +53279,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "210002537714",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RS"
     },
     "status": {
@@ -53190,7 +53289,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RS",
       "idOficial": "220549",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -53530,7 +53629,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -53542,14 +53641,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "210002534272",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RS"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -53619,7 +53718,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 97098.47
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220598"
       },
@@ -53906,7 +54005,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220598",
       "nomeParlamentar": "Tarcísio Motta",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -53924,7 +54023,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220598/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -53937,25 +54036,33 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 38,
+        "valor": 39,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "38 proposições (37 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "detalhe": "39 proposições (38 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
         "percentil": 61,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220598",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PL",
+            "numero": "5761",
+            "ano": 2026,
+            "ementa": "Altera as Leis nº 9.504, de 30 de setembro de 1997, e nº 9.096, de 19 de setembro de 1995, para vedar o impulsionamento e outras formas de distribuição remunerada de conteúdo eleitoral na internet.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2650822"
+          },
+          {
+            "sigla": "PL",
             "numero": "5247",
             "ano": 2026,
             "ementa": "Estabelece normas de proteção dos mananciais e de eficiência hídrica para a instalação, a ampliação e a operação de centros de processamento de dados.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2645110"
           },
           {
@@ -53981,28 +54088,20 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Altera a Lei nº 8.429, de 2 de junho de 1992, para especificar e ampliar o conceito de vantagem patrimonial indevida, abrangendo hospitalidades, viagens e outros benefícios indiretos vinculados.",
             "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2633963"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3200",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 12.527, de 18 de novembro de 2011, para ampliar a transparência ativa relativa ao recebimento de presentes, hospitalidades e outros benefícios por agentes públicos.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2633962"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 28570838.43,
+        "valor": 31545311.99,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 28.570.838,43 pagos (inclui restos a pagar) de R$ 37.048.300,06 empenhados em 25 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 18,
+        "detalhe": "R$ 31.545.311,99 pagos (inclui restos a pagar) de R$ 37.048.300,06 empenhados em 25 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 28,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4483",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37048300.06,
         "transferenciasEspeciaisPct": 0,
@@ -54018,7 +54117,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220598",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 525457.2,
         "tetoAnual": 498645.24,
@@ -54046,7 +54145,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -54058,7 +54157,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "190002536152",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RJ"
     },
     "status": {
@@ -54068,7 +54167,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RJ",
       "idOficial": "220598",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -54396,7 +54495,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "5322",
       "nomeParlamentar": "Romário",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -54405,35 +54504,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 46.43,
+        "valor": 49.46,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 39 de 84 votações nominais do Plenário em 2025; 4 ausências justificadas (licença, missão, atividade parlamentar), 35 presente sem registrar voto, 6 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 19,
+        "detalhe": "Votou em 46 de 93 votações nominais do Plenário em 2025; 4 ausências justificadas (licença, missão, atividade parlamentar), 37 presente sem registrar voto, 6 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 18,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=5322",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 84,
-          "votou": 39,
+          "listadas": 93,
+          "votou": 46,
           "justif": 4,
           "naoComp": 6,
-          "presenteSemVoto": 35
+          "presenteSemVoto": 37
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
-        "valor": 53,
+        "valor": 57,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "53 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 81,
+        "detalhe": "57 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 77,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5322",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -54448,38 +54547,38 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
-            "numero": "5087",
+            "numero": "6305",
             "ano": 2026,
-            "ementa": "Institui normas gerais para a exploração comercial de atividades de aventura de alto risco.",
+            "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998 (Lei dos Planos de Saúde), para dispor sobre prazos máximos para a realização de serviços e procedimentos abrangidos pelas coberturas assistenciais.",
             "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175514"
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177025"
           },
           {
             "sigla": "PL",
-            "numero": "5067",
+            "numero": "6307",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para dispor sobre a cobertura da tomografia por emissão de pósitrons associada à tomografia computadorizada (PET-CT) na assistência oncológica.",
+            "ementa": "Altera a Lei nº 15.471, de 20 de julho de 2026, que institui a Estratégia Nacional de Saúde do Complexo Econômico-Industrial da Saúde (Ensceis); e altera a Lei nº 6.360, de 23 de setembro de 1976, a Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), e a Lei nº 8.080, de 19 de setembro de 1990 (Lei Orgânica da Saúde), para incluir as tecnologias assistivas entre os Produtos Estratégicos de Saúde e incentivar a pesquisa, o desenvolvimento, a inovação e a produção local dessas tecnologias.",
             "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175504"
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177026"
           },
           {
             "sigla": "PL",
-            "numero": "5068",
+            "numero": "6308",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 8.009, de 29 de março de 1990, e a Lei nº 7.853, de 24 de outubro de 1989, para tornar absolutamente impenhorável o bem de família em que resida pessoa com deficiência grave.",
+            "ementa": "Altera a Lei nº 11.788, de 25 de setembro de 2008 (Lei do Estágio), para dispor sobre a reserva de vagas para pessoas com deficiência em entidades concedentes públicas e privadas.",
             "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175505"
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177027"
           },
           {
             "sigla": "PL",
-            "numero": "5069",
+            "numero": "6315",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 13.146, de 6 de julho de 2015 (Estatuto da Pessoa com Deficiência), para exigir que os equipamentos de pagamento eletrônico disponibilizados para uso da pessoa com deficiência em transações comerciais sejam dotados de recursos de acessibilidade tátil, visual e sonora.",
+            "ementa": "Regulamenta o inciso VIII do caput do art. 37 da Constituição Federal, para reservar percentual dos cargos e empregos públicos para pessoas com deficiência.",
             "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175506"
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177031"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
         "valor": 68525535.16,
@@ -54490,12 +54589,12 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3799",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68535711,
         "transferenciasEspeciaisPct": 1.46,
         "codigoAutor": "3799",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -54518,7 +54617,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -54527,7 +54626,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "RJ",
       "idOficial": "5322",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -54590,7 +54689,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 58821.68
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/74858"
       },
@@ -54877,7 +54976,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "74858",
       "nomeParlamentar": "Lindbergh Farias",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -54895,7 +54994,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/74858/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -54908,72 +55007,72 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 53,
+        "valor": 57,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "53 proposições (45 PL, 7 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "detalhe": "57 proposições (46 PL, 10 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
         "percentil": 75,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=74858",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PL",
+            "numero": "6018",
+            "ano": 2026,
+            "ementa": "Assegura aos trabalhadores terceirizados que exerçam atividades ou operações perigosas, nos termos da Norma Regulamentadora nº 16 do Ministério do Trabalho e Emprego, o direito ao adicional de periculosidade em condições de igualdade com os empregados contratados diretamente pela empresa tomadora dos serviços, dispõe sobre a perícia técnica independente para caracterização da periculosidade e dá outras providências.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660587"
+          },
+          {
+            "sigla": "PLP",
+            "numero": "316",
+            "ano": 2026,
+            "ementa": "Altera a Lei Complementar nº 200, de 30 de agosto de 2023, e a Lei Complementar nº 101, de 4 de maio de 2000, para excluir as despesas das Universidades Públicas Federais e dos Institutos Federais de Educação, Ciência e Tecnologia dos limites de despesas primárias e das metas de resultado primário do Regime Fiscal Sustentável, bem como vedar o contingenciamento, o bloqueio e a limitação de empenho e movimentação financeira dessas despesas.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2657784"
+          },
+          {
+            "sigla": "PLP",
+            "numero": "288",
+            "ano": 2026,
+            "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para ampliar o intervalo de tolerância para verificação do cumprimento das metas anuais de resultado primário da União.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2651866"
+          },
+          {
+            "sigla": "PLP",
+            "numero": "287",
+            "ano": 2026,
+            "ementa": "Exclui os investimentos públicos dos limites de despesas primárias e os protege da limitação de empenho e movimentação financeira no âmbito da União.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2651858"
+          },
+          {
+            "sigla": "PL",
             "numero": "4942",
             "ano": 2026,
             "ementa": "Institui a Política Nacional de Educação, Capacitação e Reinserção Social da Pessoa Presa e Egressa do Sistema Prisional - PNECRES; cria o Fundo Nacional de Educação e Capacitação Carcerária - FNECC e dá outras providências.",
-            "situacao": "Aguardando Autorização do Despacho",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2642299"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4941",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 11.947, de 16 de junho de 2009, para incluir a modalidade de atendimento educacional em regime de internato no Programa Nacional de Alimentação Escolar (PNAE), e dá outras providências.",
-            "situacao": "Aguardando Autorização do Despacho",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2642298"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4841",
-            "ano": 2026,
-            "ementa": "Institui a Política Nacional de Passe Livre Estudantil (PNPLE), assegura a gratuidade do transporte coletivo público aos estudantes de baixa renda e dá outras providências.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2641749"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3324",
-            "ano": 2026,
-            "ementa": "Dispõe sobre a proteção de crianças, adolescentes, consumidores e pessoas vulneráveis contra a publicidade abusiva de apostas de quota fixa, estabelece limites à propaganda, ao patrocínio, ao marketing digital e à atuação de influenciadores, e altera a Lei nº 14.790, de 29 de dezembro de 2023.",
-            "situacao": "Tramitando em Conjunto",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2635443"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3323",
-            "ano": 2026,
-            "ementa": "Veda a utilização de cartão de crédito, Pix parcelado, empréstimos, financiamentos, adiantamentos, limites pré-aprovados, operações de crédito ou quaisquer formas de endividamento para a realização de apostas de quota fixa, e altera a Lei nº 14.790, de 29 de dezembro de 2023.",
-            "situacao": "Tramitando em Conjunto",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2635442"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 33109510.58,
+        "valor": 35805911.65,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 33.109.510,58 pagos (inclui restos a pagar) de R$ 37.245.170,90 empenhados em 8 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 42,
+        "detalhe": "R$ 35.805.911,65 pagos (inclui restos a pagar) de R$ 37.245.170,90 empenhados em 8 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 62,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3273",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37245170.9,
         "transferenciasEspeciaisPct": 0,
@@ -54989,7 +55088,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/74858",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 457875.49,
         "tetoAnual": 498645.24,
@@ -55017,7 +55116,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -55026,7 +55125,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RJ",
       "idOficial": "74858",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -55340,13 +55439,13 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -55379,7 +55478,7 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 83
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 42.278,94",
+      "spendingCeapMonthly": "R$ 42.276,20",
       "savedCeapTotal": "R$ 0,00",
       "civicConversion": {
         "costPerMinute": "R$ 0,47/min",
@@ -55387,18 +55486,18 @@ var candidatesData = _root.candidatesData = [
         "salariosMinimos": "180 salários/ano",
         "roiText": "R$ 28,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 42278.94,
+      "spendingCeapMonthlyNum": 42276.2,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 507347.22,
-        "notasFiscais": 512,
+        "totalAno": 507314.35,
+        "notasFiscais": 513,
         "mesesComDespesa": 12,
         "tetoMensalUF": 41553.77,
         "maioresDespesas": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 231936.79
+            "valor": 231903.92
           },
           {
             "tipo": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
@@ -55409,7 +55508,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 67858.97
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204464"
       },
@@ -55696,7 +55795,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204464",
       "nomeParlamentar": "Talíria Petrone",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -55714,7 +55813,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204464/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -55727,19 +55826,27 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 43,
+        "valor": 44,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "43 proposições (43 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "detalhe": "44 proposições (44 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
         "percentil": 66,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204464",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "6468",
+            "ano": 2026,
+            "ementa": "Institui a Política Antirracista nas instituições de ensino superior, públicas e privadas, compreendendo universidades, institutos federais (IFs), centros federais de educação tecnológica (CEFETs) e faculdades, e estabelece diretrizes para a prevenção e o enfrentamento do racismo, a promoção da igualdade racial, o acolhimento das vítimas e a apuração de práticas discriminatórias no ambiente universitário.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2667468"
+          },
           {
             "sigla": "PL",
             "numero": "3212",
@@ -55753,7 +55860,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3067",
             "ano": 2026,
             "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e a Lei nº 11.473, de 10 de maio de 2007, para instituir diretrizes nacionais para as Patrulhas Maria da Penha, baseadas na cooperação federativa e na articulação entre as polícias militares e as guardas municipais para monitorar e fiscalizar o cumprimento de medidas protetivas de urgência, e dá outras providências.",
-            "situacao": "Tramitando em Conjunto",
+            "situacao": "Sem situação informada",
             "url": "https://www.camara.leg.br/propostas-legislativas/2631987"
           },
           {
@@ -55769,30 +55876,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "1109",
             "ano": 2026,
             "ementa": "Dispõe sobre o fomento, a adequação de espaços e a estruturação de redes de apoio para mulheres mães, responsáveis legais e cuidadoras principais, na Cultura Hip-Hop e nas manifestações culturais urbanas de ocupação do espaço público.",
-            "situacao": "Aguardando Parecer",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2608256"
-          },
-          {
-            "sigla": "PL",
-            "numero": "1010",
-            "ano": 2026,
-            "ementa": "Estabelece a integração obrigatória de dados entre os mecanismos de notificação de plataformas digitais e os órgãos de segurança pública para a prevenção da violência de gênero, do feminicídio e do discurso de ódio, e dá outras providências",
-            "situacao": "Aguardando Parecer",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2607445"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 26167145.18,
+        "valor": 27437672.32,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 26.167.145,18 pagos (inclui restos a pagar) de R$ 36.886.449,73 empenhados em 18 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 10,
+        "detalhe": "R$ 27.437.672,32 pagos (inclui restos a pagar) de R$ 36.886.449,73 empenhados em 18 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 12,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4070",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36886449.73,
         "transferenciasEspeciaisPct": 0,
@@ -55800,17 +55899,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 101.75,
+        "valor": 101.74,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 507.347,22 gastos de um teto anual de R$ 498.645,24 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 12,
+        "detalhe": "R$ 507.314,35 gastos de um teto anual de R$ 498.645,24 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 11,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204464",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 507347.22,
+        "totalAno": 507314.35,
         "tetoAnual": 498645.24,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -55836,7 +55935,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -55848,7 +55947,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "190002536156",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RJ"
     },
     "status": {
@@ -55858,7 +55957,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RJ",
       "idOficial": "204464",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -56186,7 +56285,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "5936",
       "nomeParlamentar": "Carlos Portinho",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -56195,35 +56294,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 47.31,
+        "valor": 50,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 44 de 93 votações nominais do Plenário em 2025; 20 ausências justificadas (licença, missão, atividade parlamentar), 29 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 24,
+        "detalhe": "Votou em 51 de 102 votações nominais do Plenário em 2025; 20 ausências justificadas (licença, missão, atividade parlamentar), 31 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 25,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=5936",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 44,
+          "listadas": 102,
+          "votou": 51,
           "justif": 20,
           "naoComp": 0,
-          "presenteSemVoto": 29
+          "presenteSemVoto": 31
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
-        "valor": 26,
+        "valor": 28,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "26 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 3 transformadas em norma jurídica.",
-        "percentil": 48,
+        "detalhe": "28 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 3 transformadas em norma jurídica.",
+        "percentil": 45,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5936",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 3,
         "periodo": "2023-02-01 a hoje",
@@ -56253,39 +56352,39 @@ var candidatesData = _root.candidatesData = [
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/156007"
           },
           {
-            "sigla": "PLP",
-            "numero": "257",
+            "sigla": "PL",
+            "numero": "6353",
             "ano": 2026,
-            "ementa": "Altera a Lei Complementar nº 150, de 1º de junho de 2015, para equiparar o seguro-desemprego do empregado doméstico ao dos demais trabalhadores empregados.",
+            "ementa": "Acrescenta o art. 8º-A à Lei nº 11.419, de 19 de dezembro de 2006 (Lei do Processo Judicial Eletrônico), para assegurar a liberdade de elaboração de petições, requerimentos, recursos ou quaisquer manifestações processuais no âmbito dos serviços jurisdicionais prestados por meio eletrônico e vedar a imposição de sistemas próprios de redação de peças processuais.",
             "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175782"
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177114"
           },
           {
             "sigla": "PL",
-            "numero": "3486",
+            "numero": "5824",
             "ano": 2026,
-            "ementa": "Estabelece diretrizes para a contratação e a remuneração de serviços de Fisioterapia e Terapia Ocupacional no âmbito da Atenção Domiciliar (Home Care).",
-            "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174959"
+            "ementa": "Institui o Dia Nacional da Cachaça Brasileira",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176325"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 60195942.45,
+        "valor": 60682479.06,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 60.195.942,45 pagos (inclui restos a pagar) de R$ 67.776.235,07 empenhados em 17 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 25,
+        "detalhe": "R$ 60.682.479,06 pagos (inclui restos a pagar) de R$ 67.776.235,07 empenhados em 17 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 24,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4210",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 67776235.07,
         "transferenciasEspeciaisPct": 0,
         "codigoAutor": "4210",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -56308,7 +56407,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -56320,7 +56419,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "190002535142",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RJ"
     },
     "status": {
@@ -56330,7 +56429,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "RJ",
       "idOficial": "5936",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -56393,7 +56492,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 44061.08
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204441"
       },
@@ -56680,7 +56779,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204441",
       "nomeParlamentar": "Otoni de Paula",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -56698,7 +56797,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204441/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -56715,11 +56814,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "21 proposições (21 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 35,
+        "percentil": 33,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204441",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -56737,7 +56836,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "2207",
             "ano": 2026,
             "ementa": "Dispõe Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, e a Lei nº 8.069, de 13 de julho de 1990 — Estatuto da Criança e do Adolescente, para aumentar a pena dos crimes contra a dignidade sexual e dos crimes sexuais contra criança ou adolescente quando praticados por ministro de confissão religiosa, líder religioso ou pessoa que exerça função equivalente, prevalecendo-se dessa condição.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2622094"
           },
           {
@@ -56745,7 +56844,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "1734",
             "ano": 2026,
             "ementa": "Altera a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para disciplinar o recolhimento em residência particular do condenado com idade igual ou superior a 70 (setenta) anos, e dá outras providências.",
-            "situacao": "Aguardando Parecer",
+            "situacao": "Pronta para Pauta",
             "url": "https://www.camara.leg.br/propostas-legislativas/2615000"
           },
           {
@@ -56761,7 +56860,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "2861",
             "ano": 2025,
             "ementa": "Institui o Dia Nacional do Audiodescritor e do Consultor de Audiodescrição, a ser celebrado anualmente no dia 13 de dezembro.",
-            "situacao": "Aguardando Redação Final",
+            "situacao": "Aguardando Apreciação pelo Senado Federal",
             "url": "https://www.camara.leg.br/propostas-legislativas/2525328"
           }
         ],
@@ -56772,11 +56871,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 33.385.000,00 pagos (inclui restos a pagar) de R$ 37.275.000,00 empenhados em 8 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 44,
+        "percentil": 39,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4051",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275000,
         "transferenciasEspeciaisPct": 0,
@@ -56788,11 +56887,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 475.124,38 gastos de um teto anual de R$ 498.645,24 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 53,
+        "percentil": 52,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204441",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 475124.38,
         "tetoAnual": 498645.24,
@@ -56820,7 +56919,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -56832,7 +56931,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "190002540158",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RJ"
     },
     "status": {
@@ -56842,7 +56941,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RJ",
       "idOficial": "204441",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -56905,7 +57004,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 27359.56
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220599"
       },
@@ -57192,7 +57291,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220599",
       "nomeParlamentar": "Marcelo Crivella",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -57210,7 +57309,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220599/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -57223,15 +57322,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 84,
+        "valor": 96,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "84 proposições (77 PL, 6 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 88,
+        "detalhe": "96 proposições (89 PL, 6 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 92,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220599",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -57246,49 +57345,49 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
-            "numero": "4911",
+            "numero": "6476",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para instituir o Programa Nacional de Subsídio ao Profissional de Apoio Escolar – PNSPAE, destinado ao custeio do profissional de apoio escolar às pessoas com Transtorno do Espectro Autista – TEA e demais estudantes com deficiência que necessitem desse suporte, e dá outras providências.",
-            "situacao": "Aguardando Autorização do Despacho",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2642097"
+            "ementa": "Altera a Lei nº 13.105, de 16 de março de 2015, Código de Processo Civil, e o Decreto-Lei nº 3.689, de 3 de outubro de 1941, Código de Processo Penal, para disciplinar o marco inicial, a suspensão e a prorrogação excepcional do prazo para prolação de sentença após o encerramento da instrução.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2667618"
           },
           {
             "sigla": "PL",
-            "numero": "4888",
+            "numero": "6475",
             "ano": 2026,
-            "ementa": "Institui o Programa Tratamento Garantido, estabelece o Sistema Nacional de Garantia da Continuidade Assistencial na Saúde Suplementar – SNGCASS; cria o Fundo Garantidor da Assistência à Saúde Suplementar – FGASS; dispõe sobre mecanismos destinados à continuidade da assistência aos beneficiários de planos privados de assistência à saúde nas hipóteses de direção fiscal, liquidação extrajudicial, alienação compulsória de carteira, insolvência ou encerramento das atividades da operadora; altera a Lei nº 9.656, de 3 de junho de 1998, e dá outras providências.",
-            "situacao": "Aguardando Autorização do Despacho",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2641973"
+            "ementa": "Altera a Lei nº 8.213, de 24 de julho de 1991, que dispõe sobre os Planos de Benefícios da Previdência Social e dá outras providências, para dispor sobre a aposentadoria sacerdotal e dá outras providências.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2667617"
           },
           {
             "sigla": "PL",
-            "numero": "3291",
+            "numero": "6474",
             "ano": 2026,
-            "ementa": "Acrescenta art. 48-A à Lei nº 11.196, de 21 de novembro de 2005, para instituir incentivo fiscal no Imposto sobre a Renda das Pessoas Jurídicas (IRPJ) e na Contribuição Social sobre o Lucro Líquido (CSLL) às pessoas jurídicas que adquiram materiais recicláveis de cooperativas e associações de catadores de materiais reutilizáveis e recicláveis.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2635193"
+            "ementa": "Altera a Lei nº 14.790, de 29 de dezembro de 2023, para estabelecer critérios objetivos de transparência na informação sobre a probabilidade implícita de perda nas apostas de quota fixa.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2667616"
           },
           {
             "sigla": "PL",
-            "numero": "3040",
+            "numero": "6473",
             "ano": 2026,
-            "ementa": "Institui o Estatuto da Mãe Atípica, estabelece a Política Nacional de Proteção e Inclusão Socioeconômica das Mães Atípicas e dá outras providências.",
-            "situacao": "Tramitando em Conjunto",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2631433"
+            "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para disciplinar a aplicação das medidas protetivas de urgência às hipóteses de violência contra a mulher baseada no gênero praticada fora dos âmbitos doméstico, familiar ou de relação íntima de afeto, e dá outras providências.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2667615"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 14148495.23,
+        "valor": 15128495.23,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 14.148.495,23 pagos (inclui restos a pagar) de R$ 28.564.508,47 empenhados em 21 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "detalhe": "R$ 15.128.495,23 pagos (inclui restos a pagar) de R$ 28.564.508,47 empenhados em 21 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
         "percentil": 0,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4416",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 28564508.47,
         "transferenciasEspeciaisPct": 0,
@@ -57300,11 +57399,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 497.650,77 gastos de um teto anual de R$ 498.645,24 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 28,
+        "percentil": 27,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220599",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 497650.77,
         "tetoAnual": 498645.24,
@@ -57332,7 +57431,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -57344,7 +57443,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "190002550184",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RJ"
     },
     "status": {
@@ -57354,7 +57453,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RJ",
       "idOficial": "220599",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -57387,20 +57486,20 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 80
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 41.553,34",
-      "savedCeapTotal": "R$ 5,18",
+      "spendingCeapMonthly": "R$ 41.157,42",
+      "savedCeapTotal": "R$ 4.756,14",
       "civicConversion": {
         "costPerMinute": "R$ 0,40/min",
         "costPerCitizenYear": "R$ 0,07/ano",
         "salariosMinimos": "168 salários/ano",
         "roiText": "R$ 26,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 41553.34,
+      "spendingCeapMonthlyNum": 41157.42,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 498640.06,
-        "notasFiscais": 382,
+        "totalAno": 493889.1,
+        "notasFiscais": 387,
         "mesesComDespesa": 12,
         "tetoMensalUF": 41553.77,
         "maioresDespesas": [
@@ -57414,16 +57513,16 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 109351.47
+            "valor": 104600.51
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/73701"
       },
       "limitCeapMonthlyNum": 41553.77,
       "limitCeapMonthly": "R$ 41.553,77",
-      "spendingPercentage": 100
+      "spendingPercentage": 99
     },
     "attendance": {
       "totalSessions": 121,
@@ -57704,7 +57803,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "73701",
       "nomeParlamentar": "Benedita da Silva",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -57714,15 +57813,15 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "producaoLegislativa": {
-        "valor": 21,
+        "valor": 22,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "21 proposições (20 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "detalhe": "22 proposições (21 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
         "percentil": 35,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=73701",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -57737,10 +57836,18 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "6326",
+            "ano": 2026,
+            "ementa": "Institui o Dia Nacional da Escrevivência.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2666537"
+          },
+          {
+            "sigla": "PL",
             "numero": "5027",
             "ano": 2026,
             "ementa": "Institui medidas de prevenção e enfrentamento à discriminação por idade em sua dimensão interseccional, assim entendida aquela agravada quando associada a gênero, raça, cor, deficiência, origem social ou territorial, em complemento à Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2643119"
           },
           {
@@ -57748,7 +57855,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5026",
             "ano": 2026,
             "ementa": "Institui princípios e diretrizes para a promoção do envelhecimento saudável e da longevidade ativa, voltados à prevenção, à autonomia e à participação social da pessoa idosa, em complemento à Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2643118"
           },
           {
@@ -57758,28 +57865,20 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Declara o Sistema de Pagamentos Instantâneos (Pix) e a infraestrutura pública de pagamentos operada pelo Banco Central do Brasil como infraestrutura estratégica nacional; estabelece princípios para sua preservação, segurança, universalidade, inclusão financeira e soberania de dados; e dispõe sobre mecanismos de proteção de sua integridade institucional.",
             "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2630402"
-          },
-          {
-            "sigla": "PL",
-            "numero": "1343",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 11.959, de 29 de junho de 2009, para instituir o Capítulo VII-A, dispondo sobre a Política Nacional de Desenvolvimento Sustentável das Atividades de Mulheres na Pesca Artesanal",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2611400"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 33874951.9,
+        "valor": 34365621.16,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 33.874.951,90 pagos (inclui restos a pagar) de R$ 36.675.920,30 empenhados em 16 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 48,
+        "detalhe": "R$ 34.365.621,16 pagos (inclui restos a pagar) de R$ 36.675.920,30 empenhados em 16 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 45,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=1310",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36675920.3,
         "transferenciasEspeciaisPct": 0,
@@ -57787,17 +57886,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 100,
+        "valor": 99.05,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 498.640,06 gastos de um teto anual de R$ 498.645,24 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 25,
+        "detalhe": "R$ 493.889,10 gastos de um teto anual de R$ 498.645,24 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 33,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/73701",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 498640.06,
+        "totalAno": 493889.1,
         "tetoAnual": 498645.24,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -57811,7 +57910,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/73701/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -57844,7 +57943,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senadora",
@@ -57856,7 +57955,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "190002548141",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RJ"
     },
     "status": {
@@ -57866,7 +57965,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RJ",
       "idOficial": "73701",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -57929,7 +58028,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 36721.39
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204444"
       },
@@ -58216,7 +58315,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204444",
       "nomeParlamentar": "Helio Lopes",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -58234,7 +58333,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204444/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -58251,11 +58350,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "94 proposições (89 PL, 5 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 92,
+        "percentil": 90,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204444",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -58265,7 +58364,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5217",
             "ano": 2026,
             "ementa": "Estabelece diretrizes nacionais para a implantação de espaços multissensoriais, salas de descompressão e de regulação sensorial em praças públicas, unidades de ensino e estabelecimentos de saúde; altera a Lei nº 12.764, de 27 de dezembro de 2012, e a Lei nº 13.146, de 6 de julho de 2015; e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2644812"
           },
           {
@@ -58273,7 +58372,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5146",
             "ano": 2026,
             "ementa": "Institui a Política Nacional de Fomento ao Jiu-Jitsu Brasileiro como Instrumento de Inclusão Social, Integração Sensorial e Terapia Complementar para Pessoas com Transtorno do Espectro Autista (TEA), altera a Lei nº 12.764, de 27 de dezembro de 2012, e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2644356"
           },
           {
@@ -58281,7 +58380,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5029",
             "ano": 2026,
             "ementa": "Regulamenta o § 1º do art. 176 e o § 3º do art. 231 da Constituição Federal para estabelecer as condições e salvaguardas para a pesquisa, a lavra de recursos minerais e hidrocarbonetos e o aproveitamento de potenciais de energia hidráulica em terras indígenas; institui a Aliança Socioambiental e Produtiva entre comunidades indígenas e garimpeiros artesanais regularizados; estabelece limites de impacto territorial, salvaguardas ambientais e critérios de repartição de receitas; e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2643163"
           },
           {
@@ -58297,22 +58396,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "3738",
             "ano": 2026,
             "ementa": "Dispõe sobre medidas de valorização dos militares das Forças Armadas e dá outras providências.",
-            "situacao": "Ag. Análise de Inconstitucionalidade",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Autorização)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2639850"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 35639205.49,
+        "valor": 35921749.69,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 35.639.205,49 pagos (inclui restos a pagar) de R$ 36.928.105,89 empenhados em 12 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 67,
+        "detalhe": "R$ 35.921.749,69 pagos (inclui restos a pagar) de R$ 36.928.105,89 empenhados em 12 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 63,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4102",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36928105.89,
         "transferenciasEspeciaisPct": 0,
@@ -58324,11 +58423,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 432.708,51 gastos de um teto anual de R$ 498.645,24 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 70,
+        "percentil": 68,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204444",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 432708.51,
         "tetoAnual": 498645.24,
@@ -58356,7 +58455,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -58368,7 +58467,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "230002534806",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RR"
     },
     "status": {
@@ -58378,7 +58477,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RJ",
       "idOficial": "204444",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -58718,13 +58817,13 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -58764,26 +58863,26 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 74
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 41.149,07",
-      "savedCeapTotal": "R$ 8.849,23",
+      "spendingCeapMonthly": "R$ 40.959,58",
+      "savedCeapTotal": "R$ 11.123,20",
       "civicConversion": {
         "costPerMinute": "R$ 0,50/min",
         "costPerCitizenYear": "R$ 0,05/ano",
         "salariosMinimos": "161 salários/ano",
         "roiText": "R$ 34,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 41149.07,
+      "spendingCeapMonthlyNum": 40959.58,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 493788.89,
-        "notasFiscais": 483,
+        "totalAno": 491514.92,
+        "notasFiscais": 492,
         "mesesComDespesa": 12,
         "tetoMensalUF": 41886.51,
         "maioresDespesas": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 314185.97
+            "valor": 311912
           },
           {
             "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
@@ -58794,7 +58893,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 34850.57
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/74161"
       },
@@ -59081,7 +59180,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "74161",
       "nomeParlamentar": "Reginaldo Lopes",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -59099,7 +59198,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/74161/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -59112,25 +59211,49 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 17,
+        "valor": 20,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "17 proposições (15 PL, 1 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 26,
+        "detalhe": "20 proposições (16 PL, 3 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 30,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=74161",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
+            "sigla": "PLP",
+            "numero": "301",
+            "ano": 2026,
+            "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para instituir crédito presumido da Contribuição Social sobre Bens e Serviços relativo ao estoque, em 1º de janeiro de 2027, de produtos submetidos ao regime da Lei nº 13.097, de 19 de janeiro de 2015.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2652992"
+          },
+          {
+            "sigla": "PLP",
+            "numero": "269",
+            "ano": 2026,
+            "ementa": "Institui o Programa de Regularização Tributária para Micro, Pequenas e Médias Empresas, dispõe sobre a exclusão de juros, multas tributárias e encargos legais de créditos tributários federais administrados pela Secretaria Especial da Receita Federal do Brasil ou inscritos em dívida ativa da União e administrados pela Procuradoria-Geral da Fazenda Nacional e dá outras providências.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2648312"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5543",
+            "ano": 2026,
+            "ementa": "Altera o art. 21-A da Lei nº 11.508, de 20 de julho de 2007, para disciplinar a prestação de serviços vinculados à exportação no âmbito das Zonas de Processamento de Exportação.",
+            "situacao": "Tramitando em Conjunto",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2647435"
+          },
+          {
             "sigla": "PEC",
             "numero": "13",
             "ano": 2026,
             "ementa": "Altera o art. 9º da Emenda Constitucional nº 132, de 20 de dezembro de 2023, para permitir a concessão de créditos do Imposto sobre Bens e Serviços através de fomento indireto a doadores e patrocinadores de projetos culturais e esportivos.",
-            "situacao": "Pronta para Pauta",
+            "situacao": "Sem situação informada",
             "url": "https://www.camara.leg.br/propostas-legislativas/2631190"
           },
           {
@@ -59138,46 +59261,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "2490",
             "ano": 2026,
             "ementa": "Institui a Política Nacional de Estruturação das Cadeias Produtivas Agropecuárias, dispõe sobre diretrizes de financiamento, assistência técnica, sanidade, qualidade, rastreabilidade, sustentabilidade e integração operacional com créditos de IBS e CBS, e estabelece tratamento específico para a cadeia produtiva do leite e derivados.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2626034"
-          },
-          {
-            "sigla": "PL",
-            "numero": "1119",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para estabelecer a obrigatoriedade do monitoramento eletrônico de agressores em casos de medida protetiva de urgência, criar a Plataforma Nacional de Monitoramento e Proteção à Mulher (PNMPM), Cadastro Nacional de Agressores, instituir um canal de comunicação direto para a vítima e dá outras providências.",
-            "situacao": "Pronta para Pauta",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2608318"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4398",
-            "ano": 2025,
-            "ementa": "Dispõe sobre a não incidência de IBS e CBS prevista no inciso IV e §10º do art. 26 da Lei Complementar nº 214, de 16 de janeiro de 2025, que se refere as éssoas enquadradas na não insidencia, nanoempreendedores e dá outras providências.",
-            "situacao": "Pronta para Pauta",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2556648"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4327",
-            "ano": 2025,
-            "ementa": "Altera as Leis nº Lei nº 10.636, de 30 de dezembro de 2002 e Lei nº 10.336, de 19 de dezembro de 2001, para tratar do subsídio das tarifas de transporte público coletivo de passageiros para implementação da tarifa zero pertencente ao Sistema Nacional de Mobilidade Urbana.",
             "situacao": "Aguardando Parecer",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2555093"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2626034"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 34042541.41,
+        "valor": 34940033.1,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 34.042.541,41 pagos (inclui restos a pagar) de R$ 37.258.998,20 empenhados em 21 emendas de 2025; 28,54% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 52,
+        "detalhe": "R$ 34.940.033,10 pagos (inclui restos a pagar) de R$ 37.258.998,20 empenhados em 21 emendas de 2025; 28,54% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 51,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=1411",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37258998.2,
         "transferenciasEspeciaisPct": 28.54,
@@ -59185,17 +59284,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 98.24,
+        "valor": 97.79,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 493.788,89 gastos de um teto anual de R$ 502.638,12 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 38,
+        "detalhe": "R$ 491.514,92 gastos de um teto anual de R$ 502.638,12 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 40,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/74161",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 493788.89,
+        "totalAno": 491514.92,
         "tetoAnual": 502638.12,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -59221,7 +59320,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -59233,7 +59332,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002535317",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -59243,7 +59342,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "MG",
       "idOficial": "74161",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -59571,7 +59670,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "5990",
       "nomeParlamentar": "Carlos Viana",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -59580,24 +59679,24 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 65.59,
+        "valor": 66.67,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 61 de 93 votações nominais do Plenário em 2025; 8 ausências justificadas (licença, missão, atividade parlamentar), 24 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 48,
+        "detalhe": "Votou em 68 de 102 votações nominais do Plenário em 2025; 9 ausências justificadas (licença, missão, atividade parlamentar), 25 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 36,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=5990",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 61,
-          "justif": 8,
+          "listadas": 102,
+          "votou": 68,
+          "justif": 9,
           "naoComp": 0,
-          "presenteSemVoto": 24
+          "presenteSemVoto": 25
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
         "valor": 100,
@@ -59608,7 +59707,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5990",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -59618,7 +59717,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5509",
             "ano": 2026,
             "ementa": "Institui a Política Nacional de Equidade e Atendimento Integral a Pessoas Neurodivergentes, dispõe sobre suas normas gerais de funcionamento e dá outras providências.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175902"
           },
           {
@@ -59634,7 +59733,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5438",
             "ano": 2026,
             "ementa": "Altera os arts. 25 e 72 da Lei nº 9.605, de 12 de fevereiro de 1998, para restringir a apreensão de instrumentos, petrechos, equipamentos e veículos àqueles utilizados diretamente na infração ambiental, disciplinar o perdimento e a destinação dos bens apreendidos e vedar sua destruição ou inutilização por decisão administrativa.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175840"
           },
           {
@@ -59642,35 +59741,35 @@ var candidatesData = _root.candidatesData = [
             "numero": "5215",
             "ano": 2026,
             "ementa": "Dispõe sobre a proteção de crianças e adolescentes contra a exposição à publicidade de plataformas, sítios eletrônicos, aplicativos e serviços destinados predominantemente à oferta, divulgação ou intermediação de conteúdo ou serviços de natureza sexual ou erótica em eventos esportivos, culturais e de entretenimento com presença de público infantojuvenil.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "MATÉRIA COM A RELATORIA",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175601"
           },
           {
             "sigla": "PL",
             "numero": "2898",
             "ano": 2026,
-            "ementa": "Institui o Roteiro Turístico, Histórico e Cultural “Ouros de Minas”, abrangendo os Municípios de Ouro Preto, Ouro Branco e Ouro Fino, no Estado de Minas Gerais.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "ementa": "Institui o Roteiro Turístico, Histórico e Cultural 'Ouros de Minas', abrangendo os Municípios de Ouro Preto, Ouro Branco e Ouro Fino, no Estado de Minas Gerais.",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174462"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 68030724.89,
+        "valor": 68120136,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 68.030.724,89 pagos (inclui restos a pagar) de R$ 68.530.421,00 empenhados em 7 emendas de 2025; 38,74% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 85,
+        "detalhe": "R$ 68.120.136,00 pagos (inclui restos a pagar) de R$ 68.530.421,00 empenhados em 7 emendas de 2025; 38,74% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 86,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4087",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68530421,
         "transferenciasEspeciaisPct": 38.74,
         "codigoAutor": "4087",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -59693,7 +59792,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -59705,7 +59804,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002545590",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -59715,7 +59814,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "MG",
       "idOficial": "5990",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -59778,7 +59877,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 90763.1
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204480"
       },
@@ -60065,7 +60164,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204480",
       "nomeParlamentar": "Rogério Correia",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -60083,7 +60182,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204480/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -60096,72 +60195,72 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 18,
+        "valor": 22,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "18 proposições (17 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 28,
+        "detalhe": "22 proposições (21 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 35,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204480",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PL",
+            "numero": "6303",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 12.305, de 2 de agosto de 2010, que institui a Política Nacional de Resíduos Sólidos, para obrigar supermercados e estabelecimentos similares a manter ponto de entrega voluntária de embalagens recicláveis.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2665657"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6011",
+            "ano": 2026,
+            "ementa": "Institui o Agosto Vermelho, mês nacional de conscientização sobre a saúde do fígado e de prevenção das doenças hepáticas, e estabelece diretrizes para ações de informação, educação e mobilização social em todo o território nacional.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660527"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5738",
+            "ano": 2026,
+            "ementa": "Institui o Cadastro Nacional de Empregadores e Empresas Responsabilizados por Assédio Eleitoral, estabelece critérios para sua inclusão, manutenção e exclusão, dispõe sobre sua divulgação e atualização pelos órgãos públicos e estabelece restrições à contratação com o poder público e ao acesso a recursos públicos.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2649935"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5737",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 4.737, de 15 de julho de 1965, para agravar as penas dos crimes contra a liberdade do sufrágio e estabelecer causas de aumento de pena para condutas praticadas mediante abuso de poder econômico, hierárquico ou de relações familiares e de cuidado, especialmente contra pessoas idosas.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2649934"
+          },
+          {
+            "sigla": "PL",
             "numero": "5537",
             "ano": 2026,
             "ementa": "Altera o §1° do art. 2° da Lei n° 11.738, de 16 de julho de 2008, para reduzir para trinta horas semanais a jornada máxima de trabalho dos profissionais do magistério público da educação básica, revoga o art. 6° da referida Lei e altera a Lei n° 8.429, de 2 de junho de 1992, para estabelecer hipótese de ato de improbidade administrativa.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2647384"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3685",
-            "ano": 2026,
-            "ementa": "Institui medidas especiais de proteção de dados pessoais de aposentados, pensionistas e beneficiários de benefícios previdenciários e assistenciais, estabelece regras para o tratamento e compartilhamento dessas informações e dá outras providências.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2639458"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3684",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 10.820, de 17 de dezembro de 2003, para vedar a imposição de contratação de produtos ou serviços acessórios em operações de crédito consignado destinadas a aposentados e pensionistas do Regime Geral de Previdência Social e estabelecer medidas de proteção ao consumidor.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2639457"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3362",
-            "ano": 2026,
-            "ementa": "Acrescenta o artigo 359-K-A ao Decreto Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para tipificar o crime de Traição à Pátria.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2635684"
-          },
-          {
-            "sigla": "PL",
-            "numero": "568",
-            "ano": 2026,
-            "ementa": "Autoriza o Poder Executivo a instituir o serviço “Disque Denúncia Nacional de Maus-Tratos Contra Animais”, destinado ao recebimento de denúncias de maus-tratos e violência contra animais, e dá outras providências.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2603108"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 35264540.04,
+        "valor": 36463224.63,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 35.264.540,04 pagos (inclui restos a pagar) de R$ 37.138.363,26 empenhados em 24 emendas de 2025; 20,84% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 64,
+        "detalhe": "R$ 36.463.224,63 pagos (inclui restos a pagar) de R$ 37.138.363,26 empenhados em 24 emendas de 2025; 20,84% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 76,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4064",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37138363.26,
         "transferenciasEspeciaisPct": 20.84,
@@ -60177,7 +60276,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204480",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 513485.19,
         "tetoAnual": 502638.12,
@@ -60205,7 +60304,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -60217,7 +60316,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002535279",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -60227,7 +60326,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "MG",
       "idOficial": "204480",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -60290,7 +60389,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 96047.53
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/179000"
       },
@@ -60577,7 +60676,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "179000",
       "nomeParlamentar": "Marcelo Álvaro Antônio",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -60595,7 +60694,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/179000/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -60608,58 +60707,58 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 23,
+        "valor": 28,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "23 proposições (23 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 38,
+        "detalhe": "28 proposições (28 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 45,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=179000",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PL",
-            "numero": "5114",
+            "numero": "6039",
             "ano": 2026,
-            "ementa": "Institui o Programa de Apoio à Logística do Apicultor e do Meliponicultor (PRO-APIS) e estabelece incentivos tributários para a aquisição de veículos destinados às atividades apícola e meliponícola.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2643971"
+            "ementa": "Institui a Lei Rawan, dispõe sobre a prevenção e o combate ao casamento infantil, cria os tipos penais de predestinação conjugal ilícita e de aliciamento de criança ou adolescente para vínculo conjugal ou sexual, ainda que prevista a constituição da união após a maioridade civil, estabelece mecanismos de responsabilização individual e institucional, fortalece a atuação do Conselho Tutelar e o dever de comunicação de violações de direitos, altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e dá outras providências.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660945"
           },
           {
             "sigla": "PL",
-            "numero": "2336",
+            "numero": "6038",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 15.035, de 27 de novembro de 2024, para estabelecer a competência do Ministério da Justiça e Segurança Pública para criação, manutenção e gestão do Cadastro Nacional de Pedófilos e Predadores Sexuais, em colaboração com o Conselho Nacional de Justiça, definir o custeio pelo Fundo Nacional de Segurança Pública e fixar prazo para implementação do sistema.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Autorização)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2623939"
+            "ementa": "Institui a Lei de Combate ao Extremismo e de Defesa da Dignidade e da Liberdade da Mulher, reafirma a supremacia da Constituição Federal diante de práticas religiosas, doutrinárias ou culturais que violem direitos fundamentais, estabelece mecanismos de enfrentamento à imposição coercitiva de vestimentas, disciplina a utilização da burca, do niqab e de outras vestimentas que impeçam a identificação facial e dá outras providências.",
+            "situacao": "Ag. Análise de Inconstitucionalidade",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660934"
           },
           {
             "sigla": "PL",
-            "numero": "671",
+            "numero": "5848",
             "ano": 2026,
-            "ementa": "Reforça a natureza absoluta da vulnerabilidade da pessoa menor de 14 (quatorze) anos nos crimes contra a dignidade sexual, veda a aplicação do instituto do distinguishing e estabelece a inaplicabilidade de causas de exclusão ou redução de culpabilidade nesses casos, alterando o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal).",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2603962"
+            "ementa": "Dispõe sobre a responsabilização penal e civil por crimes contra o patrimônio praticados entre familiares, revoga imunidades penais, estabelece medidas de reparação patrimonial e altera o Código Civil para prever novas hipóteses de indignidade sucessória e deserdação.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2653818"
           },
           {
             "sigla": "PL",
-            "numero": "670",
+            "numero": "5681",
             "ano": 2026,
-            "ementa": "Dispõe sobre a vedação da aplicação do instituto do distinguishing em crimes contra a dignidade sexual praticados contra menores de 14 (quatorze) anos e reforça a natureza absoluta da vulnerabilidade prevista no Código Penal.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2603961"
+            "ementa": "Dispõe sobre a proibição de fixação de material de campanha e rostos de candidatos, bem como de propaganda político-partidária explícita nas dependências de instituições de ensino, regulamentando o debate político e filosófico, e dá outras providências.",
+            "situacao": "Ag. Análise de Inconstitucionalidade",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2649328"
           },
           {
             "sigla": "PL",
-            "numero": "669",
+            "numero": "5640",
             "ano": 2026,
-            "ementa": "Altera o Código Penal Brasileiro para estabelecer a inaplicabilidade de causas de exclusão ou redução de culpabilidade quando o crime for praticado contra menor de 14 (quatorze) anos, assegurando a proteção integral da criança.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2603959"
+            "ementa": "Acrescenta o art. 242-A ao Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de manipulação fraudulenta da opinião pública mediante ocultação de patrocínio ou financiamento por agentes econômicos ou organizações criminosas, e dá outras providências.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2648690"
           }
         ],
         "tamanhoGrupo": 105
@@ -60669,11 +60768,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 36.875.339,72 pagos (inclui restos a pagar) de R$ 37.265.581,09 empenhados em 6 emendas de 2025; 46,66% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 85,
+        "percentil": 81,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3713",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37265581.09,
         "transferenciasEspeciaisPct": 46.66,
@@ -60685,11 +60784,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 504.650,24 gastos de um teto anual de R$ 502.638,12 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 23,
+        "percentil": 21,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/179000",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 504650.24,
         "tetoAnual": 502638.12,
@@ -60717,7 +60816,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -60729,7 +60828,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002542016",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -60739,7 +60838,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "MG",
       "idOficial": "179000",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -61079,7 +61178,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governador",
@@ -61091,14 +61190,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002549557",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -61438,7 +61537,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Estadual",
@@ -61450,7 +61549,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002539884",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -61459,7 +61558,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO ESTADUAL",
       "uf": "MG",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -61799,7 +61898,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -61811,7 +61910,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002535300",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -61820,7 +61919,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO FEDERAL",
       "uf": "MG",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -61860,20 +61959,20 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 80
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 41.606,23",
-      "savedCeapTotal": "R$ 3.363,41",
+      "spendingCeapMonthly": "R$ 41.383,68",
+      "savedCeapTotal": "R$ 6.033,94",
       "civicConversion": {
         "costPerMinute": "R$ 0,42/min",
         "costPerCitizenYear": "R$ 0,05/ano",
         "salariosMinimos": "185 salários/ano",
         "roiText": "R$ 36,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 41606.23,
+      "spendingCeapMonthlyNum": 41383.68,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 499274.71,
-        "notasFiscais": 243,
+        "totalAno": 496604.18,
+        "notasFiscais": 247,
         "mesesComDespesa": 12,
         "tetoMensalUF": 41886.51,
         "maioresDespesas": [
@@ -61886,11 +61985,11 @@ var candidatesData = _root.candidatesData = [
             "valor": 75615.87
           },
           {
-            "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 71857.16
+            "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
+            "valor": 69193.61
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/178896"
       },
@@ -62177,7 +62276,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "178896",
       "nomeParlamentar": "Newton Cardoso Jr",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -62195,7 +62294,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/178896/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -62216,7 +62315,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=178896",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -62265,15 +62364,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 36977600.88,
+        "valor": 37015100.88,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 36.977.600,88 pagos (inclui restos a pagar) de R$ 37.274.384,08 empenhados em 6 emendas de 2025; 37,93% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 86,
+        "detalhe": "R$ 37.015.100,88 pagos (inclui restos a pagar) de R$ 37.274.384,08 empenhados em 6 emendas de 2025; 37,93% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 84,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3734",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37274384.08,
         "transferenciasEspeciaisPct": 37.93,
@@ -62281,17 +62380,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 99.33,
+        "valor": 98.8,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 499.274,71 gastos de um teto anual de R$ 502.638,12 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 33,
+        "detalhe": "R$ 496.604,18 gastos de um teto anual de R$ 502.638,12 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 36,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/178896",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 499274.71,
+        "totalAno": 496604.18,
         "tetoAnual": 502638.12,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -62317,7 +62416,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -62329,7 +62428,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002547896",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -62339,7 +62438,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "MG",
       "idOficial": "178896",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -62655,7 +62754,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Estadual",
@@ -62667,7 +62766,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002542113",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -62676,7 +62775,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO ESTADUAL",
       "uf": "MG",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -62990,7 +63089,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -63002,14 +63101,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "240002533898",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SC"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -63323,7 +63422,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Estadual",
@@ -63335,14 +63434,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "240002543400",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SC"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -63660,7 +63759,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -63669,7 +63768,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "PREFEITO",
       "uf": "SC",
       "municipio": "Florianópolis",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -63681,7 +63780,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Prefeitos",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=M&co_poder=E&id_ente=4205407",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 54,
         "idEnte": 4205407,
@@ -63719,20 +63818,20 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 80
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 29.648,85",
-      "savedCeapTotal": "R$ 192.272,78",
+      "spendingCeapMonthly": "R$ 29.614,22",
+      "savedCeapTotal": "R$ 192.688,34",
       "civicConversion": {
         "costPerMinute": "R$ 0,58/min",
         "costPerCitizenYear": "R$ 0,09/ano",
         "salariosMinimos": "161 salários/ano",
         "roiText": "R$ 26,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 29648.85,
+      "spendingCeapMonthlyNum": 29614.22,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 355786.18,
-        "notasFiscais": 341,
+        "totalAno": 355370.62,
+        "notasFiscais": 342,
         "mesesComDespesa": 9,
         "tetoMensalUF": 45671.58,
         "maioresDespesas": [
@@ -63742,14 +63841,14 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 79229.29
+            "valor": 78813.73
           },
           {
             "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
             "valor": 57160.98
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/214694"
       },
@@ -64036,7 +64135,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "214694",
       "nomeParlamentar": "Jorge Goetten",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -64054,7 +64153,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/214694/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 81,
@@ -64067,15 +64166,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 41,
+        "valor": 43,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "41 proposições (35 PL, 6 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "detalhe": "43 proposições (37 PL, 6 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
         "percentil": 64,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=214694",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -64090,10 +64189,26 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "5680",
+            "ano": 2026,
+            "ementa": "Dispõe sobre a proibição de criação de contas de crianças em redes sociais classificadas como de alto risco para crianças.",
+            "situacao": "Tramitando em Conjunto",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2649215"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5587",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 14.790, de 29 de dezembro de 2023, para assegurar a restituição de valores utilizados em apostas de quota fixa realizadas com operadores não autorizados e disciplinar a responsabilidade das instituições financeiras e de pagamento.",
+            "situacao": "Tramitando em Conjunto",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2648300"
+          },
+          {
+            "sigla": "PL",
             "numero": "5377",
             "ano": 2026,
             "ementa": "Institui o Dia Nacional do Cicloturismo.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646459"
           },
           {
@@ -64103,36 +64218,20 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para permitir o enquadramento do corretor de imóveis como Microempreendedor Individual (MEI).",
             "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2623699"
-          },
-          {
-            "sigla": "PL",
-            "numero": "2272",
-            "ano": 2026,
-            "ementa": "Dispõe sobre a criação do Programa Emergencial de Apoio Financeiro às Autoescolas e dá outras providências.",
-            "situacao": "Aguardando Parecer",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2623166"
-          },
-          {
-            "sigla": "PL",
-            "numero": "1062",
-            "ano": 2026,
-            "ementa": "Cria linha especial de crédito rural para os apicultores e os meliponicultores, com foco em fortalecer a cadeia produtiva, especialmente no âmbito da agricultura familiar.",
-            "situacao": "Pronta para Pauta",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2607680"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 36999057.15,
+        "valor": 37176036.15,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 36.999.057,15 pagos (inclui restos a pagar) de R$ 37.180.036,15 empenhados em 5 emendas de 2025; 48,68% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 88,
+        "detalhe": "R$ 37.176.036,15 pagos (inclui restos a pagar) de R$ 37.180.036,15 empenhados em 5 emendas de 2025; 48,68% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 92,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4209",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37180036.15,
         "transferenciasEspeciaisPct": 48.68,
@@ -64140,17 +64239,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 64.92,
+        "valor": 64.84,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 355.786,18 gastos de um teto anual de R$ 548.058,96 (9 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 355.370,62 gastos de um teto anual de R$ 548.058,96 (9 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 86,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/214694",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 355786.18,
+        "totalAno": 355370.62,
         "tetoAnual": 548058.96,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -64176,7 +64275,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -64188,7 +64287,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "240002537085",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SC"
     },
     "status": {
@@ -64198,7 +64297,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SC",
       "idOficial": "214694",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -64261,7 +64360,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 82344.24
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/160604"
       },
@@ -64548,7 +64647,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "160604",
       "nomeParlamentar": "Pedro Uczai",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -64566,7 +64665,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/160604/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -64579,72 +64678,72 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 56,
+        "valor": 67,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "56 proposições (53 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 77,
+        "detalhe": "67 proposições (61 PL, 6 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 82,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=160604",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
-            "sigla": "PL",
-            "numero": "5076",
+            "sigla": "PLP",
+            "numero": "360",
             "ano": 2026,
-            "ementa": "Institui a Lei de Proteção da Soberania Econômica Nacional contra a Aplicação Extraterritorial de Medidas Estrangeiras, dispõe sobre a proteção das pessoas submetidas à jurisdição brasileira contra medidas coercitivas unilaterais incompatíveis com o ordenamento jurídico nacional, e dá outras providências.",
+            "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024 e a Lei Complementar nº 101, de 4 de maio de 2000, para assegurar a participação social na definição das programações orçamentárias, ampliar a transparência e instituir o acompanhamento dos resultados de sua execução.",
             "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2643776"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2667176"
           },
           {
             "sigla": "PL",
-            "numero": "5042",
+            "numero": "6384",
             "ano": 2026,
-            "ementa": "Determina que as despesas de capital e parcela das despesas custeadas com receitas próprias de autarquias federais não sejam alcançadas pelo mecanismo de limitação de empenho e movimentação financeira previsto na LRF, e não sejam incluídas na base de cálculo e nos limites estabelecidos no Novo Arcabouço Fiscal para as despesas primárias do Governo Federal.",
+            "ementa": "Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e a ele adicionar novas competências, e a Lei nº 9.069, de 29 de junho de 1995, para adicionar novos integrantes ao Conselho Monetário Nacional.",
             "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2643283"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2667175"
           },
           {
             "sigla": "PL",
-            "numero": "3479",
+            "numero": "6383",
             "ano": 2026,
-            "ementa": "Estabelece o marco legal do Registro Nacional de Beneficiários Finais, dispõe sobre a integração, atualização, verificação, interoperabilidade e acesso às informações relativas aos beneficiários finais de pessoas jurídicas e estruturas legais, e fortalece os mecanismos de prevenção à lavagem de dinheiro, corrupção, evasão fiscal, ocultação patrimonial e infiltração da criminaliza organizada na economia formal.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2637237"
+            "ementa": "Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular e articulação territorial nos Estados e no Distrito Federal.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2667174"
           },
           {
             "sigla": "PL",
-            "numero": "2327",
+            "numero": "5889",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 8.878, de 11 de maio de 1994, para assegurar, a qualquer tempo, o requerimento de reconhecimento da condição de anistiado, desde que instruído com elementos probatórios idôneos e institui a Pensão Permanente Indenizatória Vitalícia – PPIV, de natureza indenizatória, destinada aos anistiados de que trata a Lei.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2623655"
+            "ementa": "Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos por pessoas jurídicas, altera as Leis nº 9.249, de 26 de dezembro de 1995, e nº 9.250, de 26 de dezembro de 1995, e dá outras providências.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Análise)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2654838"
           },
           {
-            "sigla": "PL",
-            "numero": "1987",
+            "sigla": "PLP",
+            "numero": "307",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 15.202, de 11 de setembro de 2025, para assegurar aos professores aposentados da educação pública e privada, o direito à expedição da Carteira Nacional de Docente no Brasil (CNDB).",
-            "situacao": "Pronta para Pauta",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2618550"
+            "ementa": "Institui o Imposto sobre Grandes  Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2654382"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 33371779.6,
+        "valor": 34966843.01,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 33.371.779,60 pagos (inclui restos a pagar) de R$ 37.025.771,74 empenhados em 25 emendas de 2025; 6,33% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 43,
+        "detalhe": "R$ 34.966.843,01 pagos (inclui restos a pagar) de R$ 37.025.771,74 empenhados em 25 emendas de 2025; 6,33% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 53,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2855",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37025771.74,
         "transferenciasEspeciaisPct": 6.33,
@@ -64656,11 +64755,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 548.280,38 gastos de um teto anual de R$ 548.058,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 24,
+        "percentil": 23,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/160604",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 548280.38,
         "tetoAnual": 548058.96,
@@ -64688,7 +64787,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -64700,7 +64799,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "240002533833",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SC"
     },
     "status": {
@@ -64710,7 +64809,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SC",
       "idOficial": "160604",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -64760,7 +64859,7 @@ var candidatesData = _root.candidatesData = [
         "mesesComDespesa": 0,
         "tetoMensalUF": 45671.58,
         "maioresDespesas": [],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/164360"
       },
@@ -65054,7 +65153,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "164360",
       "nomeParlamentar": "Carmen Zanotto",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Vacância",
       "campos": [
         "identidade",
@@ -65068,11 +65167,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "8 proposições (8 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 17,
+        "percentil": 16,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=164360",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -65106,7 +65205,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "4026",
             "ano": 2024,
             "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, que dispõe sobre planos privados de assistência à saúde, para obrigar a cobertura de tratamento cirúrgico com a utilização de laser endovenoso para paciente com insuficiência venosa crônica.",
-            "situacao": "Aguardando Parecer",
+            "situacao": "Pronta para Pauta",
             "url": "https://www.camara.leg.br/propostas-legislativas/2463580"
           },
           {
@@ -65129,7 +65228,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/164360",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 0,
         "tetoAnual": 548058.96,
@@ -65156,13 +65255,13 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato em exercício (Câmara dos Deputados: Vacância)",
       "fonte": "Câmara dos Deputados",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -65502,7 +65601,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -65514,7 +65613,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "240002548630",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SC"
     },
     "status": {
@@ -65523,7 +65622,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO ESTADUAL",
       "uf": "SC",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -65586,7 +65685,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 36901.65
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220556"
       },
@@ -65873,7 +65972,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220556",
       "nomeParlamentar": "Ana Paula Lima",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -65891,7 +65990,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220556/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -65904,25 +66003,49 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 85,
+        "valor": 87,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "85 proposições (82 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 89,
+        "detalhe": "87 proposições (84 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 88,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220556",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
-        "transformadasEmLei": 0,
+        "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "6222",
+            "ano": 2025,
+            "ementa": "Institui a Mobilização Nacional dos 21 Dias de Ativismo pelo Fim da Violência contra as Mulheres, realizado anualmente, entre 20 de novembro e 10 de dezembro, destinado a intensificar ações de prevenção, enfrentamento e superação das violências contra as mulheres, por meio de articulação nacional entre o poder público, os entes federativos, a sociedade civil e a iniciativa privada.",
+            "situacao": "Transformado em Norma Jurídica",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2593723"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6344",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 13.895, de 30 de outubro de 2019, que institui a Política Nacional de Prevenção do Diabetes e de Assistência Integral à Pessoa Diabética, para estabelecer diretrizes de prevenção, diagnóstico precoce e acompanhamento do diabetes gestacional no Sistema Único de Saúde.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2666734"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6019",
+            "ano": 2026,
+            "ementa": "Altera as Leis nº 8.213, de 24 de julho de 1991, e nº 8.742, de 7 de dezembro de 1993, para estabelecer a obrigatoriedade de comunicação prévia aos beneficiários convocados para a realização de perícia médica ou avaliação periódica, bem como para disciplinar os procedimentos de bloqueio e suspensão dos benefícios em caso de não atendimento à convocação",
+            "situacao": "Aguardando Chancela e Publicação do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660589"
+          },
           {
             "sigla": "PL",
             "numero": "4761",
             "ano": 2026,
             "ementa": "Institui a Taxa de Fiscalização Sanitária sobre Apostas de Quota Fixa (TFS-Apostas), destinada a compensar o Sistema Único de Saúde (SUS) pelos custos de prevenção, vigilância, diagnóstico, tratamento e reabilitação do transtorno do jogo; altera a Lei n.º 13.756, de 12 de dezembro de 2018; e dá outras providências.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2641479"
           },
           {
@@ -65930,46 +66053,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "3678",
             "ano": 2026,
             "ementa": "Estabelece diretrizes para a prevenção da intoxicação por plantas ornamentais tóxicas em espaços de uso coletivo.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2639374"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3322",
-            "ano": 2026,
-            "ementa": "Altera a Lei n.º 14.214, de 6 de outubro de 2021, para prever a possibilidade de disponibilização de coletores menstruais e outros produtos menstruais reutilizáveis no âmbito das ações de proteção e promoção da saúde e da dignidade menstrual.",
-            "situacao": "Aguardando Parecer",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2635417"
-          },
-          {
-            "sigla": "PL",
-            "numero": "2585",
-            "ano": 2026,
-            "ementa": "Dispõe sobre as garantias relativas à prisão de membros da Defensoria Pública.",
-            "situacao": "Pronta para Pauta",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2627579"
-          },
-          {
-            "sigla": "PL",
-            "numero": "2491",
-            "ano": 2026,
-            "ementa": "Altera a legislação federal para adequar a terminologia da atenção visual e ocular no âmbito do Sistema Único de Saúde.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2626102"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 28597658.74,
+        "valor": 30004527.48,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 28.597.658,74 pagos (inclui restos a pagar) de R$ 36.657.859,43 empenhados em 23 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 19,
+        "detalhe": "R$ 30.004.527,48 pagos (inclui restos a pagar) de R$ 36.657.859,43 empenhados em 23 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 20,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4301",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36657859.43,
         "transferenciasEspeciaisPct": 0,
@@ -65985,7 +66084,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220556",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 551553.71,
         "tetoAnual": 548058.96,
@@ -66013,7 +66112,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -66025,7 +66124,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "240002533824",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SC"
     },
     "status": {
@@ -66035,7 +66134,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SC",
       "idOficial": "220556",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -66068,7 +66167,7 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 80
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 47.075,50",
+      "spendingCeapMonthly": "R$ 47.004,98",
       "savedCeapTotal": "R$ 0,00",
       "civicConversion": {
         "costPerMinute": "R$ 0,49/min",
@@ -66076,18 +66175,18 @@ var candidatesData = _root.candidatesData = [
         "salariosMinimos": "169 salários/ano",
         "roiText": "R$ 28,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 47075.5,
+      "spendingCeapMonthlyNum": 47004.98,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 564905.98,
-        "notasFiscais": 659,
+        "totalAno": 564059.73,
+        "notasFiscais": 662,
         "mesesComDespesa": 12,
         "tetoMensalUF": 45671.58,
         "maioresDespesas": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 193315.43
+            "valor": 192469.18
           },
           {
             "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
@@ -66098,7 +66197,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 78708
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204367"
       },
@@ -66385,7 +66484,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204367",
       "nomeParlamentar": "Daniel Freitas",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -66403,7 +66502,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204367/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -66424,7 +66523,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204367",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -66458,7 +66557,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5509",
             "ano": 2023,
             "ementa": "Altera o parágrafo 1º do Artigo 20 da Lei nº 7.716, de 5 de janeiro de 1989, que define os crimes resultantes de preconceito de raça ou de cor.",
-            "situacao": "Tramitando em Conjunto",
+            "situacao": "Sem situação informada",
             "url": "https://www.camara.leg.br/propostas-legislativas/2403868"
           },
           {
@@ -66477,11 +66576,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 36.361.225,15 pagos (inclui restos a pagar) de R$ 36.483.984,15 empenhados em 7 emendas de 2025; 39,7% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 78,
+        "percentil": 72,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3949",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36483984.15,
         "transferenciasEspeciaisPct": 39.7,
@@ -66489,17 +66588,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 103.07,
+        "valor": 102.92,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 564.905,98 gastos de um teto anual de R$ 548.058,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 564.059,73 gastos de um teto anual de R$ 548.058,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 6,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204367",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 564905.98,
+        "totalAno": 564059.73,
         "tetoAnual": 548058.96,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -66525,7 +66624,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -66537,7 +66636,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "240002539376",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SC"
     },
     "status": {
@@ -66547,7 +66646,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SC",
       "idOficial": "204367",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -66875,7 +66974,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "22",
       "nomeParlamentar": "Esperidião Amin",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -66884,35 +66983,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 95.7,
+        "valor": 96.08,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 89 de 93 votações nominais do Plenário em 2025; 0 ausências justificadas (licença, missão, atividade parlamentar), 4 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "detalhe": "Votou em 98 de 102 votações nominais do Plenário em 2025; 0 ausências justificadas (licença, missão, atividade parlamentar), 4 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
         "percentil": 100,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=22",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 89,
+          "listadas": 102,
+          "votou": 98,
           "justif": 0,
           "naoComp": 0,
           "presenteSemVoto": 4
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
-        "valor": 31,
+        "valor": 34,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "31 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 60,
+        "detalhe": "34 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 57,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/22",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -66927,54 +67026,54 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "6377",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), a Lei nº 8.038, de 28 de maio de 1990 (Lei de Processo nos Tribunais) e a Lei nº 13.869, de 5 de setembro de 2019 (Lei de Crimes de Abuso de Autoridade), para vedar o sigilo genérico em procedimentos e processos que envolvam agentes públicos e disciplinar o acesso parcial e a revisão periódica das restrições de publicidade.",
+            "situacao": "AGUARDANDO DESPACHO",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177152"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6376",
+            "ano": 2026,
+            "ementa": "Institui o marco regulatório para o reaproveitamento de minas carboníferas subterrâneas descomissionadas e de áreas subterrâneas exauridas ou desativadas de minas carboníferas em atividade para a instalação e operação de serviços de data center; altera a Lei nº 11.196, de 21 de novembro de 2005, para estender incentivos do Regime Especial de Tributação para Serviços de Data Center (Redata) a esses empreendimentos; altera a Lei nº 14.299, de 5 de janeiro de 2022; e dá outras providências.",
+            "situacao": "AGUARDANDO DESPACHO",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177150"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6322",
+            "ano": 2026,
+            "ementa": "Institui a Política Nacional de Atenção Integral à Pessoa com Síndrome da Dor Regional Complexa.",
+            "situacao": "AGUARDANDO DESPACHO",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177039"
+          },
+          {
+            "sigla": "PL",
             "numero": "5397",
             "ano": 2026,
             "ementa": "Altera a Lei nº 9.250, de 26 de dezembro de 1995, para instituir a atualização anual pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA) dos valores das tabelas de redução do Imposto sobre a Renda das Pessoas Físicas.",
             "situacao": "AGUARDANDO DESPACHO",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175813"
-          },
-          {
-            "sigla": "PLP",
-            "numero": "247",
-            "ano": 2026,
-            "ementa": "Altera a Lei Complementar nº 227, de 13 de janeiro de 2026, para estabelecer diretrizes nacionais para que os Estados e o Distrito Federal autorizem a instituição de regime de isenção condicionada do Imposto sobre Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos (ITCMD) incidente sobre a transmissão de participações societárias em empresas familiares produtivas.",
-            "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175719"
-          },
-          {
-            "sigla": "PL",
-            "numero": "1711",
-            "ano": 2026,
-            "ementa": "Confere ao Município de Painel, localizado no Estado de Santa Catarina, o título de Capital Nacional do Pinhão.",
-            "situacao": "MATÉRIA COM A RELATORIA",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173555"
-          },
-          {
-            "sigla": "PLP",
-            "numero": "87",
-            "ano": 2026,
-            "ementa": "Altera a Lei Complementar nº 108, de 29 de maio de 2001, para exigir que investimentos que envolvam valores iguais ou superiores a cinco por cento dos recursos garantidores de entidades fechadas de previdência complementar de que tratam os §§ 3º a 6º do art. 202 da Constituição Federal sejam aprovados pela maioria absoluta dos respectivos conselhos deliberativos, dentre outras providências.",
-            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173491"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 61604073.64,
+        "valor": 64510374.29,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 61.604.073,64 pagos (inclui restos a pagar) de R$ 66.015.112,53 empenhados em 24 emendas de 2025; 28,22% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 40,
+        "detalhe": "R$ 64.510.374,29 pagos (inclui restos a pagar) de R$ 66.015.112,53 empenhados em 24 emendas de 2025; 28,22% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 52,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2210",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 66015112.53,
         "transferenciasEspeciaisPct": 28.22,
         "codigoAutor": "2210",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -66997,7 +67096,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -67009,7 +67108,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "240002548632",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SC"
     },
     "status": {
@@ -67019,7 +67118,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "SC",
       "idOficial": "22",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -67359,7 +67458,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senadora",
@@ -67371,14 +67470,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "70002552492",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/DF"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -67694,7 +67793,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governadora",
@@ -67706,7 +67805,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "70002552965",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/DF"
     },
     "status": {
@@ -67715,7 +67814,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO DISTRITAL",
       "uf": "DF",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -67778,7 +67877,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 12646.13
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/160575"
       },
@@ -68065,7 +68164,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "160575",
       "nomeParlamentar": "Erika Kokay",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -68083,7 +68182,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/160575/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -68100,11 +68199,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "64 proposições (60 PL, 3 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 82,
+        "percentil": 81,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=160575",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -68114,7 +68213,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "259",
             "ano": 2026,
             "ementa": "Modifica a Lei Complementar nº 210, de 25 de novembro de 2024 para vincular a alocação das emendas parlamentares individuais ao processo decisório do Orçamento Participativo.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Autorização)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646483"
           },
           {
@@ -68122,7 +68221,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "258",
             "ano": 2026,
             "ementa": "Acrescenta o art. 1º-A à Lei Complementar nº 64, de 18 de maio de 1990, para tornar inelegíveis, como suplentes de Senador, o cônjuge, o companheiro e os parentes, até o segundo grau, do candidato ao Senado Federal.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646470"
           },
           {
@@ -68130,7 +68229,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3620",
             "ano": 2026,
             "ementa": "Estabelece normas gerais de Direção Pública Responsável para ocupantes de cargos de direção e funções de liderança no âmbito da Administração Pública.",
-            "situacao": "Ag. Análise de Inconstitucionalidade",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2638523"
           },
           {
@@ -68138,7 +68237,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3484",
             "ano": 2026,
             "ementa": "Dispõe sobre o levantamento, a sistematização e a divulgação de dados sobre a violência contra a população LGBTQIAPN+ e dá outras providências.",
-            "situacao": "Aguardando Designação de Relator(a)",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2637292"
           },
           {
@@ -68146,22 +68245,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "2578",
             "ano": 2026,
             "ementa": "Dispõe sobre a obrigatoriedade de transparência e visualização do fluxo de combustíveis em bombas medidoras destinadas ao abastecimento veicular, e dá outras providências.",
-            "situacao": "Aguardando Designação de Relator(a)",
+            "situacao": "Sem situação informada",
             "url": "https://www.camara.leg.br/propostas-legislativas/2627466"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 30878905.46,
+        "valor": 34077407.91,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 30.878.905,46 pagos (inclui restos a pagar) de R$ 37.007.207,94 empenhados em 15 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 31,
+        "detalhe": "R$ 34.077.407,91 pagos (inclui restos a pagar) de R$ 37.007.207,94 empenhados em 15 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 43,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2826",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37007207.94,
         "transferenciasEspeciaisPct": 0,
@@ -68173,11 +68272,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 436.197,51 gastos de um teto anual de R$ 438.989,52 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 32,
+        "percentil": 31,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/160575",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 436197.51,
         "tetoAnual": 438989.52,
@@ -68205,7 +68304,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senadora",
@@ -68217,7 +68316,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "70002552490",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/DF"
     },
     "status": {
@@ -68227,7 +68326,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "DF",
       "idOficial": "160575",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -68290,7 +68389,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 60000
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204374"
       },
@@ -68577,7 +68676,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204374",
       "nomeParlamentar": "Bia Kicis",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -68595,7 +68694,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204374/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -68612,11 +68711,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "26 proposições (24 PL, 2 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 46,
+        "percentil": 42,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204374",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -68634,7 +68733,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "265",
             "ano": 2026,
             "ementa": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para elevar o limite de receita bruta anual para enquadramento como Microempreendedor Individual, estabelecer sua atualização anual pelo Índice Nacional de Preços ao Consumidor e permitir a contratação de até dois empregados.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2647294"
           },
           {
@@ -68642,7 +68741,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5496",
             "ano": 2026,
             "ementa": "Altera a Lei nº 1.079, de 10 de abril de 1950, para tipificar como crime de responsabilidade dos Ministros do Supremo Tribunal Federal a interferência indevida no exercício das competências de outro Poder, tribunal ou órgão jurisdicional.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2647212"
           },
           {
@@ -68650,7 +68749,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3159",
             "ano": 2026,
             "ementa": "Institui o \"Dia Nacional da Conscientização e Prevenção à Displasia do Desenvolvimento do Quadril – DDQ\".",
-            "situacao": "Aguardando Designação de Relator(a)",
+            "situacao": "Pronta para Pauta",
             "url": "https://www.camara.leg.br/propostas-legislativas/2633015"
           },
           {
@@ -68658,22 +68757,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "2592",
             "ano": 2026,
             "ementa": "Institui diretrizes nacionais de transparência, segurança assistencial e boas práticas no atendimento multidisciplinar de crianças e adolescentes, especialmente daqueles com deficiência ou Transtorno do Espectro Autista – TEA.",
-            "situacao": "Aguardando Parecer",
+            "situacao": "Pronta para Pauta",
             "url": "https://www.camara.leg.br/propostas-legislativas/2627616"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 30016374.84,
+        "valor": 31100680.72,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 30.016.374,84 pagos (inclui restos a pagar) de R$ 36.607.120,63 empenhados em 17 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 28,
+        "detalhe": "R$ 31.100.680,72 pagos (inclui restos a pagar) de R$ 36.607.120,63 empenhados em 17 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 26,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3919",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36607120.63,
         "transferenciasEspeciaisPct": 0,
@@ -68689,7 +68788,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204374",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 416001.23,
         "tetoAnual": 438989.52,
@@ -68717,7 +68816,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senadora",
@@ -68729,7 +68828,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "70002552934",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/DF"
     },
     "status": {
@@ -68739,7 +68838,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "DF",
       "idOficial": "204374",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -69053,13 +69152,13 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "nao_verificado",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "nao_verificado",
       "mandatoAtual": null,
       "fonte": null,
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -69129,7 +69228,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 64200
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220532"
       },
@@ -69416,7 +69515,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220532",
       "nomeParlamentar": "Rafael Prudente",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -69434,7 +69533,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220532/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -69447,15 +69546,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 40,
+        "valor": 41,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "40 proposições (40 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "detalhe": "41 proposições (41 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
         "percentil": 63,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220532",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -69470,10 +69569,18 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "5730",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 13.146, de 6 de julho de 2015, para assegurar acessibilidade, autonomia e igualdade de condições às pessoas com deficiência visual na utilização de serviços bancários e financeiros.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2649799"
+          },
+          {
+            "sigla": "PL",
             "numero": "5322",
             "ano": 2026,
             "ementa": "Altera a Lei nº 8.742, de 7 de dezembro de 1993, para assegurar a inclusão produtiva de mães, pais, responsáveis legais e cuidadores familiares de pessoas com deficiência beneficiárias do benefício de Prestação Continuada, permitir sua formalização como Microempreendedor Individual (MEI) sem perda automática do benefício, estabelecer período de proteção à renda familiar e dispor sobre o restabelecimento simplificado do benefício.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646240"
           },
           {
@@ -69481,7 +69588,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5290",
             "ano": 2026,
             "ementa": "Altera a Lei nº 7.713, de 22 de dezembro de 1988, para estender a isenção do imposto sobre a renda prevista para portadores de moléstia grave aos servidores públicos titulares de cargo efetivo que, tendo preenchido os requisitos para aposentadoria voluntária, permaneçam em atividade, percebendo abono de permanência.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2645875"
           },
           {
@@ -69489,30 +69596,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "5289",
             "ano": 2026,
             "ementa": "Altera o inciso XIV do art. 6º da Lei nº 7.713, de 22 de dezembro de 1988, para incluir a espondiloartrite periférica entre as doenças que ensejam isenção do Imposto sobre a Renda incidente sobre proventos de aposentadoria ou reforma.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2645830"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4976",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 14.601, de 19 de junho de 2023, para instituir a Regra Especial de Transição Produtiva no âmbito do Programa Bolsa Família, com a finalidade de incentivar o trabalho, a formalização, a geração de emprego e renda e assegurar transição gradual da assistência social para a autonomia econômica",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2642504"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 35132298.72,
+        "valor": 35151052.67,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 35.132.298,72 pagos (inclui restos a pagar) de R$ 36.275.984,08 empenhados em 7 emendas de 2025; 29,05% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 60,
+        "detalhe": "R$ 35.151.052,67 pagos (inclui restos a pagar) de R$ 36.275.984,08 empenhados em 7 emendas de 2025; 29,05% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 55,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4453",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36275984.08,
         "transferenciasEspeciaisPct": 29.05,
@@ -69528,7 +69627,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220532",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 373306.5,
         "tetoAnual": 438989.52,
@@ -69556,7 +69655,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -69568,7 +69667,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "70002538935",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/DF"
     },
     "status": {
@@ -69578,7 +69677,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "DF",
       "idOficial": "220532",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -69641,7 +69740,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 28800
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220534"
       },
@@ -69928,7 +70027,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220534",
       "nomeParlamentar": "Fred Linhares",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -69946,7 +70045,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220534/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -69963,11 +70062,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "102 proposições (99 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 94,
+        "percentil": 93,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220534",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -69977,7 +70076,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5520",
             "ano": 2026,
             "ementa": "Altera a Lei nº 13.303, de 30 de junho de 2016, e a Lei nº 14.597, de 14 de junho de 2023, para destinar parcela do montante aprovado para ações de patrocínio realizadas por empresas públicas, sociedades de economia mista e subsidiárias controladas pela União ao Fundo Nacional do Esporte – Fundesporte, para apoio à participação de atletas em competições esportivas oficiais, e dá outras providências",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2647298"
           },
           {
@@ -69985,7 +70084,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5501",
             "ano": 2026,
             "ementa": "Altera a Lei nº 14.852, de 3 de maio de 2024, para estabelecer incentivos fiscais à formação de recursos humanos para a Indústria de Jogos Eletrônicos",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2647257"
           },
           {
@@ -69993,7 +70092,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5314",
             "ano": 2026,
             "ementa": "Institui medidas para promoção do acesso e da permanência no emprego em favor dos responsáveis por menores atípicos, cujos filhos foram diagnosticados com deficiência, Transtorno do Espectro Autista (TEA) ou outras condições do desenvolvimento que demandam atenção especializada e contínua; Altera as Leis nº 14.457, de 2022, que regula o Programa Emprega + Mulheres, a Lei nº 12.513, de 2011, que dispõe sobre o Pronatec, e a Lei nº 14.133, de 2021, que dispõe sobre a Lei de Licitações e Contratos Administrativos; a Lei nº 13.667de 2018, que dispões sobre o Sistema Nacional de Emprego (Sine) e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646224"
           },
           {
@@ -70001,7 +70100,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5294",
             "ano": 2026,
             "ementa": "Altera o § 5º do art. 155 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal, para incluir expressamente o Distrito Federal na qualificadora do crime de furto de veículo automotor",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2645943"
           },
           {
@@ -70009,22 +70108,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "5218",
             "ano": 2026,
             "ementa": "Institui o Programa Nacional Movimento 60+ e o Crédito Movimento 60+, destinados a ampliar o acesso de pessoas idosas de baixa renda à prática regular de atividade física, mediante rede credenciada e contrapartida dos prestadores, e dá outras providências",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2644815"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 29493612.23,
+        "valor": 30443562.23,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 29.493.612,23 pagos (inclui restos a pagar) de R$ 32.147.057,16 empenhados em 10 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "detalhe": "R$ 30.443.562,23 pagos (inclui restos a pagar) de R$ 32.147.057,16 empenhados em 10 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
         "percentil": 24,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4378",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 32147057.16,
         "transferenciasEspeciaisPct": 0,
@@ -70040,7 +70139,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220534",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 442437.59,
         "tetoAnual": 438989.52,
@@ -70068,7 +70167,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -70080,7 +70179,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "70002538521",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/DF"
     },
     "status": {
@@ -70090,7 +70189,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "DF",
       "idOficial": "220534",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -70430,7 +70529,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -70442,7 +70541,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "70002539533",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/DF"
     },
     "status": {
@@ -70451,7 +70550,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO FEDERAL",
       "uf": "DF",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -70521,7 +70620,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 42452.7
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/73579"
       },
@@ -70808,7 +70907,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "73579",
       "nomeParlamentar": "Alberto Fraga",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -70826,7 +70925,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/73579/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -70839,25 +70938,41 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 170,
+        "valor": 172,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "170 proposições (164 PL, 6 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "detalhe": "172 proposições (165 PL, 7 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
         "percentil": 98,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=73579",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PL",
+            "numero": "6140",
+            "ano": 2026,
+            "ementa": "Altera o art. 331 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, para estabelecer aumento de pena quando o desacato for praticado contra agentes de segurança pública, e dá outras providências.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2662541"
+          },
+          {
+            "sigla": "PLP",
+            "numero": "272",
+            "ano": 2026,
+            "ementa": "Altera os Anexos XI e XVII da Lei Complementar nº 214, de 16 de janeiro de 2025, e acrescenta o art. 413 A à mesma lei, para dispor sobre veículos, aeronaves e embarcações destinados a órgãos estatais de defesa, segurança pública e inteligência, e dá outras providências.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2648638"
+          },
+          {
+            "sigla": "PL",
             "numero": "5038",
             "ano": 2026,
             "ementa": "Altera a Consolidação das Leis do Trabalho e a Lei nº 8.213, de 24 de julho de 1991, para ampliar a proteção trabalhista e previdenciária nos casos de aborto não criminoso e natimorto, assegurar garantia provisória de emprego e instituir acompanhamento psicológico no Sistema Único de Saúde (SUS), e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2643230"
           },
           {
@@ -70865,7 +70980,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "4960",
             "ano": 2026,
             "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para disciplinar a informação ao consumidor sobre a redução quantitativa de produtos comercializados no mercado nacional, e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2642394"
           },
           {
@@ -70873,38 +70988,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "3724",
             "ano": 2026,
             "ementa": "Altera a Lei nº 11.903, de 14 de janeiro de 2009, para dispor sobre o Sistema Nacional de Controle de Medicamentos, objetivando informação à sociedade e consolidação de políticas e medidas públicas para o enfrentamento ao roubo, furto, receptação e outros ilícitos envolvendo medicamentos, e dá outras providências.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2639772"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3367",
-            "ano": 2026,
-            "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar a conduta de extorsão por simulação sintética de identidade, e dá outras providências.",
             "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2635743"
-          },
-          {
-            "sigla": "PL",
-            "numero": "2597",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 8.989, de 24 de fevereiro de 1995, para dispor sobre isenção de imposto federal na aquisição de motocicletas e similares e veículos aquáticos por pessoas com deficiência, e dá outras providências.",
-            "situacao": "Retirado pelo(a) Autor(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2627644"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2639772"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 34581281.76,
+        "valor": 34801227.98,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 34.581.281,76 pagos (inclui restos a pagar) de R$ 37.275.617,64 empenhados em 10 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 55,
+        "detalhe": "R$ 34.801.227,98 pagos (inclui restos a pagar) de R$ 37.275.617,64 empenhados em 10 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 49,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3630",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275617.64,
         "transferenciasEspeciaisPct": 0,
@@ -70920,7 +71019,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/73579",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 443898.31,
         "tetoAnual": 438989.52,
@@ -70948,7 +71047,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -70960,7 +71059,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "70002550322",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/DF"
     },
     "status": {
@@ -70970,7 +71069,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "DF",
       "idOficial": "73579",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -71274,7 +71373,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "4770",
       "nomeParlamentar": "Izalci Lucas",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -71284,35 +71383,35 @@ var candidatesData = _root.candidatesData = [
     "authoredBillsDetailed": [],
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 80.65,
+        "valor": 82.35,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 75 de 93 votações nominais do Plenário em 2025; 0 ausências justificadas (licença, missão, atividade parlamentar), 18 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "detalhe": "Votou em 84 de 102 votações nominais do Plenário em 2025; 0 ausências justificadas (licença, missão, atividade parlamentar), 18 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
         "percentil": 55,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=4770",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 75,
+          "listadas": 102,
+          "votou": 84,
           "justif": 0,
           "naoComp": 0,
           "presenteSemVoto": 18
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
-        "valor": 31,
+        "valor": 34,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "31 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 60,
+        "detalhe": "34 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 57,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4770",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -71327,54 +71426,54 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
-            "numero": "5339",
+            "numero": "5791",
             "ano": 2026,
-            "ementa": "Altera e acrescenta dispositivo à Lei nº 6.880, de 9 de dezembro de 1980, para preservar a saúde física e mental dos militares das Forças Armadas pós serviço de escala; e dá outras providências.",
+            "ementa": "Acrescenta o § 10 ao art. 5º da Lei nº 9.986, de 18 de julho de 2000, que dispõe sobre a gestão de recursos humanos das Agências Reguladoras e dá outras providências, para fixar critérios adicionais para a indicação de seus dirigentes.",
             "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175776"
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176237"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5792",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), para assegurar e incentivar as candidaturas de pessoas com deficiência nas eleições municipais, estaduais, distritais e federais.",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176241"
           },
           {
             "sigla": "PLP",
-            "numero": "243",
+            "numero": "282",
             "ano": 2026,
-            "ementa": "Altera a Lei Complementar nº 235, de 27 de agosto de 2026, para afastar, em relação ao Fundo Constitucional do Distrito Federal, as vedações previstas no art. 14, de forma a preservar a sistemática legal de cálculo e atualização do aporte anual ao Fundo.",
+            "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para instituir a verificação anual de excesso de arrecadação da Contribuição sobre Bens e Serviços (CBS) e assegurar a transparência do cálculo das alíquotas de referência.",
             "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175604"
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176169"
           },
           {
             "sigla": "PL",
-            "numero": "3771",
+            "numero": "5339",
             "ano": 2026,
-            "ementa": "Institui o Dia Nacional da Cachaça.",
+            "ementa": "Altera e acrescenta dispositivo à Lei nº 6.880, de 9 de dezembro de 1980, para preservar a saúde física e mental dos militares das Forças Armadas pós serviço de escala; e dá outras providências.",
             "situacao": "MATÉRIA COM A RELATORIA",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175212"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3698",
-            "ano": 2026,
-            "ementa": "Dispõe sobre o reconhecimento da Saúde Estética como área de atuação do profissional de Biologia, Biomedicina, Enfermagem, Farmácia, Fisioterapia e Fonoaudiologia.",
-            "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175160"
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175776"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
         "valor": 58536693.61,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 58.536.693,61 pagos (inclui restos a pagar) de R$ 68.535.421,05 empenhados em 17 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 20,
+        "percentil": 19,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4136",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68535421.05,
         "transferenciasEspeciaisPct": 0,
         "codigoAutor": "4136",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -71397,7 +71496,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -71409,7 +71508,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "70002550316",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/DF"
     },
     "status": {
@@ -71419,7 +71518,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "DF",
       "idOficial": "4770",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -71747,7 +71846,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "5899",
       "nomeParlamentar": "Vanderlan Cardoso",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -71756,35 +71855,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 22.41,
+        "valor": 32.84,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 13 de 58 votações nominais do Plenário em 2025; 31 ausências justificadas (licença, missão, atividade parlamentar), 14 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "detalhe": "Votou em 22 de 67 votações nominais do Plenário em 2025; 31 ausências justificadas (licença, missão, atividade parlamentar), 14 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
         "percentil": 0,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=5899",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 58,
-          "votou": 13,
+          "listadas": 67,
+          "votou": 22,
           "justif": 31,
           "naoComp": 0,
           "presenteSemVoto": 14
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
         "valor": 15,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "15 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 31,
+        "percentil": 25,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5899",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -71794,7 +71893,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "2423",
             "ano": 2026,
             "ementa": "Reconhece como manifestação da cultura nacional a Romaria do Divino Pai Eterno, realizada no Município de Trindade, no Estado de Goiás.",
-            "situacao": "PRONTA PARA A PAUTA NA COMISSÃO",
+            "situacao": "REMETIDA À CÂMARA DOS DEPUTADOS",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174180"
           },
           {
@@ -71830,23 +71929,23 @@ var candidatesData = _root.candidatesData = [
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/164470"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 53293134.97,
+        "valor": 56525725.47,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 53.293.134,97 pagos (inclui restos a pagar) de R$ 68.468.024,49 empenhados em 12 emendas de 2025; 23,87% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 5,
+        "detalhe": "R$ 56.525.725,47 pagos (inclui restos a pagar) de R$ 68.468.024,49 empenhados em 12 emendas de 2025; 23,87% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 10,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4083",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68468024.49,
         "transferenciasEspeciaisPct": 23.87,
         "codigoAutor": "4083",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -71869,7 +71968,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -71881,7 +71980,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "90002543215",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/GO"
     },
     "status": {
@@ -71891,7 +71990,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "GO",
       "idOficial": "5899",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -72219,7 +72318,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "5070",
       "nomeParlamentar": "Wilder Morais",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -72228,35 +72327,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 37.63,
+        "valor": 41.18,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 35 de 93 votações nominais do Plenário em 2025; 6 ausências justificadas (licença, missão, atividade parlamentar), 52 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "detalhe": "Votou em 42 de 102 votações nominais do Plenário em 2025; 6 ausências justificadas (licença, missão, atividade parlamentar), 54 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
         "percentil": 5,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=5070",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 35,
+          "listadas": 102,
+          "votou": 42,
           "justif": 6,
           "naoComp": 0,
-          "presenteSemVoto": 52
+          "presenteSemVoto": 54
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
         "valor": 38,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "38 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 67,
+        "percentil": 64,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/5070",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -72266,7 +72365,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "167",
             "ano": 2026,
             "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para permitir que os delegados de polícia decretem medidas protetivas de urgência contra agressores.",
-            "situacao": "PRONTA PARA A PAUTA NA COMISSÃO",
+            "situacao": "APROVADO PARECER NA COMISSÃO",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/172488"
           },
           {
@@ -72302,23 +72401,23 @@ var candidatesData = _root.candidatesData = [
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/169169"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 65821908.47,
+        "valor": 67539742.47,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 65.821.908,47 pagos (inclui restos a pagar) de R$ 68.538.463,99 empenhados em 6 emendas de 2025; 46,61% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 75,
+        "detalhe": "R$ 67.539.742,47 pagos (inclui restos a pagar) de R$ 68.538.463,99 empenhados em 6 emendas de 2025; 46,61% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 76,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2969",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68538463.99,
         "transferenciasEspeciaisPct": 46.61,
         "codigoAutor": "2969",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -72341,7 +72440,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governador",
@@ -72353,7 +72452,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "90002551791",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/GO"
     },
     "status": {
@@ -72363,7 +72462,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "GO",
       "idOficial": "5070",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -72427,7 +72526,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 62818.85
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220565"
       },
@@ -72689,7 +72788,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220565",
       "nomeParlamentar": "Delegada Adriana Accorsi",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -72708,7 +72807,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220565/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -72721,25 +72820,33 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 62,
+        "valor": 63,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "62 proposições (62 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 81,
+        "detalhe": "63 proposições (63 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 80,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220565",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PL",
+            "numero": "6386",
+            "ano": 2026,
+            "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para ampliar a proteção penal de crianças e adolescentes.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2667185"
+          },
+          {
+            "sigla": "PL",
             "numero": "6043",
             "ano": 2025,
             "ementa": "ACRESCENTA DISPOSITIVOS À LEI Nº 11.340, DE 7 DE AGOSTO DE 2006 (LEI MARIA DA PENHA), PARA INSTITUIR O MARCO LEGAL DAS RONDAS MARIA DA PENHA, DESTINADAS À FISCALIZAÇÃO DO CUMPRIMENTO DAS MEDIDAS PROTETIVAS DE URGÊNCIA E À PREVENÇÃO DA VIOLÊNCIA DOMÉSTICA E FAMILIAR CONTRA A MULHER.",
-            "situacao": "Aguardando Parecer",
+            "situacao": "Sem situação informada",
             "url": "https://www.camara.leg.br/propostas-legislativas/2589505"
           },
           {
@@ -72755,7 +72862,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3990",
             "ano": 2025,
             "ementa": "INSTITUI, NO ÂMBITO DA UNIÃO, O PROGRAMA NACIONAL DE APOIO À CRIAÇÃO, MANUTENÇÃO E FORTALECIMENTO DE CENTROS ESPECIALIZADOS DE ATENDIMENTO ÀS MULHERES EM SITUAÇÃO DE VIOLÊNCIA DOMÉSTICA E FAMILIAR, E DÁ OUTRAS PROVIDÊNCIAS.",
-            "situacao": "Tramitando em Conjunto",
+            "situacao": "Sem situação informada",
             "url": "https://www.camara.leg.br/propostas-legislativas/2545295"
           },
           {
@@ -72765,14 +72872,6 @@ var candidatesData = _root.candidatesData = [
             "ementa": "DISPÕE SOBRE A PROTEÇÃO DE CRIANÇAS E ADOLESCENTES NO AMBIENTE DIGITAL, ESTABELECE RESTRIÇÕES À EXIBIÇÃO, PARTICIPAÇÃO E MONETIZAÇÃO DE CONTEÚDOS EM PLATAFORMAS DIGITAIS, IMPÕE DEVERES ÀS PLATAFORMAS E DÁ OUTRAS PROVIDÊNCIAS.",
             "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Análise)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2541104"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3773",
-            "ano": 2025,
-            "ementa": "AUTORIZA, EM ÂMBITO NACIONAL, O ACESSO EXCEPCIONAL POR MULHERES A INFORMAÇÕES SOBRE CONDENAÇÕES PENAIS POR VIOLÊNCIA DOMÉSTICA, PARA FINS DE PROTEÇÃO PESSOAL E PREVENÇÃO.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2541022"
           }
         ],
         "tamanhoGrupo": 105
@@ -72786,7 +72885,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220565",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 423467.39,
         "tetoAnual": 495610.32,
@@ -72794,15 +72893,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 31460757.28,
+        "valor": 31954115.86,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 31.460.757,28 pagos (inclui restos a pagar) de R$ 35.764.929,67 empenhados em 23 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 35,
+        "detalhe": "R$ 31.954.115,86 pagos (inclui restos a pagar) de R$ 35.764.929,67 empenhados em 23 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 33,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4342",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 35764929.67,
         "transferenciasEspeciaisPct": 0,
@@ -72830,7 +72929,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -72842,7 +72941,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "90002539157",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/GO"
     },
     "status": {
@@ -72852,7 +72951,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "GO",
       "idOficial": "220565",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -72915,7 +73014,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 5891.6
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220568"
       },
@@ -73202,7 +73301,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220568",
       "nomeParlamentar": "Gustavo Gayer",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -73220,7 +73319,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220568/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -73237,11 +73336,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "27 proposições (27 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 49,
+        "percentil": 44,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220568",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -73298,7 +73397,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220568",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 225537.64,
         "tetoAnual": 495610.32,
@@ -73325,7 +73424,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -73337,7 +73436,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "90002543556",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/GO"
     },
     "status": {
@@ -73347,7 +73446,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "GO",
       "idOficial": "220568",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -73661,7 +73760,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governador",
@@ -73673,14 +73772,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "90002543463",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/GO"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -73743,7 +73842,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 91561.07
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220569"
       },
@@ -74030,7 +74129,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220569",
       "nomeParlamentar": "Silvye Alves",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -74048,7 +74147,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220569/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -74061,15 +74160,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 89,
+        "valor": 107,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "89 proposições (89 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 90,
+        "detalhe": "107 proposições (107 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 94,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220569",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -74084,35 +74183,35 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
-            "numero": "5539",
+            "numero": "6324",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 11.771, de 17 de setembro de 2008 (Lei Geral do Turismo), para estabelecer regras de acesso e permanência de cães e gatos em estabelecimentos prestadores de serviços turísticos e incentivar o turismo pet friendly no Brasil.",
+            "ementa": "Institui o Programa Quintais Produtivos para Mulheres Rurais.",
             "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2647402"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2665915"
           },
           {
             "sigla": "PL",
-            "numero": "5248",
+            "numero": "6270",
             "ano": 2026,
-            "ementa": "Altera o Decreto-Lei nº 4.737, de 15 de julho de 1965, que institui o Código Eleitoral, para dispor sobre a compra e a venda de voto.",
+            "ementa": "Institui a Estratégia Nacional de Segurança Alimentar e Nutricional nas Cidades.",
             "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2645140"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2665089"
           },
           {
             "sigla": "PL",
-            "numero": "2810",
+            "numero": "6224",
             "ano": 2026,
-            "ementa": "Altera o art. 5º, inciso XII, da Lei n.º 133.756, de 12 de dezembro de 2018, para destinar percentual do Fundo nacional de Segurança Pública ao financiamento de programas de capacitação em defesa pessoal para mulheres, voltados à prevenção da violência contra a mulher.",
-            "situacao": "Aguardando Parecer",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2629715"
+            "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aperfeiçoar a tutela penal da liberdade, da intimidade e da dignidade sexual, inclusive nas hipóteses de prática sem contato físico ou mediante recurso tecnológico, e para reorganizar as causas de aumento de pena dos crimes contra a dignidade sexual.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2663718"
           },
           {
             "sigla": "PL",
-            "numero": "2426",
+            "numero": "6221",
             "ano": 2026,
-            "ementa": "Altera o art. 171 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever causa de aumento de pena no crime de estelionato quando praticado com uso de Inteligência Artificial (IA).",
-            "situacao": "Tramitando em Conjunto",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2625204"
+            "ementa": "Institui o Compromisso Nacional Toda Matemática.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2663705"
           }
         ],
         "tamanhoGrupo": 105
@@ -74126,7 +74225,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4478",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275985,
         "transferenciasEspeciaisPct": 42.92,
@@ -74142,7 +74241,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220569",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 448735.78,
         "tetoAnual": 495610.32,
@@ -74170,7 +74269,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -74182,7 +74281,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "90002543243",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/GO"
     },
     "status": {
@@ -74192,7 +74291,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "GO",
       "idOficial": "220569",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -74510,7 +74609,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -74519,7 +74618,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "PREFEITO",
       "uf": "GO",
       "municipio": "Goiânia",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -74531,7 +74630,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Prefeitos",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=M&co_poder=E&id_ente=5208707",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 54,
         "idEnte": 5208707,
@@ -74599,7 +74698,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 111854.56
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204412"
       },
@@ -74886,7 +74985,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204412",
       "nomeParlamentar": "Dr. Zacharias Calil",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -74904,7 +75003,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204412/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -74921,11 +75020,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "95 proposições (94 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
-        "percentil": 93,
+        "percentil": 91,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204412",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 2,
         "periodo": "2023-02-01 a hoje",
@@ -74951,7 +75050,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5329",
             "ano": 2026,
             "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, que institui o Sistema Único de Segurança Pública (Susp), para estabelecer diretrizes nacionais de conectividade operacional e comunicação segura ininterrupta para as forças de segurança pública e defesa social.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646299"
           },
           {
@@ -74959,7 +75058,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5225",
             "ano": 2026,
             "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre o furto, o roubo e a receptação de medicamentos, insumos farmacêuticos, dispositivos médicos e insumos hospitalares e sobre a oferta ilícita desses produtos em plataformas digitais.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2644876"
           },
           {
@@ -74978,11 +75077,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 36.245.531,08 pagos (inclui restos a pagar) de R$ 37.073.326,08 empenhados em 8 emendas de 2025; 41,11% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 74,
+        "percentil": 70,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3965",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37073326.08,
         "transferenciasEspeciaisPct": 41.11,
@@ -74998,7 +75097,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204412",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 476473.32,
         "tetoAnual": 495610.32,
@@ -75026,7 +75125,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -75038,7 +75137,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "90002546974",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/GO"
     },
     "status": {
@@ -75048,7 +75147,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "GO",
       "idOficial": "204412",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -75111,7 +75210,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 94259.23
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/160598"
       },
@@ -75398,7 +75497,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "160598",
       "nomeParlamentar": "Flávia Morais",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -75416,7 +75515,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/160598/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -75437,7 +75536,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=160598",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 6,
         "periodo": "2023-02-01 a hoje",
@@ -75490,11 +75589,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 33.456.786,91 pagos (inclui restos a pagar) de R$ 33.578.351,91 empenhados em 7 emendas de 2025; 48,57% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 45,
+        "percentil": 40,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2833",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 33578351.91,
         "transferenciasEspeciaisPct": 48.57,
@@ -75506,11 +75605,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 497.749,00 gastos de um teto anual de R$ 495.610,32 (11 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 21,
+        "percentil": 20,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/160598",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 497749,
         "tetoAnual": 495610.32,
@@ -75538,7 +75637,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -75550,7 +75649,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "90002543218",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/GO"
     },
     "status": {
@@ -75560,7 +75659,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "GO",
       "idOficial": "160598",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -75623,7 +75722,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 74466.63
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/74371"
       },
@@ -75910,7 +76009,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "74371",
       "nomeParlamentar": "Rubens Otoni",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -75928,7 +76027,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/74371/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -75945,11 +76044,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "49 proposições (49 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 72,
+        "percentil": 71,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=74371",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -75983,7 +76082,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "144",
             "ano": 2023,
             "ementa": "Dispõe sobre o número máximo de alunos em sala de aula e dá outras providências.",
-            "situacao": "Pronta para Pauta",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2346849"
           },
           {
@@ -75998,15 +76097,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 36200920.95,
+        "valor": 36372529.86,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 36.200.920,95 pagos (inclui restos a pagar) de R$ 36.695.407,69 empenhados em 21 emendas de 2025; 10,08% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "detalhe": "R$ 36.372.529,86 pagos (inclui restos a pagar) de R$ 36.695.407,69 empenhados em 21 emendas de 2025; 10,08% do empenhado em Transferências Especiais (\"emenda Pix\").",
         "percentil": 73,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=1960",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36695407.69,
         "transferenciasEspeciaisPct": 10.08,
@@ -76018,11 +76117,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 495.610,32 gastos de um teto anual de R$ 495.610,32 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 25,
+        "percentil": 24,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/74371",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 495610.32,
         "tetoAnual": 495610.32,
@@ -76050,7 +76149,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -76062,7 +76161,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "90002539151",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/GO"
     },
     "status": {
@@ -76072,7 +76171,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "GO",
       "idOficial": "74371",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -76390,7 +76489,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -76399,7 +76498,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "PREFEITO",
       "uf": "PA",
       "municipio": "Belém",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -76411,7 +76510,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Prefeitos",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=M&co_poder=E&id_ente=1501402",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 54,
         "idEnte": 1501402,
@@ -76744,7 +76843,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "4639",
       "nomeParlamentar": "Beto Faro",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -76753,35 +76852,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 87.1,
+        "valor": 87.25,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 81 de 93 votações nominais do Plenário em 2025; 5 ausências justificadas (licença, missão, atividade parlamentar), 7 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 81,
+        "detalhe": "Votou em 89 de 102 votações nominais do Plenário em 2025; 5 ausências justificadas (licença, missão, atividade parlamentar), 8 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 75,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=4639",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 81,
+          "listadas": 102,
+          "votou": 89,
           "justif": 5,
           "naoComp": 0,
-          "presenteSemVoto": 7
+          "presenteSemVoto": 8
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
         "valor": 15,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "15 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 31,
+        "percentil": 25,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4639",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -76799,7 +76898,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5015",
             "ano": 2026,
             "ementa": "Define prazo e condições para o restabelecimento dos estoques públicos de alimentos, e dá outras providências",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175422"
           },
           {
@@ -76807,7 +76906,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "2584",
             "ano": 2026,
             "ementa": "Altera os arts. 1º e 3º da Medida Provisória nº 2.199-14, de 24 de agosto de 2001, para redefinir e prorrogar os incentivos fiscais regionais da Sudam e da Sudene, incorporando critérios de sustentabilidade, desenvolvimento regional e avaliação de resultados, em consonância com a reforma tributária.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174297"
           },
           {
@@ -76827,23 +76926,23 @@ var candidatesData = _root.candidatesData = [
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171201"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 67599604.85,
+        "valor": 68049604.85,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 67.599.604,85 pagos (inclui restos a pagar) de R$ 68.539.714,85 empenhados em 7 emendas de 2025; 41,06% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 80,
+        "detalhe": "R$ 68.049.604,85 pagos (inclui restos a pagar) de R$ 68.539.714,85 empenhados em 7 emendas de 2025; 41,06% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 81,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4266",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68539714.85,
         "transferenciasEspeciaisPct": 41.06,
         "codigoAutor": "4266",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -76866,7 +76965,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -76875,12 +76974,12 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "PA",
       "idOficial": "4639",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
         "tipo": "cargo_atual",
-        "mensagem": "Wikidata indica cargo atual \"deputado federal do Pará\", diferente de \"Senador (PA)\".",
+        "mensagem": "Wikidata indica cargo atual \"deputado federal pelo Pará\", diferente de \"Senador (PA)\".",
         "fonte": "https://www.wikidata.org/wiki/Q48871854"
       }
     ]
@@ -77210,7 +77309,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "3806",
       "nomeParlamentar": "Zequinha Marinho",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -77219,35 +77318,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 86.02,
+        "valor": 84.31,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 80 de 93 votações nominais do Plenário em 2025; 2 ausências justificadas (licença, missão, atividade parlamentar), 11 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 69,
+        "detalhe": "Votou em 86 de 102 votações nominais do Plenário em 2025; 4 ausências justificadas (licença, missão, atividade parlamentar), 11 presente sem registrar voto, 1 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 68,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=3806",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 80,
-          "justif": 2,
-          "naoComp": 0,
+          "listadas": 102,
+          "votou": 86,
+          "justif": 4,
+          "naoComp": 1,
           "presenteSemVoto": 11
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
-        "valor": 41,
+        "valor": 42,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "41 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 71,
+        "detalhe": "42 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 68,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/3806",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -77259,6 +77358,14 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Acrescenta o art. 12-A à Lei nº 12.187, de 29 de dezembro de 2009, que institui a Política Nacional sobre Mudança do Clima, para tornar obrigatório o cumprimento de padrões ambientais compatíveis aos do Brasil, para a disponibilização de bens no mercado brasileiro.",
             "situacao": "TRANSFORMADA EM NORMA JURÍDICA",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/157055"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6229",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 14.273, de 23 de dezembro de 2021 (Lei das Ferrovias), para instituir o porto ferroviário e disciplinar sua implantação, exploração e alfandegamento; e a Lei nº 9.074, de 7 de julho de 1995, para excluir do regime de concessão ou permissão os recintos alfandegados integrantes de porto ferroviário, e dá outras providências.",
+            "situacao": "AGUARDANDO RECEBIMENTO DE EMENDAS",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176884"
           },
           {
             "sigla": "PL",
@@ -77283,33 +77390,25 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Altera a Lei nº 14.735, de 23 de novembro de 2023, para dispor sobre a organização, em cada Estado e no Distrito Federal, da carreira policial civil única, a integração dos cargos que a compõem e o escalonamento remuneratório entre esses cargos.",
             "situacao": "AGUARDANDO DESPACHO",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175645"
-          },
-          {
-            "sigla": "PL",
-            "numero": "2702",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, que estabelece as diretrizes e bases da educação nacional, para dispor sobre os direitos dos pais ou responsáveis quanto à abordagem de natureza sexual e de gênero no ensino fundamental.",
-            "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/174376"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 63429111.98,
+        "valor": 65014352.43,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 63.429.111,98 pagos (inclui restos a pagar) de R$ 68.533.091,12 empenhados em 16 emendas de 2025; 17,74% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 55,
+        "detalhe": "R$ 65.014.352,43 pagos (inclui restos a pagar) de R$ 68.533.091,12 empenhados em 16 emendas de 2025; 17,74% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 62,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4182",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68533091.12,
         "transferenciasEspeciaisPct": 17.74,
         "codigoAutor": "4182",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -77332,7 +77431,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -77344,7 +77443,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "140002542691",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PA"
     },
     "status": {
@@ -77354,7 +77453,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "PA",
       "idOficial": "3806",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -77387,20 +77486,20 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 80
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 47.088,32",
-      "savedCeapTotal": "R$ 11.195,21",
+      "spendingCeapMonthly": "R$ 47.080,23",
+      "savedCeapTotal": "R$ 11.292,30",
       "civicConversion": {
         "costPerMinute": "R$ 0,45/min",
         "costPerCitizenYear": "R$ 0,07/ano",
         "salariosMinimos": "164 salários/ano",
         "roiText": "R$ 36,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 47088.32,
+      "spendingCeapMonthlyNum": 47080.23,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 565059.79,
-        "notasFiscais": 211,
+        "totalAno": 564962.7,
+        "notasFiscais": 216,
         "mesesComDespesa": 12,
         "tetoMensalUF": 48021.25,
         "maioresDespesas": [
@@ -77410,14 +77509,14 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 198040.69
+            "valor": 197943.6
           },
           {
             "tipo": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
             "valor": 11586.17
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/153423"
       },
@@ -77704,7 +77803,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "153423",
       "nomeParlamentar": "Renilce Nicodemos",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -77722,7 +77821,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/153423/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -77735,58 +77834,58 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 32,
+        "valor": 35,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "32 proposições (30 PL, 1 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 53,
+        "detalhe": "35 proposições (33 PL, 1 PLP, 1 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 56,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=153423",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
-        "transformadasEmLei": 0,
+        "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "5782",
+            "ano": 2023,
+            "ementa": "Institui o “Setembro em Flor”, campanha para conscientização sobre os tumores ginecológicos durante o mês de setembro.",
+            "situacao": "Transformado em Norma Jurídica",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2408247"
+          },
+          {
+            "sigla": "PL",
+            "numero": "6146",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para estabelecer garantias de encaminhamento profissional protegido, reconhecimento de competências e acompanhamento da permanência no trabalho de mulheres em situação de violência doméstica e familiar.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2662555"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5977",
+            "ano": 2026,
+            "ementa": "Institui a Política Nacional de Proteção Previdenciária e Assistencial à Mulher Vítima de Violência Doméstica e Familiar, disciplina o Benefício de Afastamento Preventivo e altera as Leis nº 8.213, de 24 de julho de 1991, nº 8.742, de 7 de dezembro de 1993, e nº 11.340, de 7 de agosto de 2006.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660014"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5784",
+            "ano": 2026,
+            "ementa": "Institui diretrizes nacionais para a prevenção e o combate à fabricação, à comercialização e ao uso de linhas cortantes em pipas e artefatos similares; estabelece medidas de fiscalização, educação e responsabilização administrativa; e dá outras providências.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2651243"
+          },
           {
             "sigla": "PL",
             "numero": "5382",
             "ano": 2026,
             "ementa": "Institui o Defeso do Açaí, cria o Seguro-Defeso do Trabalhador Extrativista do Açaí, estabelece medidas de proteção social, valorização profissional e sustentabilidade da atividade extrativista e produtiva do açaí e dá outras providências.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2646484"
-          },
-          {
-            "sigla": "PL",
-            "numero": "5334",
-            "ano": 2026,
-            "ementa": "Estabelece normas gerais de proteção animal relativas à segurança, à informação e à continuidade do atendimento médico-veterinário de cães e gatos, especialmente nas situações de urgência e emergência.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2646320"
-          },
-          {
-            "sigla": "PL",
-            "numero": "5333",
-            "ano": 2026,
-            "ementa": "Institui a Política Nacional de Continuidade da Proteção à Mulher em Situação de Violência Doméstica e Familiar e estabelece diretrizes para a continuidade integrada da proteção e do atendimento.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2646318"
-          },
-          {
-            "sigla": "PL",
-            "numero": "1627",
-            "ano": 2026,
-            "ementa": "Institui, no âmbito da Política Nacional de Mobilidade Urbana, o Programa Transporte Seguro para Elas, destinado à promoção de espaços seguros de prevenção à violência, ao assédio e a outras formas de abuso contra mulheres no serviço de transporte coletivo público de passageiros, e dá outras providências.",
             "situacao": "Aguardando Parecer",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2613749"
-          },
-          {
-            "sigla": "PL",
-            "numero": "979",
-            "ano": 2026,
-            "ementa": "Institui a Política Nacional de Atenção Integral à Pessoa com Diabetes Mellitus Tipo 1; altera a Lei nº 8.080/1990 e a Lei nº 13.895/2019; e dá outras providências.",
-            "situacao": "Tramitando em Conjunto",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2607232"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2646484"
           }
         ],
         "tamanhoGrupo": 105
@@ -77796,11 +77895,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 35.192.377,69 pagos (inclui restos a pagar) de R$ 36.002.512,23 empenhados em 6 emendas de 2025; 45,46% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 62,
+        "percentil": 57,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4457",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36002512.23,
         "transferenciasEspeciaisPct": 45.46,
@@ -77808,17 +77907,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 98.06,
+        "valor": 98.04,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 565.059,79 gastos de um teto anual de R$ 576.255,00 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 564.962,70 gastos de um teto anual de R$ 576.255,00 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 38,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/153423",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 565059.79,
+        "totalAno": 564962.7,
         "tetoAnual": 576255,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -77844,7 +77943,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -77856,7 +77955,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "140002540454",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PA"
     },
     "status": {
@@ -77866,7 +77965,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PA",
       "idOficial": "153423",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -77899,26 +77998,26 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 83
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 34.886,90",
-      "savedCeapTotal": "R$ 157.612,18",
+      "spendingCeapMonthly": "R$ 33.231,00",
+      "savedCeapTotal": "R$ 177.483,04",
       "civicConversion": {
         "costPerMinute": "R$ 0,50/min",
         "costPerCitizenYear": "R$ 0,05/ano",
         "salariosMinimos": "178 salários/ano",
         "roiText": "R$ 39,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 34886.9,
+      "spendingCeapMonthlyNum": 33231,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 418642.82,
-        "notasFiscais": 282,
+        "totalAno": 398771.96,
+        "notasFiscais": 293,
         "mesesComDespesa": 12,
         "tetoMensalUF": 48021.25,
         "maioresDespesas": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 247483.47
+            "valor": 227612.61
           },
           {
             "tipo": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
@@ -77929,13 +78028,13 @@ var candidatesData = _root.candidatesData = [
             "valor": 29805.95
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/74079"
       },
       "limitCeapMonthlyNum": 48021.25,
       "limitCeapMonthly": "R$ 48.021,25",
-      "spendingPercentage": 73
+      "spendingPercentage": 69
     },
     "attendance": {
       "totalSessions": 121,
@@ -78216,7 +78315,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "74079",
       "nomeParlamentar": "José Priante",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -78234,7 +78333,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/74079/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -78251,11 +78350,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "14 proposições (14 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 23,
+        "percentil": 22,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=74079",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -78265,7 +78364,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "2713",
             "ano": 2026,
             "ementa": "Dispõe sobre a definição, composição, rotulagem e comercialização de produtos derivados de açaí no território nacional, estabelece percentual mínimo de polpa de açaí para utilização da denominação “açaí” e dá outras providências.",
-            "situacao": "Aguardando Designação de Relator(a)",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2628940"
           },
           {
@@ -78281,7 +78380,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3710",
             "ano": 2025,
             "ementa": "Institui o Fundo de Mobilidade para Comunidades Ribeirinhas e Alunos de Baixa Renda e dá outras providências.",
-            "situacao": "Aguardando Designação - Aguardando Devolução de Relator(a) que deixou de ser Membro",
+            "situacao": "Pronta para Pauta",
             "url": "https://www.camara.leg.br/propostas-legislativas/2539484"
           },
           {
@@ -78289,7 +78388,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3709",
             "ano": 2025,
             "ementa": "Institui o Programa Nacional de Assistência Integral às Populações Ribeirinhas em Situação de Vulnerabilidade (PNAIR) e dá outras providências",
-            "situacao": "Aguardando Designação de Relator(a)",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2539479"
           },
           {
@@ -78304,17 +78403,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "cotaParlamentar": {
-        "valor": 72.65,
+        "valor": 69.2,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 418.642,82 gastos de um teto anual de R$ 576.255,00 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 398.771,96 gastos de um teto anual de R$ 576.255,00 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 82,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/74079",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 418642.82,
+        "totalAno": 398771.96,
         "tetoAnual": 576255,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -78328,7 +78427,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3260",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275984.08,
         "transferenciasEspeciaisPct": 50,
@@ -78356,7 +78455,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -78368,7 +78467,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "140002540452",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PA"
     },
     "status": {
@@ -78378,7 +78477,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PA",
       "idOficial": "74079",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -78441,7 +78540,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 22.19
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204498"
       },
@@ -78728,7 +78827,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204498",
       "nomeParlamentar": "Olival Marques",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -78746,7 +78845,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204498/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -78767,7 +78866,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204498",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -78820,11 +78919,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 37.090.985,00 pagos (inclui restos a pagar) de R$ 37.275.985,00 empenhados em 3 emendas de 2025; 49,63% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 90,
+        "percentil": 88,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4049",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275985,
         "transferenciasEspeciaisPct": 49.63,
@@ -78836,11 +78935,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 564.948,22 gastos de um teto anual de R$ 576.255,00 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 39,
+        "percentil": 38,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204498",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 564948.22,
         "tetoAnual": 576255,
@@ -78868,7 +78967,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -78880,7 +78979,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "140002547300",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PA"
     },
     "status": {
@@ -78890,7 +78989,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PA",
       "idOficial": "204498",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -78923,20 +79022,20 @@ var candidatesData = _root.candidatesData = [
       "eficaciaPragmatica": 74
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 22.654,56",
-      "savedCeapTotal": "R$ 304.400,28",
+      "spendingCeapMonthly": "R$ 22.651,82",
+      "savedCeapTotal": "R$ 304.433,15",
       "civicConversion": {
         "costPerMinute": "R$ 0,59/min",
         "costPerCitizenYear": "R$ 0,08/ano",
         "salariosMinimos": "174 salários/ano",
         "roiText": "R$ 32,50 entregues por R$ 1 gasto"
       },
-      "spendingCeapMonthlyNum": 22654.56,
+      "spendingCeapMonthlyNum": 22651.82,
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 271854.72,
-        "notasFiscais": 170,
+        "totalAno": 271821.85,
+        "notasFiscais": 171,
         "mesesComDespesa": 12,
         "tetoMensalUF": 48021.25,
         "maioresDespesas": [
@@ -78953,7 +79052,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 18405.8
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220673"
       },
@@ -79240,7 +79339,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220673",
       "nomeParlamentar": "Delegado Caveira",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -79258,7 +79357,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220673/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -79279,7 +79378,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220673",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -79289,7 +79388,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5285",
             "ano": 2026,
             "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, para estabelecer garantias aos usuários de fontes alternativas de abastecimento de água, disciplinar a cobrança dos serviços públicos de abastecimento de água e esgotamento sanitário, assegurar o devido processo administrativo nas ações fiscalizatórias e proteger os microssistemas comunitários de abastecimento.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2645711"
           },
           {
@@ -79297,7 +79396,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5131",
             "ano": 2026,
             "ementa": "Atualiza o marco legal das Unidades de Conservação da Natureza, altera a Lei n° 9.985, de 18 de julho de 2000, e a Lei n° 9.605, de 12 de fevereiro de 1998.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2644243"
           },
           {
@@ -79305,7 +79404,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3616",
             "ano": 2026,
             "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para disciplinar as adaptações destinadas ao repouso do condutor em caminhões e caminhões-tratores e estabelecer procedimento simplificado para sua regularização.",
-            "situacao": "Aguardando Designação de Relator(a)",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2638511"
           },
           {
@@ -79313,7 +79412,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3523",
             "ano": 2026,
             "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para estabelecer a gratuidade da emissão do Certificado de Registro e Licenciamento de Veículo em meio eletrônico, vedar a cobrança de taxa específica pela sua disponibilização e dar outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2637610"
           },
           {
@@ -79328,15 +79427,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 34459939.32,
+        "valor": 34492467.47,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 34.459.939,32 pagos (inclui restos a pagar) de R$ 37.182.664,41 empenhados em 11 emendas de 2025; 23,46% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 54,
+        "detalhe": "R$ 34.492.467,47 pagos (inclui restos a pagar) de R$ 37.182.664,41 empenhados em 11 emendas de 2025; 23,46% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 46,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4345",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37182664.41,
         "transferenciasEspeciaisPct": 23.46,
@@ -79344,17 +79443,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 47.18,
+        "valor": 47.17,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 271.854,72 gastos de um teto anual de R$ 576.255,00 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 271.821,85 gastos de um teto anual de R$ 576.255,00 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 89,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220673",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 271854.72,
+        "totalAno": 271821.85,
         "tetoAnual": 576255,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -79380,7 +79479,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -79392,7 +79491,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "140002546709",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PA"
     },
     "status": {
@@ -79402,7 +79501,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PA",
       "idOficial": "220673",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -79465,7 +79564,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 76779
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204495"
       },
@@ -79752,7 +79851,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204495",
       "nomeParlamentar": "Airton Faleiro",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -79770,7 +79869,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204495/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -79787,11 +79886,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "25 proposições (25 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 43,
+        "percentil": 40,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204495",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -79809,7 +79908,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5443",
             "ano": 2026,
             "ementa": "Estabelece diretrizes para ações de promoção da saúde visual e de ampliação do acesso à correção óptica no âmbito do Sistema Único de Saúde (SUS).",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646935"
           },
           {
@@ -79817,7 +79916,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "4860",
             "ano": 2026,
             "ementa": "Dispõe sobre a Política Nacional de Amparo e Reinserção de Vítimas de Escalpelamento.",
-            "situacao": "Aguardando Autorização do Despacho",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2641795"
           },
           {
@@ -79825,7 +79924,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3570",
             "ano": 2026,
             "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 7.716, de 5 de janeiro de 1989, a fim de criminalizar os atos de discriminação ou preconceito praticados em razão da convicção política.",
-            "situacao": "Aguardando Designação de Relator(a)",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2638267"
           },
           {
@@ -79840,15 +79939,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 36290467.54,
+        "valor": 36254876.42,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 36.290.467,54 pagos (inclui restos a pagar) de R$ 37.263.476,69 empenhados em 16 emendas de 2025; 18,89% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 76,
+        "detalhe": "R$ 36.254.876,42 pagos (inclui restos a pagar) de R$ 37.263.476,69 empenhados em 16 emendas de 2025; 18,89% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 71,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3901",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37263476.69,
         "transferenciasEspeciaisPct": 18.89,
@@ -79864,7 +79963,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204495",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 561746.31,
         "tetoAnual": 576255,
@@ -79892,7 +79991,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -79904,7 +80003,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "140002548362",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PA"
     },
     "status": {
@@ -79914,7 +80013,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PA",
       "idOficial": "204495",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -79977,7 +80076,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 73696.37
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220677"
       },
@@ -80264,7 +80363,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220677",
       "nomeParlamentar": "Keniston Braga",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -80282,7 +80381,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220677/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -80303,7 +80402,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220677",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -80320,15 +80419,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 34959350.15,
+        "valor": 35570350.15,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 34.959.350,15 pagos (inclui restos a pagar) de R$ 37.271.094,17 empenhados em 11 emendas de 2025; 32,81% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 59,
+        "detalhe": "R$ 35.570.350,15 pagos (inclui restos a pagar) de R$ 37.271.094,17 empenhados em 11 emendas de 2025; 32,81% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 60,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4404",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37271094.17,
         "transferenciasEspeciaisPct": 32.81,
@@ -80340,11 +80439,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
         "detalhe": "R$ 562.245,35 gastos de um teto anual de R$ 576.255,00 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 42,
+        "percentil": 41,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220677",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 562245.35,
         "tetoAnual": 576255,
@@ -80372,7 +80471,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -80384,7 +80483,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "140002540457",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PA"
     },
     "status": {
@@ -80394,7 +80493,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PA",
       "idOficial": "220677",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -80734,18 +80833,18 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
         "tipo": "cargo_atual",
-        "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"deputado federal do Pará\".",
+        "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"deputado federal pelo Pará\".",
         "fonte": "https://www.wikidata.org/wiki/Q5338816"
       }
     ]
@@ -81165,7 +81264,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -81177,14 +81276,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002530115",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -81602,7 +81701,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -81614,7 +81713,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002535995",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -81624,7 +81723,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "VEREADOR",
       "uf": "SP",
       "municipio": "São Paulo",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -82044,7 +82143,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -82053,7 +82152,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "VEREADOR",
       "uf": "SP",
       "municipio": "São Paulo",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -82094,12 +82193,12 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 26.408,36",
-      "spendingCeapMonthlyNum": 26408.36,
+      "spendingCeapMonthly": "R$ 25.927,80",
+      "spendingCeapMonthlyNum": 25927.8,
       "limitCeapMonthly": "R$ 42.837,33",
       "limitCeapMonthlyNum": 42837.33,
-      "spendingPercentage": 62,
-      "savedCeapTotal": "R$ 197.147,59",
+      "spendingPercentage": 61,
+      "savedCeapTotal": "R$ 202.914,35",
       "civicConversion": {
         "costPerMinute": "R$ 0,39 / min",
         "costPerCitizen": "R$ 0,004 / ano",
@@ -82109,14 +82208,14 @@ var candidatesData = _root.candidatesData = [
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 316900.37,
-        "notasFiscais": 827,
+        "totalAno": 311133.61,
+        "notasFiscais": 832,
         "mesesComDespesa": 12,
         "tetoMensalUF": 42837.33,
         "maioresDespesas": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 139684.38
+            "valor": 133917.62
           },
           {
             "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
@@ -82127,7 +82226,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 35000
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/73441"
       }
@@ -82487,7 +82586,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "73441",
       "nomeParlamentar": "Celso Russomanno",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -82505,7 +82604,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/73441/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -82522,11 +82621,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "25 proposições (24 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 43,
+        "percentil": 40,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=73441",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -82544,7 +82643,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5082",
             "ano": 2026,
             "ementa": "Dispõe sobre a obrigatoriedade de dispersão e desagregação hídrica rápida para papéis higiênicos fabricados e comercializados no território nacional, altera a Lei 12.305, de 2 de agosto de 2010, e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2643807"
           },
           {
@@ -82552,7 +82651,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3578",
             "ano": 2026,
             "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para estabelecer regras de transparência na divulgação de preços em plataformas digitais de intermediação de serviços de transporte individual de passageiros e de entrega de bens, e dá outras providências.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2638306"
           },
           {
@@ -82560,7 +82659,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3575",
             "ano": 2026,
             "ementa": "Denomina “Aeroporto Internacional de Campinas/Viracopos – Comandante Rolim Amaro” o aeródromo localizado no município de Campinas, Estado de São Paulo, e revoga a Lei nº 7.585, de 06 de janeiro de 1987.",
-            "situacao": "Aguardando Designação de Relator(a)",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2638296"
           },
           {
@@ -82575,15 +82674,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 26268751.94,
+        "valor": 26742778.19,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 26.268.751,94 pagos (inclui restos a pagar) de R$ 36.402.250,39 empenhados em 14 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "detalhe": "R$ 26.742.778,19 pagos (inclui restos a pagar) de R$ 36.402.250,39 empenhados em 14 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
         "percentil": 11,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3160",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36402250.39,
         "transferenciasEspeciaisPct": 0,
@@ -82591,17 +82690,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 61.65,
+        "valor": 60.53,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 316.900,37 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 311.133,61 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 87,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/73441",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 316900.37,
+        "totalAno": 311133.61,
         "tetoAnual": 514047.96,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -82627,7 +82726,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -82639,7 +82738,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002537969",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -82649,7 +82748,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "73441",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -82690,8 +82789,8 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 45.491,41",
-      "spendingCeapMonthlyNum": 45491.41,
+      "spendingCeapMonthly": "R$ 45.327,99",
+      "spendingCeapMonthlyNum": 45327.99,
       "limitCeapMonthly": "R$ 42.837,33",
       "limitCeapMonthlyNum": 42837.33,
       "spendingPercentage": 100,
@@ -82705,8 +82804,8 @@ var candidatesData = _root.candidatesData = [
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 545896.96,
-        "notasFiscais": 955,
+        "totalAno": 543935.83,
+        "notasFiscais": 957,
         "mesesComDespesa": 12,
         "tetoMensalUF": 42837.33,
         "maioresDespesas": [
@@ -82723,7 +82822,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 53938.8
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/141398"
       }
@@ -83083,7 +83182,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "141398",
       "nomeParlamentar": "Carlos Zarattini",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -83101,7 +83200,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/141398/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -83114,15 +83213,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 8,
+        "valor": 9,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "8 proposições (7 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 17,
+        "detalhe": "9 proposições (8 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 19,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=141398",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -83137,6 +83236,14 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "5946",
+            "ano": 2026,
+            "ementa": "Altera as Leis nºs 14.182, de 2021, 9.648, de 1998, e 9.991, de 2000, para tratar da conexão de centrais hidrelétricas contratadas, do despacho centralizado de aproveitamentos hidrelétricos de até 50 MW e da destinação facultativa de recursos de pesquisa e desenvolvimento ao Fundo Nacional de Desenvolvimento Científico e Tecnológico, com prioridade para projetos de eficiência energética.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2659076"
+          },
+          {
+            "sigla": "PL",
             "numero": "3203",
             "ano": 2026,
             "ementa": "Institui o Dia Nacional dos Trabalhadores em  Centrais de Abastecimento de Alimentos do Brasil.",
@@ -83148,7 +83255,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "19",
             "ano": 2026,
             "ementa": "Estabelece condições, deveres e restrições ao uso de óculos inteligentes com recursos de inteligência artificial, altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro) e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e dá outras providências.",
-            "situacao": "Aguardando Parecer",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2600015"
           },
           {
@@ -83158,28 +83265,20 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Dispõe sobre as diretrizes nacionais para as ações de valorização e fomento da cultura hip-hop.",
             "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2499853"
-          },
-          {
-            "sigla": "PL",
-            "numero": "846",
-            "ano": 2025,
-            "ementa": "Regula o exercício da profissão de Marketing.",
-            "situacao": "Pronta para Pauta",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2486287"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 36028108.26,
+        "valor": 36418672.5,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 36.028.108,26 pagos (inclui restos a pagar) de R$ 36.957.654,62 empenhados em 15 emendas de 2025; 26,44% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 71,
+        "detalhe": "R$ 36.418.672,50 pagos (inclui restos a pagar) de R$ 36.957.654,62 empenhados em 15 emendas de 2025; 26,44% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 74,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2520",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36957654.62,
         "transferenciasEspeciaisPct": 26.44,
@@ -83187,17 +83286,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 106.2,
+        "valor": 105.81,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 545.896,96 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 543.935,83 gastos de um teto anual de R$ 514.047,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 0,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/141398",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 545896.96,
+        "totalAno": 543935.83,
         "tetoAnual": 514047.96,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -83223,7 +83322,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -83235,7 +83334,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002536737",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -83245,7 +83344,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "141398",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -83699,7 +83798,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220619/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 120,
@@ -83716,11 +83815,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "20 proposições (20 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 32,
+        "percentil": 30,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220619",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -83777,7 +83876,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220619",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 390856.62,
         "tetoAnual": 498645.24,
@@ -83785,15 +83884,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 27640729.78,
+        "valor": 27654129.78,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 27.640.729,78 pagos (inclui restos a pagar) de R$ 33.110.526,06 empenhados em 12 emendas de 2025; 14,85% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 15,
+        "detalhe": "R$ 27.654.129,78 pagos (inclui restos a pagar) de R$ 33.110.526,06 empenhados em 12 emendas de 2025; 14,85% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 13,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4351",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 33110526.06,
         "transferenciasEspeciaisPct": 14.85,
@@ -83821,13 +83920,13 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato em exercício (Câmara dos Deputados: Vacância)",
       "fonte": "Câmara dos Deputados",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -83868,12 +83967,12 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 39.802,57",
-      "spendingCeapMonthlyNum": 39802.57,
+      "spendingCeapMonthly": "R$ 39.743,89",
+      "spendingCeapMonthlyNum": 39743.89,
       "limitCeapMonthly": "R$ 41.553,77",
       "limitCeapMonthlyNum": 41553.77,
       "spendingPercentage": 96,
-      "savedCeapTotal": "R$ 21.014,44",
+      "savedCeapTotal": "R$ 21.718,59",
       "civicConversion": {
         "costPerMinute": "R$ 0,36 / min",
         "costPerCitizen": "R$ 0,004 / ano",
@@ -83883,8 +83982,8 @@ var candidatesData = _root.candidatesData = [
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 477630.8,
-        "notasFiscais": 185,
+        "totalAno": 476926.65,
+        "notasFiscais": 186,
         "mesesComDespesa": 12,
         "tetoMensalUF": 41553.77,
         "maioresDespesas": [
@@ -83894,14 +83993,14 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 147546.59
+            "valor": 146842.44
           },
           {
             "tipo": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
             "valor": 115030
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/122158"
       }
@@ -84261,7 +84360,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "122158",
       "nomeParlamentar": "Pedro Paulo",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -84279,7 +84378,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/122158/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -84296,11 +84395,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "19 proposições (16 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 29,
+        "percentil": 27,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=122158",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -84310,7 +84409,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5229",
             "ano": 2025,
             "ementa": "Dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares e dá outras providências.",
-            "situacao": "Pronta para Pauta",
+            "situacao": "Aguardando Autógrafos na Mesa",
             "url": "https://www.camara.leg.br/propostas-legislativas/2572690"
           },
           {
@@ -84334,7 +84433,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "4276",
             "ano": 2025,
             "ementa": "Altera a Lei nº 9.613, de 3 de março de 1998, para regulamentar a produção e o compartilhamento do Relatório de Inteligência Financeira (RIF) produzido no âmbito do Conselho de Controle de Atividades Financeiras (COAF).",
-            "situacao": "Aguardando Parecer",
+            "situacao": "Pronta para Pauta",
             "url": "https://www.camara.leg.br/propostas-legislativas/2554195"
           },
           {
@@ -84349,15 +84448,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 32610945.26,
+        "valor": 34509015.26,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 32.610.945,26 pagos (inclui restos a pagar) de R$ 36.268.302,86 empenhados em 5 emendas de 2025; 12,82% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 40,
+        "detalhe": "R$ 34.509.015,26 pagos (inclui restos a pagar) de R$ 36.268.302,86 empenhados em 5 emendas de 2025; 12,82% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 47,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2787",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36268302.86,
         "transferenciasEspeciaisPct": 12.82,
@@ -84365,17 +84464,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 95.79,
+        "valor": 95.64,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 477.630,80 gastos de um teto anual de R$ 498.645,24 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 476.926,65 gastos de um teto anual de R$ 498.645,24 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 49,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/122158",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 477630.8,
+        "totalAno": 476926.65,
         "tetoAnual": 498645.24,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -84401,7 +84500,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -84413,7 +84512,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "190002548145",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RJ"
     },
     "status": {
@@ -84423,7 +84522,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RJ",
       "idOficial": "122158",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -84497,7 +84596,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 92534.13
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204460"
       }
@@ -84885,7 +84984,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204460",
       "nomeParlamentar": "Carlos Jordy",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -84903,7 +85002,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204460/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -84920,11 +85019,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "24 proposições (22 PL, 2 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 40,
+        "percentil": 38,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204460",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -84934,7 +85033,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5303",
             "ano": 2026,
             "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para autorizar o delegado de polícia a determinar, em caráter excepcional e emergencial, medidas protetivas de urgência nos casos de agressão física comprovada por exame de corpo de delito, e estabelece controle judicial posterior.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646138"
           },
           {
@@ -84958,7 +85057,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "2060",
             "ano": 2026,
             "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever causa de aumento de pena para quem facilita, consente ou se omite dolosamente em crimes contra a dignidade sexual de criança, adolescente ou pessoa vulnerável.",
-            "situacao": "Aguardando Parecer",
+            "situacao": "Pronta para Pauta",
             "url": "https://www.camara.leg.br/propostas-legislativas/2619602"
           },
           {
@@ -84977,11 +85076,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 21.361.332,46 pagos (inclui restos a pagar) de R$ 37.275.927,38 empenhados em 6 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 5,
+        "percentil": 3,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3930",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275927.38,
         "transferenciasEspeciaisPct": 0,
@@ -84997,7 +85096,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204460",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 524534.61,
         "tetoAnual": 498645.24,
@@ -85026,7 +85125,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -85038,7 +85137,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "190002542888",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RJ"
     },
     "status": {
@@ -85048,7 +85147,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RJ",
       "idOficial": "204460",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -85122,7 +85221,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 104127.29
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220603"
       }
@@ -85482,7 +85581,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220603",
       "nomeParlamentar": "Dani Cunha",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -85500,7 +85599,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220603/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -85513,15 +85612,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 27,
+        "valor": 35,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "27 proposições (23 PL, 4 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 49,
+        "detalhe": "35 proposições (30 PL, 5 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 56,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220603",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -85536,49 +85635,49 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
-            "numero": "5160",
+            "numero": "6186",
             "ano": 2026,
-            "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para vedar a concessão de livramento condicional aos condenados pela prática de crimes contra a dignidade sexual.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2644395"
+            "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para estabelecer medidas destinadas a assegurar a efetividade do direito ao apoio escolar à pessoa com transtorno do espectro autista, em todos os graus de autismo, inclusive sua prestação individualizada quando necessária a sua continuidade e a vedação da transferência dos respectivos custos ao estudante ou à sua família.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2663018"
+          },
+          {
+            "sigla": "PLP",
+            "numero": "317",
+            "ano": 2026,
+            "ementa": "Altera a Lei Complementar n.º 116, de 31 de julho de 2003, e a Lei Complementar n.º 214, de 16 de janeiro de 2025, para explicitar o alcance do subitem 1.03 da Lista de Serviços anexa à Lei Complementar nº 116, de 2003, e dispor sobre o critério espacial e o local da operação relativos aos serviços de Data Centers, colocation e computação em nuvem no âmbito do Imposto Sobre Serviços de Qualquer Natureza – ISS e do Imposto sobre Bens e Serviços – IBS.",
+            "situacao": "Pronta para Pauta",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2659011"
           },
           {
             "sigla": "PL",
-            "numero": "5143",
+            "numero": "5747",
             "ano": 2026,
-            "ementa": "Estabelece prazo máximo para a realização de avaliação diagnóstica e emissão de laudo relativo aos transtornos de neurodesenvolvimento no âmbito das redes pública e privada de saúde e institui mecanismos de garantia e efetividade temporal do diagnóstico.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2644343"
+            "ementa": "Altera a Lei nº 10.048, de 8 de novembro de 2000, para incluir as pessoas com transtorno do neurodesenvolvimento entre os beneficiários de atendimento prioritário e estabelecer ordem de precedência no atendimento.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2650194"
           },
           {
             "sigla": "PL",
-            "numero": "5101",
+            "numero": "5698",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para aumentar o limite de pontos necessários para a suspensão do direito de dirigir do condutor que exerce atividade remunerada ao veículo.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2643943"
-          },
-          {
-            "sigla": "PL",
-            "numero": "5051",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 8.742, de 7 de dezembro de 1993 (Lei Orgânica da Assistência Social – LOAS), para incentivar a inserção no mercado de trabalho dos pais ou responsáveis legais por crianças e adolescentes com deficiência beneficiários do Benefício de Prestação Continuada – PBC, sem a perda imediata do beneficio assistencial.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2643393"
+            "ementa": "Estabelece diretrizes para a cobertura universal do Censo Demográfico, mediante cruzamento de informações da coleta presencial, das respostas digitais e de registros administrativos, para ampliar a cobertura e aperfeiçoar a apuração da população e atualiza as penalidades pela recusa injustificada de prestar informações domiciliares ao censo.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2649526"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 35991607.39,
+        "valor": 37237039.53,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 35.991.607,39 pagos (inclui restos a pagar) de R$ 37.275.985,00 empenhados em 6 emendas de 2025; 8,05% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 69,
+        "detalhe": "R$ 37.237.039,53 pagos (inclui restos a pagar) de R$ 37.275.985,00 empenhados em 6 emendas de 2025; 8,05% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 94,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4335",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275985,
         "transferenciasEspeciaisPct": 8.05,
@@ -85594,7 +85693,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220603",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 509278.35,
         "tetoAnual": 498645.24,
@@ -85622,7 +85721,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -85634,7 +85733,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "190002532827",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RJ"
     },
     "status": {
@@ -85644,7 +85743,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RJ",
       "idOficial": "220603",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -86038,7 +86137,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -86047,7 +86146,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "VICE PREFEITO",
       "uf": "MG",
       "municipio": "Belo Horizonte",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -86465,19 +86564,19 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
       "uf": "MG",
       "numero": "1390",
       "partido": "PT",
-      "situacaoTurno": "ELEITO POR MÉDIA",
+      "situacaoTurno": "ELEITO POR QP",
       "turno": 1,
       "sqCandidato": "130002535315",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -86486,7 +86585,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO ESTADUAL",
       "uf": "MG",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -86560,7 +86659,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 61656.04
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204520"
       }
@@ -86920,7 +87019,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204520",
       "nomeParlamentar": "Junio Amaral",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -86938,7 +87037,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204520/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -86951,19 +87050,35 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 25,
+        "valor": 27,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "25 proposições (22 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 43,
+        "detalhe": "27 proposições (23 PL, 4 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 44,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204520",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "6278",
+            "ano": 2026,
+            "ementa": "Altera o art. 39 da Lei nº 11.196, de 21 de novembro de 2005, para incluir na isenção do imposto de renda o ganho auferido por pessoa física na venda de imóveis residenciais para aquisição de terreno em bairro residencial ou para construção de imóvel residencial.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2665373"
+          },
+          {
+            "sigla": "PLP",
+            "numero": "273",
+            "ano": 2026,
+            "ementa": "Altera a Lei Complementar nº 64, de 18 de maio de 1990, para dispor sobre o abuso do poder acadêmico.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2648705"
+          },
           {
             "sigla": "PL",
             "numero": "3441",
@@ -86987,22 +87102,6 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Altera a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, a Lei nº 9.029, de 13 de abril de 1995, e a Lei nº 14.611, de 3 de julho de 2023, para assegurar a autonomia das entidades privadas na organização e na contratação de pessoal, vedar a imposição de cotas de composição por sexo ou outro critério por ato não previsto em lei formal e disciplinar os requisitos de comprovação de prática discriminatória nas relações de trabalho.",
             "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2635230"
-          },
-          {
-            "sigla": "PL",
-            "numero": "1379",
-            "ano": 2026,
-            "ementa": "Dispõe sobre a transparência da renda e patrimônio de altas autoridades da República.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2611633"
-          },
-          {
-            "sigla": "PL",
-            "numero": "1378",
-            "ano": 2026,
-            "ementa": "Dispõe sobre a autorização para os órgãos das forças de segurança pública dos Estados e do Distrito Federal disponibilizarem armas de fogo aos seus integrantes.",
-            "situacao": "Pronta para Pauta",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2611632"
           }
         ],
         "tamanhoGrupo": 105
@@ -87016,7 +87115,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204520",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 416922.79,
         "tetoAnual": 502638.12,
@@ -87024,15 +87123,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 36354875.85,
+        "valor": 35956468.35,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 36.354.875,85 pagos (inclui restos a pagar) de R$ 37.275.865,45 empenhados em 15 emendas de 2025; 23,5% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 77,
+        "detalhe": "R$ 35.956.468,35 pagos (inclui restos a pagar) de R$ 37.275.865,45 empenhados em 15 emendas de 2025; 23,5% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 66,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3924",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275865.45,
         "transferenciasEspeciaisPct": 23.5,
@@ -87060,7 +87159,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -87069,7 +87168,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "MG",
       "idOficial": "204520",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -87143,7 +87242,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 69284.98
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/160640"
       }
@@ -87503,7 +87602,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "160640",
       "nomeParlamentar": "Eros Biondini",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -87521,7 +87620,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/160640/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -87534,72 +87633,72 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 24,
+        "valor": 31,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "24 proposições (22 PL, 2 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 40,
+        "detalhe": "31 proposições (29 PL, 2 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 49,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=160640",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PL",
-            "numero": "5446",
+            "numero": "6248",
             "ano": 2026,
-            "ementa": "Dispõe sobre a vedação da concessão de incentivos fiscais, subvenções, auxílios e recursos orçamentários federais a projetos, eventos e iniciativas que configurem, em concreto, apologia ao consumo de substâncias ilícitas, ao crime organizado, ou vilipêndio a objeto de culto religioso, nos termos da legislação penal vigente, e dá outras providências.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2646941"
+            "ementa": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser celebrado, anualmente, em 8 de outubro.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2664406"
           },
           {
             "sigla": "PL",
-            "numero": "5445",
+            "numero": "5958",
             "ano": 2026,
-            "ementa": "Cria o Fundo Nacional de Amparo às Famílias de Agentes de Segurança Pública Vitimados em Serviço (FAFAM-SEG), estabelece diretrizes gerais para a instituição de benefício assistencial prioritário a seus dependentes no âmbito dos entes federativos que a ele aderirem, e dá outras providências.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2646940"
+            "ementa": "Altera a Lei nº 13.185, de 6 de novembro de 2015, que institui o Programa de Combate à Intimidação Sistemática (Bullying), para assegurar direitos de acolhimento, proteção e informação à vítima e à sua família, instituir canal seguro de relato e disciplinar a resposta dos estabelecimentos de educação básica a casos de intimidação sistemática, inclusive em ambiente digital.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2659310"
           },
           {
             "sigla": "PL",
-            "numero": "5058",
+            "numero": "5847",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 7.716, de 5 de janeiro de 1989, e a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para assegurar a inviolabilidade do exercício da liberdade religiosa, garantindo a livre manifestação de fé, a pregação, o proselitismo e a citação literal de textos ou escritos sagrados na internet e nos meios de comunicação.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2643605"
+            "ementa": "Acrescenta o art. 47-A à Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições), para destinar percentual mínimo do horário eleitoral gratuito no rádio e na televisão, nas eleições majoritárias, à apresentação de propostas, projetos e compromissos dos candidatos e partidos políticos.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2653816"
           },
           {
             "sigla": "PL",
-            "numero": "5057",
+            "numero": "5785",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional), para assegurar o pleno exercício da identidade confessional, a autonomia pedagógico-religiosa e a celebração de ritos e cultos no âmbito das instituições privadas comunitárias, confessionais e filantrópicas de ensino básico e superior.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2643604"
+            "ementa": "Institui o Programa de Assistência Previdenciária Universitária (PAPU), destinado à mobilização de estudantes da educação superior para o apoio técnico supervisionado a segurados e potenciais beneficiários do Regime Geral de Previdência Social e do Benefício de Prestação Continuada, e altera a Lei nº 8.213, de 24 de julho de 1991, para dispor sobre a apresentação ao Instituto Nacional do Seguro Social de documentos produzidos no âmbito do Programa.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2651261"
           },
           {
             "sigla": "PL",
-            "numero": "3777",
+            "numero": "5702",
             "ano": 2026,
-            "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 8.072, de 25 de julho de 1990 (Lei de Crimes Hediondos), para tipificar o crime de domínio de cidades (\"novo cangaço\") e estabelecer causas de aumento de pena e regimes restritivos severos.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2640289"
+            "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), e a Lei nº 8.036, de 11 de maio de 1990, para aperfeiçoar a reparação dos danos materiais causados por crimes contra o patrimônio e disciplinar sua execução.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2649558"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 36430874.92,
+        "valor": 36433874.92,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 36.430.874,92 pagos (inclui restos a pagar) de R$ 37.261.536,70 empenhados em 13 emendas de 2025; 41,7% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 79,
+        "detalhe": "R$ 36.433.874,92 pagos (inclui restos a pagar) de R$ 37.261.536,70 empenhados em 13 emendas de 2025; 41,7% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 75,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2759",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37261536.7,
         "transferenciasEspeciaisPct": 41.7,
@@ -87615,7 +87714,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/160640",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 474819.56,
         "tetoAnual": 502638.12,
@@ -87643,7 +87742,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -87655,7 +87754,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002542007",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -87665,7 +87764,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "MG",
       "idOficial": "160640",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -88083,7 +88182,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -88091,7 +88190,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO ESTADUAL",
       "uf": "BA",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -88132,8 +88231,8 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 46.024,88",
-      "spendingCeapMonthlyNum": 46024.88,
+      "spendingCeapMonthly": "R$ 46.016,38",
+      "spendingCeapMonthlyNum": 46016.38,
       "limitCeapMonthly": "R$ 44.804,65",
       "limitCeapMonthlyNum": 44804.65,
       "spendingPercentage": 100,
@@ -88147,8 +88246,8 @@ var candidatesData = _root.candidatesData = [
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 552298.55,
-        "notasFiscais": 361,
+        "totalAno": 552196.55,
+        "notasFiscais": 362,
         "mesesComDespesa": 12,
         "tetoMensalUF": 44804.65,
         "maioresDespesas": [
@@ -88162,10 +88261,10 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 105187.33
+            "valor": 105085.33
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/80815"
       }
@@ -88524,9 +88623,9 @@ var candidatesData = _root.candidatesData = [
     "dataVerification": {
       "fonte": "Câmara dos Deputados",
       "idOficial": "80815",
-      "nomeParlamentar": "Léo Prates",
-      "verificadoEm": "2026-10-10",
-      "situacao": "Licença",
+      "nomeParlamentar": "Leo Prates",
+      "verificadoEm": "2026-12-20",
+      "situacao": "Exercício",
       "campos": [
         "identidade",
         "foto",
@@ -88543,7 +88642,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/80815/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -88556,15 +88655,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 75,
+        "valor": 77,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "75 proposições (70 PL, 5 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "detalhe": "77 proposições (72 PL, 5 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
         "percentil": 85,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=80815",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -88579,6 +88678,22 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "5779",
+            "ano": 2026,
+            "ementa": "Institui diretrizes nacionais para a valorização dos Agentes de Proteção da Infância e da Juventude e estabelece princípios para o reconhecimento, a capacitação e o apoio ao exercício de suas atividades.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2651186"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5778",
+            "ano": 2026,
+            "ementa": "Dispõe sobre a obrigatoriedade da presença de Agentes de Proteção da Infância e Juventude em eventos públicos de grande porte, estabelece medidas de prevenção à violação dos direitos de crianças e adolescentes e dá outras providências.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2651185"
+          },
+          {
+            "sigla": "PL",
             "numero": "2021",
             "ano": 2026,
             "ementa": "Dispõe sobre a regulamentação do downgrade operacional (substituição de aeronaves por capacidade inferior) em rotas regionais consolidadas e dá outras providências",
@@ -88590,38 +88705,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "1879",
             "ano": 2026,
             "ementa": "Dispõe sobre a proibição de cobrança de tarifa do Sistema Kiss & Fly e de estacionamento em áreas de embarque/desembarque para motoristas de aplicativos em aeroportos, e dá outras providências.",
-            "situacao": "Pronta para Pauta",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2617082"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente - ECA), para incluir a prática de atos de extrema crueldade ou violência grave contra animais como hipótese de internação",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2599937"
-          },
-          {
-            "sigla": "PL",
-            "numero": "6398",
-            "ano": 2025,
-            "ementa": "Propõe a implantação da tecnologia “Botão do Pânico” nas unidades de saúde públicas ou conveniadas",
-            "situacao": "Tramitando em Conjunto",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2596427"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 28485194.73,
+        "valor": 30434801.59,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 28.485.194,73 pagos (inclui restos a pagar) de R$ 36.380.348,44 empenhados em 15 emendas de 2025; 7,42% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 16,
+        "detalhe": "R$ 30.434.801,59 pagos (inclui restos a pagar) de R$ 36.380.348,44 empenhados em 15 emendas de 2025; 7,42% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 23,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4408",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36380348.44,
         "transferenciasEspeciaisPct": 7.42,
@@ -88629,17 +88728,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 102.72,
+        "valor": 102.7,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 552.298,55 gastos de um teto anual de R$ 537.655,80 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 552.196,55 gastos de um teto anual de R$ 537.655,80 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 8,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/80815",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 552298.55,
+        "totalAno": 552196.55,
         "tetoAnual": 537655.8,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -88664,8 +88763,8 @@ var candidatesData = _root.candidatesData = [
         "aiSummary",
         "parliamentaryAmendments"
       ],
-      "status": "licenciado",
-      "atualizadoEm": "2026-10-10"
+      "status": "em_exercicio",
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -88677,17 +88776,17 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "50002532504",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BA"
     },
     "status": {
-      "situacao": "licenciado",
-      "mandatoAtual": "Deputado Federal (BA) — Licença",
+      "situacao": "em_exercicio",
+      "mandatoAtual": "Deputado Federal (BA)",
       "fonte": "Câmara dos Deputados",
       "cargo": "DEPUTADO FEDERAL",
       "uf": "BA",
       "idOficial": "80815",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -88761,7 +88860,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 32926
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204553"
       }
@@ -89121,7 +89220,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204553",
       "nomeParlamentar": "Pastor Sargento Isidório",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -89139,7 +89238,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204553/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -89152,58 +89251,58 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 58,
+        "valor": 62,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "58 proposições (58 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "detalhe": "62 proposições (62 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
         "percentil": 78,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204553",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PL",
+            "numero": "6269",
+            "ano": 2026,
+            "ementa": "Altera o Decreto-Lei nº 1.001, de 21 de outubro de 1969 (Código Penal Militar), para estabelecer limites à responsabilização penal decorrente da manifestação de pensamento e opinião dos militares e assegurar o exercício da liberdade de expressão, observados os princípios constitucionais da hierarquia e da disciplina militares.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2665088"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5908",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 5.700, de 1º de setembro de 1971, para incluir a expressão “Justiça Social” na inscrição da Bandeira Nacional.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2655540"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5887",
+            "ano": 2026,
+            "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para estabelecer garantias à intimidade, à dignidade e à integridade das mulheres submetidas à abordagem pessoal, disciplinando sua realização por agente do sexo feminino e as hipóteses excepcionais de execução por agente do sexo masculino.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2654802"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5777",
+            "ano": 2026,
+            "ementa": "Dispõe sobre a vedação à utilização de recursos públicos para contratação de artistas que promovam ofensas discriminatórias contra Estados ou regiões brasileiras, estimulem a hostilidade entre brasileiros ou atentem contra a unidade nacional.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2651158"
+          },
+          {
+            "sigla": "PL",
             "numero": "5078",
             "ano": 2026,
             "ementa": "Institui o Auxílio Emergencial às Famílias de Vítimas de Violência Urbana praticada por Agentes Públicos da União, dos Estados ou do Distrito Federal, destinado aos dependentes em situação de vulnerabilidade econômica, assegura a análise, a implantação e o primeiro pagamento no prazo de trinta dias contado do requerimento e regulamenta o art. 245 da Constituição Federal.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2643797"
-          },
-          {
-            "sigla": "PL",
-            "numero": "5074",
-            "ano": 2026,
-            "ementa": "Institui normas gerais de proteção econômica do militar dos Estados, do Distrito Federal e dos Territórios definitivamente incapacitado em decorrência do exercício da função ou em razão dela; Cria a complementação mensal dos proventos, para praças, equiparando a remuneração de referência do posto de capitão da respectiva instituição; para o oficial, equiparando a remuneração de referência do posto de coronel; com reforma as respectivas funções; altera o Decreto-Lei nº 667, de 2 de julho de 1969, e a Lei nº 14.751, de 12 de dezembro de 2023.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2643773"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3505",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, para instituir a Tarifa Social Institucional dos serviços públicos de abastecimento de água e esgotamento sanitário destinada aos templos de qualquer culto e às entidades privadas sem fins lucrativos que desenvolvam atividades de relevante interesse social para conceder desconto mínimo de cinquenta por cento incidente sobre as tarifas de abastecimento de água e esgotamento sanitário.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2637475"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3504",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 11.445, de 5 de janeiro de 2007, para instituir a Política Nacional de Modicidade Tarifária dos Serviços de Esgotamento Sanitário, estabelecer o teto nacional de referência correspondente a 30% da tarifa de abastecimento de água, fortalecer a transparência regulatória, assegurar a proporcionalidade da cobrança e proteger os direitos dos usuários dos serviços públicos de saneamento básico.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2637474"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3113",
-            "ano": 2026,
-            "ementa": "Institui o Programa Nacional Parlamento Inclusivo, destinado à promoção da participação de pessoas com deficiência nas estruturas legislativas da União, dos Estados, do Distrito Federal e dos Municípios, e dá outras providências.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2632434"
           }
         ],
         "tamanhoGrupo": 105
@@ -89217,7 +89316,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204553",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 129519.91,
         "tetoAnual": 537655.8,
@@ -89229,11 +89328,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 37.221.007,70 pagos (inclui restos a pagar) de R$ 37.275.983,06 empenhados em 3 emendas de 2025; 49,06% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 94,
+        "percentil": 93,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4166",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275983.06,
         "transferenciasEspeciaisPct": 49.06,
@@ -89261,7 +89360,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -89273,7 +89372,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "50002534737",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BA"
     },
     "status": {
@@ -89283,7 +89382,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "BA",
       "idOficial": "204553",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -89701,7 +89800,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Estadual",
@@ -89713,7 +89812,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "50002535069",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BA"
     },
     "status": {
@@ -89722,7 +89821,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO ESTADUAL",
       "uf": "BA",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -90140,7 +90239,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -90152,7 +90251,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "60002536977",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/CE"
     },
     "status": {
@@ -90161,7 +90260,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO ESTADUAL",
       "uf": "CE",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -90219,7 +90318,7 @@ var candidatesData = _root.candidatesData = [
         "mesesComDespesa": 0,
         "tetoMensalUF": 48245.57,
         "maioresDespesas": [],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/226075"
       }
@@ -90579,7 +90678,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "226075",
       "nomeParlamentar": "Priscila Costa",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -90589,15 +90688,15 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "producaoLegislativa": {
-        "valor": 11,
+        "valor": 16,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "11 proposições (11 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 22,
+        "detalhe": "16 proposições (16 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 23,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=226075",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -90612,35 +90711,35 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
-            "numero": "5224",
-            "ano": 2023,
-            "ementa": "Institui a Política Nacional de Proteção Institucional à Criança e ao Adolescente - PPCA e dá outras providências.",
-            "situacao": "Aguardando Apreciação pelo Senado Federal",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2399581"
+            "numero": "6092",
+            "ano": 2026,
+            "ementa": "Dispõe sobre a proibição da ocultação facial em espaços públicos e locais abertos ao público, estabelece medidas destinadas à segurança pública, à identificação pessoal e à proteção da liberdade individual e dá outras providências.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2661874"
           },
           {
             "sigla": "PL",
-            "numero": "5222",
-            "ano": 2023,
-            "ementa": "Altera o art. 140, do Decreto-Lei nº 2.848, de 1940 (Código Penal).",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2399579"
+            "numero": "6091",
+            "ano": 2026,
+            "ementa": "Institui o Plano Nacional de Combate ao Analfabetismo Funcional, estabelece diretrizes para a prevenção e a recuperação de defasagens em leitura, escrita e matemática e altera a Lei nº 9.394, de 20 de dezembro de 1996.",
+            "situacao": "Aguardando Chancela e Publicação do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2661873"
           },
           {
             "sigla": "PL",
-            "numero": "5219",
-            "ano": 2023,
-            "ementa": "Dispõe sobre inclusão de amparo ao idoso no quesito de novas tecnologias.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2399574"
+            "numero": "6090",
+            "ano": 2026,
+            "ementa": "Altera a Lei de Migração para instituir termo de ciência e compromisso no ingresso de estrangeiros e disciplinar os efeitos da recusa de registro.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2661872"
           },
           {
             "sigla": "PL",
-            "numero": "5218",
-            "ano": 2023,
-            "ementa": "Altera os artigos 22, 181 e 269 do código de Trânsito Brasileiro.",
-            "situacao": "Arquivada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2399560"
+            "numero": "6089",
+            "ano": 2026,
+            "ementa": "Institui o Dia Nacional de Proteção das Mulheres contra a Violência Praticada em Nome da Sharia.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2661871"
           }
         ],
         "tamanhoGrupo": 105
@@ -90654,7 +90753,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/226075",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 0,
         "tetoAnual": 578946.84,
@@ -90681,7 +90780,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -90693,7 +90792,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "60002536974",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/CE"
     },
     "status": {
@@ -90703,7 +90802,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "CE",
       "idOficial": "226075",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -90744,8 +90843,8 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 49.141,90",
-      "spendingCeapMonthlyNum": 49141.9,
+      "spendingCeapMonthly": "R$ 48.913,31",
+      "spendingCeapMonthlyNum": 48913.31,
       "limitCeapMonthly": "R$ 48.245,57",
       "limitCeapMonthlyNum": 48245.57,
       "spendingPercentage": 100,
@@ -90759,8 +90858,8 @@ var candidatesData = _root.candidatesData = [
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 589702.81,
-        "notasFiscais": 252,
+        "totalAno": 586959.72,
+        "notasFiscais": 257,
         "mesesComDespesa": 12,
         "tetoMensalUF": 48245.57,
         "maioresDespesas": [
@@ -90770,14 +90869,14 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 92362.68
+            "valor": 89619.59
           },
           {
             "tipo": "COMBUSTÍVEIS E LUBRIFICANTES.",
             "valor": 65642.39
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204488"
       }
@@ -91190,7 +91289,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204488",
       "nomeParlamentar": "Célio Studart",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -91208,7 +91307,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204488/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -91221,58 +91320,58 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 114,
+        "valor": 122,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "114 proposições (109 PL, 5 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "detalhe": "122 proposições (116 PL, 6 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
         "percentil": 95,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204488",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
-            "sigla": "PL",
-            "numero": "3780",
+            "sigla": "PLP",
+            "numero": "331",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 9.294, de 15 de julho de 1996, para estabelecer restrições à publicidade de plataformas digitais destinadas à exploração comercial de conteúdo sexualmente explícito e à intermediação de serviços de natureza sexual, e altera a Lei nº 14.597, de 14 de junho de 2023 (Lei Geral do Esporte), para vedar patrocínios dessa natureza no âmbito esportivo.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2640399"
+            "ementa": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para vedar a opção pelo Simples Nacional e pelo regime do Microempreendedor Individual à pessoa jurídica e ao empresário que exerçam atividade de criação de animais domésticos de estimação para comercialização. (Pacote Antivenda de Animais)",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2662103"
           },
           {
             "sigla": "PL",
-            "numero": "3704",
+            "numero": "6096",
             "ano": 2026,
-            "ementa": "Altera a Lei nº 14.790, de 29 de dezembro de 2023, para proibir a veiculação de publicidade exterior e em espaços públicos de plataformas de apostas de quota fixa (“bets”) em todo o território nacional, e dá outras providências.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2639634"
+            "ementa": "Proíbe a venda de animais domésticos de estimação em plataformas digitais de terceiros, por pessoa física e em vias públicas, feiras e eventos, disciplina a atividade do criador comercial, estabelece obrigações para provedores de aplicações de internet e dá outras providências. (Pacote Antivenda de Animais)",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2662098"
           },
           {
             "sigla": "PL",
-            "numero": "3232",
+            "numero": "5956",
             "ano": 2026,
-            "ementa": "Institui a Política Nacional de Fiscalização Aérea Remota para a Proteção Animal, de adesão voluntária pelos Estados, pelo Distrito Federal e pelos Municípios, com o objetivo de prevenir e combater os maus-tratos a animais mediante o uso de aeronaves não tripuladas e tecnologias de sensoriamento remoto.",
+            "ementa": "Altera a Lei nº 9.294, de 15 de julho de 1996, para tornar obrigatória, nas embalagens de produtos fumígenos derivados do tabaco, advertência sanitária sobre os danos da exposição à fumaça e aos resíduos do tabaco à saúde dos animais domésticos.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2659237"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5666",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, que institui a Política Nacional de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista, para dispor sobre a atenção às especificidades de meninas e mulheres com Transtorno do Espectro Autista.",
             "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2634537"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2648942"
           },
           {
             "sigla": "PL",
-            "numero": "710",
+            "numero": "5665",
             "ano": 2026,
-            "ementa": "Altera a Lei 9.605, de 12 de fevereiro de 1998, para tipificar o crime de participação, organização e transmissão, por meio de redes sociais ou comunidades virtuais, de atos de crueldade, abusos ou maus-tratos contra animais.",
+            "ementa": "Dispõe sobre a retenção da restituição do Imposto sobre a Renda da Pessoa Física que seja devedor de alimentos e sua destinação ao pagamento do débito alimentar, e altera a Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).",
             "situacao": "Tramitando em Conjunto",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2604178"
-          },
-          {
-            "sigla": "PL",
-            "numero": "389",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para permitir a aplicação da medida de internação em casos de atos infracionais análogos ao crime de maus-tratos aos animais, quando praticados com requintes de crueldade.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2601416"
+            "url": "https://www.camara.leg.br/propostas-legislativas/2648941"
           }
         ],
         "tamanhoGrupo": 105
@@ -91282,11 +91381,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 36.555.059,54 pagos (inclui restos a pagar) de R$ 36.713.838,54 empenhados em 5 emendas de 2025; 43,25% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 80,
+        "percentil": 78,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3936",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 36713838.54,
         "transferenciasEspeciaisPct": 43.25,
@@ -91294,17 +91393,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 101.86,
+        "valor": 101.38,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 589.702,81 gastos de um teto anual de R$ 578.946,84 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 11,
+        "detalhe": "R$ 586.959,72 gastos de um teto anual de R$ 578.946,84 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 13,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204488",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 589702.81,
+        "totalAno": 586959.72,
         "tetoAnual": 578946.84,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -91330,7 +91429,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -91342,7 +91441,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "60002537016",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/CE"
     },
     "status": {
@@ -91352,7 +91451,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "CE",
       "idOficial": "204488",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -91361,7 +91460,7 @@ var candidatesData = _root.candidatesData = [
     "ballotName": "Eunício Oliveira",
     "party": "MDB",
     "number": "1515",
-    "position": "Deputado Federal",
+    "position": "Ex-Deputado Federal (falecido)",
     "state": "CE",
     "city": "Lavras da Mangabeira, CE",
     "age": 73,
@@ -91426,7 +91525,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 4930.09
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/74454"
       }
@@ -91786,8 +91885,8 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "74454",
       "nomeParlamentar": "Eunício Oliveira",
-      "verificadoEm": "2026-10-10",
-      "situacao": "Exercício",
+      "verificadoEm": "2026-12-20",
+      "situacao": "Vacância",
       "campos": [
         "identidade",
         "foto",
@@ -91804,7 +91903,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/74454/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 79,
@@ -91825,7 +91924,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=74454",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -91862,11 +91961,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 37.026.587,36 pagos (inclui restos a pagar) de R$ 37.198.966,36 empenhados em 4 emendas de 2025; 46,34% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 89,
+        "percentil": 86,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3520",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37198966.36,
         "transferenciasEspeciaisPct": 46.34,
@@ -91882,7 +91981,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/74454",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 387830.25,
         "tetoAnual": 578946.84,
@@ -91909,18 +92008,23 @@ var candidatesData = _root.candidatesData = [
         "aiSummary",
         "parliamentaryAmendments"
       ],
-      "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "status": "falecido",
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
-      "situacao": "em_exercicio",
-      "mandatoAtual": "Deputado Federal (CE)",
-      "fonte": "Câmara dos Deputados",
-      "cargo": "DEPUTADO FEDERAL",
-      "uf": "CE",
-      "idOficial": "74454",
-      "verificadoEm": "2026-10-10"
-    }
+      "situacao": "falecido",
+      "mandatoAtual": "Falecido em 29/11/2026",
+      "fonte": "Wikidata (secundária, P570)",
+      "dataObito": "2026-11-29",
+      "verificadoEm": "2026-12-20"
+    },
+    "reviewAlerts": [
+      {
+        "tipo": "obito",
+        "mensagem": "Wikidata registra óbito em 2026-11-29. Perfil marcado como falecido; confirmar.",
+        "fonte": "https://www.wikidata.org/wiki/Q10278234"
+      }
+    ]
   },
   {
     "id": "cand-ney-leprevost",
@@ -92337,7 +92441,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Estadual",
@@ -92349,7 +92453,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "160002547552",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PR"
     },
     "status": {
@@ -92358,7 +92462,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO ESTADUAL",
       "uf": "PR",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -92783,7 +92887,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Estadual",
@@ -92795,7 +92899,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "160002533451",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PR"
     },
     "status": {
@@ -92804,7 +92908,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO ESTADUAL",
       "uf": "PR",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -93222,7 +93326,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -93234,7 +93338,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "160002542296",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PR"
     },
     "status": {
@@ -93244,7 +93348,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "VEREADOR",
       "uf": "PR",
       "municipio": "Curitiba",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -93662,7 +93766,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Estadual",
@@ -93674,7 +93778,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "170002533345",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PE"
     },
     "status": {
@@ -93683,7 +93787,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO ESTADUAL",
       "uf": "PE",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -93724,12 +93828,12 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 47.145,23",
-      "spendingCeapMonthlyNum": 47145.23,
+      "spendingCeapMonthly": "R$ 46.910,18",
+      "spendingCeapMonthlyNum": 46910.18,
       "limitCeapMonthly": "R$ 47.470,60",
       "limitCeapMonthlyNum": 47470.6,
       "spendingPercentage": 99,
-      "savedCeapTotal": "R$ 3.904,48",
+      "savedCeapTotal": "R$ 6.725,02",
       "civicConversion": {
         "costPerMinute": "R$ 0,34 / min",
         "costPerCitizen": "R$ 0,003 / ano",
@@ -93739,8 +93843,8 @@ var candidatesData = _root.candidatesData = [
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 565742.72,
-        "notasFiscais": 645,
+        "totalAno": 562922.18,
+        "notasFiscais": 647,
         "mesesComDespesa": 12,
         "tetoMensalUF": 47470.6,
         "maioresDespesas": [
@@ -93754,10 +93858,10 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 116559.18
+            "valor": 113738.64
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220667"
       }
@@ -94117,7 +94221,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220667",
       "nomeParlamentar": "Pedro Campos",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -94135,7 +94239,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220667/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -94148,15 +94252,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 33,
+        "valor": 34,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "33 proposições (32 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 55,
+        "detalhe": "34 proposições (33 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
+        "percentil": 54,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220667",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -94171,10 +94275,18 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "sigla": "PL",
+            "numero": "5550",
+            "ano": 2026,
+            "ementa": "Dispõe sobre a disponibilização e a utilização de canais institucionais de comunicação e sobre o registro das informações produzidas ou recebidas no exercício da função pública, no âmbito dos Poderes da União, do Tribunal de Contas da União, do Ministério Público da União e da Defensoria Pública da União.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2647501"
+          },
+          {
+            "sigla": "PL",
             "numero": "5511",
             "ano": 2026,
             "ementa": "Confere ao Município de Nazaré da Mata, no Estado de Pernambuco, o título de Capital Nacional do Maracatu de Baque Solto.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2647281"
           },
           {
@@ -94182,7 +94294,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5510",
             "ano": 2026,
             "ementa": "Altera a Lei nº 12.212, de 20 de janeiro de 2010, para ampliar a faixa de consumo com desconto integral da Tarifa Social de Energia Elétrica em razão do uso de equipamentos necessários a tratamento de saúde no domicílio.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2647280"
           },
           {
@@ -94190,30 +94302,22 @@ var candidatesData = _root.candidatesData = [
             "numero": "5238",
             "ano": 2026,
             "ementa": "Institui a Política Nacional de Internacionalização da Educação Pública e cria o Programa Nacional Ganhe o Mundo.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2645036"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4730",
-            "ano": 2026,
-            "ementa": "Institui o Programa Envelhecer nos Territórios e o Programa Viva Mais Cidadania, voltados à promoção e proteção dos direitos humanos das pessoas idosas, e dá outras providências.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2641425"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 35211246.99,
+        "valor": 35497943.99,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 35.211.246,99 pagos (inclui restos a pagar) de R$ 37.273.657,62 empenhados em 17 emendas de 2025; 6,84% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 63,
+        "detalhe": "R$ 35.497.943,99 pagos (inclui restos a pagar) de R$ 37.273.657,62 empenhados em 17 emendas de 2025; 6,84% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 59,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4447",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37273657.62,
         "transferenciasEspeciaisPct": 6.84,
@@ -94221,17 +94325,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 99.31,
+        "valor": 98.82,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 565.742,72 gastos de um teto anual de R$ 569.647,20 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 34,
+        "detalhe": "R$ 562.922,18 gastos de um teto anual de R$ 569.647,20 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 35,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220667",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 565742.72,
+        "totalAno": 562922.18,
         "tetoAnual": 569647.2,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -94257,7 +94361,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -94269,7 +94373,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "170002540301",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PE"
     },
     "status": {
@@ -94279,7 +94383,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PE",
       "idOficial": "220667",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -94353,7 +94457,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 71661.06
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220668"
       }
@@ -94713,7 +94817,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220668",
       "nomeParlamentar": "Maria Arraes",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -94731,7 +94835,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220668/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -94748,11 +94852,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "39 proposições (39 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
-        "percentil": 62,
+        "percentil": 61,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220668",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 2,
         "periodo": "2023-02-01 a hoje",
@@ -94778,7 +94882,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5521",
             "ano": 2026,
             "ementa": "Institui o Programa Nacional eMulti Escola.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2647299"
           },
           {
@@ -94786,7 +94890,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "5422",
             "ano": 2026,
             "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, para dispor sobre a assistência suplementar de saúde no âmbito do Programa Pró-Vida, e a Lei nº 13.756, de 12 de dezembro de 2018, para disciplinar os limites e as condicionantes orçamentárias de aplicação dos recursos do Fundo Nacional de Segurança Pública (FNSP).",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646872"
           },
           {
@@ -94805,11 +94909,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 37.157.605,15 pagos (inclui restos a pagar) de R$ 37.275.984,15 empenhados em 8 emendas de 2025; 35,92% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 93,
+        "percentil": 91,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4422",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275984.15,
         "transferenciasEspeciaisPct": 35.92,
@@ -94825,7 +94929,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220668",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 527635.37,
         "tetoAnual": 569647.2,
@@ -94853,7 +94957,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Estadual",
@@ -94865,7 +94969,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "170002542896",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PE"
     },
     "status": {
@@ -94875,7 +94979,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "PE",
       "idOficial": "220668",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -95293,7 +95397,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -95305,7 +95409,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "210002533002",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RS"
     },
     "status": {
@@ -95314,7 +95418,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO ESTADUAL",
       "uf": "RS",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -95759,7 +95863,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Estadual",
@@ -95771,7 +95875,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "210002535685",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RS"
     },
     "status": {
@@ -95781,7 +95885,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "VEREADOR",
       "uf": "RS",
       "municipio": "Porto Alegre",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -96199,7 +96303,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -96211,7 +96315,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "210002534664",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RS"
     },
     "status": {
@@ -96221,7 +96325,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "VEREADOR",
       "uf": "RS",
       "municipio": "Porto Alegre",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -96615,7 +96719,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governador",
@@ -96627,19 +96731,19 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "40002536086",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/AM"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Ex-Prefeito de Manaus (AM): deixou o cargo para disputar Governador em 2026 (desincompatibilização, CF art. 14 §6)",
       "fonte": "TSE 2024 + TSE 2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
         "tipo": "cargo_atual",
-        "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"prefeito de Manaus\".",
+        "mensagem": "Sem mandato pelas fontes primárias, mas Wikidata indica \"Deputado estadual de Manaus\".",
         "fonte": "https://www.wikidata.org/wiki/Q10264374"
       }
     ]
@@ -96711,7 +96815,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 6.85
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220715"
       }
@@ -97124,7 +97228,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220715",
       "nomeParlamentar": "Amom Mandel",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -97142,7 +97246,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220715/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -97155,25 +97259,41 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 1220,
+        "valor": 1222,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "1220 proposições (1205 PL, 15 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "detalhe": "1222 proposições (1206 PL, 16 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
         "percentil": 100,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220715",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PLP",
+            "numero": "341",
+            "ano": 2026,
+            "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para instituir mecanismos de revisão, redução e controle das despesas administrativas da União, com estabelecimento de metas de economia fiscal e racionalização do gasto público.",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2663719"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5817",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 14.133, de 1º de abril de 2021, para estabelecer requisitos de planejamento, necessidade funcional, economicidade e transparência nas contratações públicas que envolvam equipamentos eletrônicos destinados ao uso institucional.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2652676"
+          },
+          {
+            "sigla": "PLP",
             "numero": "231",
             "ano": 2026,
             "ementa": "Altera a Lei Complementar nº 224, de 26 de dezembro de 2025, para excluir da redução linear de incentivos e benefícios federais de natureza tributária a redução a 0 (zero) das alíquotas da Contribuição para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público (Contribuição para o PIS/Pasep) e da Contribuição para o Financiamento da Seguridade Social (Cofins) de que trata o art. 2º da Lei nº 10.996, de 15 de dezembro de 2004, aplicável às operações destinadas à Zona Franca de Manaus.",
-            "situacao": "Aguardando Autorização do Despacho",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2642191"
           },
           {
@@ -97181,7 +97301,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "4875",
             "ano": 2026,
             "ementa": "Cria a Política Nacional de Apoio à Autorregulação Emocional e ao Desenvolvimento de Habilidades Sociais na Educação Básica.",
-            "situacao": "Aguardando Autorização do Despacho",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2641903"
           },
           {
@@ -97191,22 +97311,6 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Altera a Lei Complementar n° 101, de 4 de maio de 2000, para determinar que o Relatório Resumido da Execução Orçamentária contenha demonstrativo específico sobre a execução de despesas destinadas a programas de transferência de renda e de segurança alimentar e nutricional.",
             "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Autorização)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2641439"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4738",
-            "ano": 2026,
-            "ementa": "Altera o art. 4º da Lei n° 12.188, de 11 de janeiro de 2010, para incluir objetivo na Política Nacional de Assistência Técnica e Extensão Rural para a Agricultura Familiar e Reforma Agrária (Pnater) voltado ao fomento da autonomia econômica e produtiva de mulheres negras agricultoras familiares, mulheres quilombolas e mulheres integrantes de povos e comunidades tradicionais.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2641438"
-          },
-          {
-            "sigla": "PL",
-            "numero": "4737",
-            "ano": 2026,
-            "ementa": "Altera a Lei n° 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para estabelecer diretrizes de prevenção ao desaparecimento de crianças e adolescentes durante festivais populares, eventos culturais, religiosos, esportivos e demais eventos de grande porte realizados em espaços públicos.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2641436"
           }
         ],
         "tamanhoGrupo": 105
@@ -97216,11 +97320,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 26.297.866,24 pagos (inclui restos a pagar) de R$ 37.154.804,72 empenhados em 17 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 12,
+        "percentil": 9,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4299",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37154804.72,
         "transferenciasEspeciaisPct": 0,
@@ -97236,7 +97340,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220715",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 101745.77,
         "tetoAnual": 592367.04,
@@ -97264,19 +97368,19 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
       "uf": "AM",
       "numero": "1000",
       "partido": "REPUBLICANOS",
-      "situacaoTurno": "#NULO",
+      "situacaoTurno": "ELEITO POR QP",
       "turno": 1,
       "sqCandidato": "40002533207",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/AM"
     },
     "status": {
@@ -97286,7 +97390,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "AM",
       "idOficial": "220715",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -97334,12 +97438,12 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 48.335,19",
-      "spendingCeapMonthlyNum": 48335.19,
+      "spendingCeapMonthly": "R$ 48.121,21",
+      "spendingCeapMonthlyNum": 48121.21,
       "limitCeapMonthly": "R$ 49.363,92",
       "limitCeapMonthlyNum": 49363.92,
-      "spendingPercentage": 98,
-      "savedCeapTotal": "R$ 12.344,72",
+      "spendingPercentage": 97,
+      "savedCeapTotal": "R$ 14.912,49",
       "civicConversion": {
         "costPerMinute": "R$ 0,35 / min",
         "costPerCitizen": "R$ 0,003 / ano",
@@ -97349,14 +97453,14 @@ var candidatesData = _root.candidatesData = [
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 580022.32,
-        "notasFiscais": 301,
+        "totalAno": 577454.55,
+        "notasFiscais": 304,
         "mesesComDespesa": 12,
         "tetoMensalUF": 49363.92,
         "maioresDespesas": [
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 294305.76
+            "valor": 291737.99
           },
           {
             "tipo": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
@@ -97367,7 +97471,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 99000
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204572"
       }
@@ -97727,7 +97831,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204572",
       "nomeParlamentar": "Capitão Alberto Neto",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -97745,7 +97849,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204572/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -97758,15 +97862,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 133,
+        "valor": 135,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "133 proposições (130 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
+        "detalhe": "135 proposições (131 PL, 4 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 2 transformadas em norma jurídica.",
         "percentil": 97,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204572",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 2,
         "periodo": "2023-02-01 a hoje",
@@ -97788,28 +97892,28 @@ var candidatesData = _root.candidatesData = [
             "url": "https://www.camara.leg.br/propostas-legislativas/2362595"
           },
           {
+            "sigla": "PLP",
+            "numero": "356",
+            "ano": 2026,
+            "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, e a Lei Complementar nº 227, de 13 de janeiro de 2026, para extinguir o mecanismo de recolhimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS) na liquidação financeira da transação (split payment).",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2666851"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5878",
+            "ano": 2026,
+            "ementa": "Altera a Lei n° 14.238, de 19 de dezembro de 2021, o Estatuto da Pessoa com Câncer, para instituir a Carteira Nacional Digital de Identificação da Pessoa com Câncer, expedida gratuitamente pela direção única, no âmbito da União, do Sistema Único de Saúde, e integrada às plataformas digitais oficiais do Poder Público.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2654503"
+          },
+          {
             "sigla": "PL",
             "numero": "5534",
             "ano": 2026,
             "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para prever a notificação de atos processuais ao cônjuge, companheiro, ascendente, descendente ou irmão da ofendida na impossibilidade de sua notificação pessoal.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2647323"
-          },
-          {
-            "sigla": "PL",
-            "numero": "5475",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 8.080, de 19 de setembro de 1990, para especificar ações de telessaúde na assistência às pessoas com doenças raras.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2647149"
-          },
-          {
-            "sigla": "PL",
-            "numero": "5226",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 15.476, de 23 de julho de 2026, para explicitar ações de atenção à saúde da pessoa idosa entre as iniciativas consideradas para a concessão do título Cidade Amiga do Idoso.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2644881"
           }
         ],
         "tamanhoGrupo": 105
@@ -97819,11 +97923,11 @@ var candidatesData = _root.candidatesData = [
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
         "detalhe": "R$ 37.148.744,15 pagos (inclui restos a pagar) de R$ 37.275.983,15 empenhados em 4 emendas de 2025; 48,76% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 92,
+        "percentil": 90,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3926",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275983.15,
         "transferenciasEspeciaisPct": 48.76,
@@ -97831,17 +97935,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 97.92,
+        "valor": 97.48,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 580.022,32 gastos de um teto anual de R$ 592.367,04 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 40,
+        "detalhe": "R$ 577.454,55 gastos de um teto anual de R$ 592.367,04 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 43,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204572",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 580022.32,
+        "totalAno": 577454.55,
         "tetoAnual": 592367.04,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -97867,7 +97971,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -97879,7 +97983,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "40002542686",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/AM"
     },
     "status": {
@@ -97889,7 +97993,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "AM",
       "idOficial": "204572",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -98295,7 +98399,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "4994",
       "nomeParlamentar": "Eduardo Braga",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -98304,39 +98408,47 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 38.71,
+        "valor": 44.12,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 36 de 93 votações nominais do Plenário em 2025; 22 ausências justificadas (licença, missão, atividade parlamentar), 35 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 12,
+        "detalhe": "Votou em 45 de 102 votações nominais do Plenário em 2025; 22 ausências justificadas (licença, missão, atividade parlamentar), 35 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 14,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=4994",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 36,
+          "listadas": 102,
+          "votou": 45,
           "justif": 22,
           "naoComp": 0,
           "presenteSemVoto": 35
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
-        "valor": 28,
+        "valor": 29,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "28 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 52,
+        "detalhe": "29 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 50,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/4994",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "6074",
+            "ano": 2026,
+            "ementa": "Altera o art. 134 da Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para limitar a responsabilidade do antigo proprietário por infrações cometidas após a entrega comprovada do veículo e tornar automática a comunicação da alienação.",
+            "situacao": "AGUARDANDO RECEBIMENTO DE EMENDAS",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176714"
+          },
           {
             "sigla": "PL",
             "numero": "3624",
@@ -98350,7 +98462,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "205",
             "ano": 2026,
             "ementa": "Dispõe sobre incentivos não financeiros à capilarização da atuação da Defensoria Pública e da advocacia dativa.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175121"
           },
           {
@@ -98358,7 +98470,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3572",
             "ano": 2026,
             "ementa": "Estabelece normas gerais para a atuação de fintechs e para a regulação proporcional de serviços financeiros digitais, e dá outras providências.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "MATÉRIA COM A RELATORIA",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175052"
           },
           {
@@ -98366,19 +98478,11 @@ var candidatesData = _root.candidatesData = [
             "numero": "3573",
             "ano": 2026,
             "ementa": "Altera o Decreto-Lei n° 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para dispor sobre a assistência jurídica qualificada à mulher vítima de violência doméstica e familiar.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175054"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3579",
-            "ano": 2026,
-            "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para prever mecanismos de promoção da autonomia econômica de mulheres em situação de violência doméstica e familiar, inclusive por meio de reserva de vagas em contratações públicas.",
-            "situacao": "AGUARDANDO DESPACHO",
-            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175065"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
         "valor": 68539715,
@@ -98389,12 +98493,12 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2909",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68539715,
         "transferenciasEspeciaisPct": 0,
         "codigoAutor": "2909",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -98417,7 +98521,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -98429,7 +98533,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "40002531447",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/AM"
     },
     "status": {
@@ -98439,7 +98543,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "AM",
       "idOficial": "4994",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -98910,7 +99014,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -98922,14 +99026,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "90002542618",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/GO"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -99347,7 +99451,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -99359,7 +99463,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "90002542626",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/GO"
     },
     "status": {
@@ -99369,7 +99473,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "VEREADOR",
       "uf": "GO",
       "municipio": "Goiânia",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -99598,7 +99702,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Estadual",
@@ -99610,7 +99714,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002536384",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -99620,7 +99724,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "VEREADOR",
       "uf": "SP",
       "municipio": "Praia Grande",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -99659,20 +99763,20 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 31.122,53",
-      "spendingCeapMonthlyNum": 31122.53,
+      "spendingCeapMonthly": "R$ 31.064,04",
+      "spendingCeapMonthlyNum": 31064.04,
       "limitCeapMonthly": "R$ 46.737,90",
       "limitCeapMonthlyNum": 46737.9,
-      "spendingPercentage": 67,
-      "savedCeapTotal": "R$ 187.384,49",
+      "spendingPercentage": 66,
+      "savedCeapTotal": "R$ 188.086,28",
       "iprSevero": 72,
       "custoMinuto": "R$ 0,16 / min",
       "iprJustification": "Mandato parlamentar de alta intensidade executiva na Mesa Diretora da Câmara dos Deputados.",
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 373470.31,
-        "notasFiscais": 261,
+        "totalAno": 372768.52,
+        "notasFiscais": 265,
         "mesesComDespesa": 12,
         "tetoMensalUF": 46737.9,
         "maioresDespesas": [
@@ -99686,10 +99790,10 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 80170.78
+            "valor": 79469.03
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/160541"
       }
@@ -99862,7 +99966,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "160541",
       "nomeParlamentar": "Arthur Lira",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -99880,7 +99984,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=160541",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -99897,15 +100001,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 14858962.71,
+        "valor": 17129686.88,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 14.858.962,71 pagos (inclui restos a pagar) de R$ 37.251.047,39 empenhados em 5 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "detalhe": "R$ 17.129.686,88 pagos (inclui restos a pagar) de R$ 37.251.047,39 empenhados em 5 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
         "percentil": 1,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2726",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37251047.39,
         "transferenciasEspeciaisPct": 0,
@@ -99913,17 +100017,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 66.59,
+        "valor": 66.46,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 373.470,31 gastos de um teto anual de R$ 560.854,80 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "detalhe": "R$ 372.768,52 gastos de um teto anual de R$ 560.854,80 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
         "percentil": 85,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/160541",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 373470.31,
+        "totalAno": 372768.52,
         "tetoAnual": 560854.8,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -99937,7 +100041,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/160541/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -99971,7 +100075,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -99983,7 +100087,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "20002553272",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/AL"
     },
     "status": {
@@ -99993,7 +100097,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "AL",
       "idOficial": "160541",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -100216,7 +100320,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governador",
@@ -100228,14 +100332,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002549705",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -100457,7 +100561,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -100465,7 +100569,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "VICE PRESIDENTE",
       "uf": "BR",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -100696,7 +100800,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Presidente da República",
@@ -100708,14 +100812,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "280002553884",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/BR"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -100768,7 +100872,7 @@ var candidatesData = _root.candidatesData = [
         "mesesComDespesa": 0,
         "tetoMensalUF": 42837.33,
         "maioresDespesas": [],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220637"
       }
@@ -100941,7 +101045,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220637",
       "nomeParlamentar": "Marina Silva",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -100951,19 +101055,28 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "producaoLegislativa": {
-        "valor": 0,
+        "valor": 1,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "0 proposições (0 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 0,
+        "detalhe": "1 proposições (1 PL, 0 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 1,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220637",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
-        "destaques": [],
+        "destaques": [
+          {
+            "sigla": "PL",
+            "numero": "6479",
+            "ano": 2026,
+            "ementa": "Institui o Marco Legal da Emergência Climática; institui o Sistema Único de Segurança Climática — SUSC; dispõe sobre a mitigação, a adaptação, a ação antecipatória, o Estado de Emergência Climática e os Territórios de Insegurança Climática Estrutural; estabelece instrumentos especiais de contratação pública, planejamento territorial, financiamento e proteção financeira contra riscos climáticos; dispõe sobre infrações e sanções administrativas; altera as Leis nº 10.257, de 10 de julho de 2001, nº 12.187, de 29 de dezembro de 2009, nº 12.340, de 1º de dezembro de 2010, nº 12.608, de 10 de abril de 2012, e nº 14.133, de 1º de abril de 2021; e dá outras providências.",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2667627"
+          }
+        ],
         "tamanhoGrupo": 105
       },
       "cotaParlamentar": {
@@ -100975,7 +101088,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220637",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 0,
         "tetoAnual": 514047.96,
@@ -101003,7 +101116,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senadora",
@@ -101015,7 +101128,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002551501",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -101025,7 +101138,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SP",
       "idOficial": "220637",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
@@ -101246,7 +101359,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Senado Federal",
       "idOficial": "6341",
       "nomeParlamentar": "Hamilton Mourão",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": null,
       "campos": [
         "identidade",
@@ -101255,35 +101368,35 @@ var candidatesData = _root.candidatesData = [
     },
     "indicators": {
       "participacaoVotacoes": {
-        "valor": 86.02,
+        "valor": 87.25,
         "unidade": "%",
         "rotulo": "Participação em votações nominais",
-        "detalhe": "Votou em 80 de 93 votações nominais do Plenário em 2025; 8 ausências justificadas (licença, missão, atividade parlamentar), 5 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
-        "percentil": 69,
+        "detalhe": "Votou em 89 de 102 votações nominais do Plenário em 2025; 8 ausências justificadas (licença, missão, atividade parlamentar), 5 presente sem registrar voto, 0 sem justificativa. Não equivale a presença em sessão.",
+        "percentil": 75,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de votações nominais",
         "url": "https://legis.senado.leg.br/dadosabertos/votacao?ano=2025&codigoParlamentar=6341",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
-          "listadas": 93,
-          "votou": 80,
+          "listadas": 102,
+          "votou": 89,
           "justif": 8,
           "naoComp": 0,
           "presenteSemVoto": 5
         },
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "producaoLegislativa": {
         "valor": 25,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
         "detalhe": "25 proposições (PL, PLP e PEC) apresentadas como primeiro autor desde fev/2023; 1 transformada em norma jurídica.",
-        "percentil": 43,
+        "percentil": 41,
         "grupoComparacao": "Senadores",
         "fonte": "Senado Federal — dados abertos de processos legislativos",
         "url": "https://www25.senado.leg.br/web/senadores/senador/-/perfil/6341",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 1,
         "periodo": "2023-02-01 a hoje",
@@ -101301,7 +101414,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "123",
             "ano": 2026,
             "ementa": "Altera a Lei Complementar nº 187, de 16 de dezembro de 2021, para dispor sobre regime excepcional de manutenção da certificação de entidades beneficentes de saúde prestadoras de serviços ao Sistema Único de Saúde (SUS) em situações de impossibilidade temporária de comprovação de regularidade fiscal.",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173814"
           },
           {
@@ -101309,7 +101422,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "1143",
             "ano": 2026,
             "ementa": "Institui diretrizes para o tratamento diferenciado nas aquisições e contratações de bens e serviços estratégicos no âmbito do Sistema Único de Segurança Pública (SUSP) e cria a figura do Fornecedor Estratégico de Segurança Pública Nacional (FESPN).",
-            "situacao": "AGUARDANDO DESPACHO",
+            "situacao": "AGUARDANDO DESIGNAÇÃO DO RELATOR",
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/173049"
           },
           {
@@ -101329,23 +101442,23 @@ var candidatesData = _root.candidatesData = [
             "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/171556"
           }
         ],
-        "tamanhoGrupo": 22
+        "tamanhoGrupo": 23
       },
       "emendas": {
-        "valor": 62815604.28,
+        "valor": 63942518.7,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 62.815.604,28 pagos (inclui restos a pagar) de R$ 68.537.367,09 empenhados em 15 emendas de 2025; 34,38% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 45,
+        "detalhe": "R$ 63.942.518,70 pagos (inclui restos a pagar) de R$ 68.537.367,09 empenhados em 15 emendas de 2025; 34,38% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 43,
         "grupoComparacao": "Senadores",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4271",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 68537367.09,
         "transferenciasEspeciaisPct": 34.38,
         "codigoAutor": "4271",
-        "tamanhoGrupo": 21
+        "tamanhoGrupo": 22
       }
     },
     "dataQuality": {
@@ -101369,7 +101482,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "status": {
       "situacao": "em_exercicio",
@@ -101378,7 +101491,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "SENADOR",
       "uf": "RS",
       "idOficial": "6341",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -101602,7 +101715,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Governadora",
@@ -101614,7 +101727,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "170002537227",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/PE"
     },
     "status": {
@@ -101623,7 +101736,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "GOVERNADOR",
       "uf": "PE",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "indicators": {
       "gastoPessoal": {
@@ -101635,7 +101748,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Governadores",
         "fonte": "Tesouro Nacional — Siconfi, Relatório de Gestão Fiscal (Anexo 1)",
         "url": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_esfera=E&co_poder=E&id_ente=26",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "limiteLRF": 49,
         "idEnte": 26,
@@ -101692,7 +101805,7 @@ var candidatesData = _root.candidatesData = [
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
         "totalAno": 370221.1,
-        "notasFiscais": 502,
+        "notasFiscais": 503,
         "mesesComDespesa": 12,
         "tetoMensalUF": 45671.58,
         "maioresDespesas": [
@@ -101709,7 +101822,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 29355.22
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204369"
       }
@@ -101882,7 +101995,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204369",
       "nomeParlamentar": "Caroline de Toni",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -101900,7 +102013,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204369/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -101913,25 +102026,49 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 35,
+        "valor": 38,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "35 proposições (32 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 58,
+        "detalhe": "38 proposições (35 PL, 3 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 60,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204369",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PL",
+            "numero": "5634",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 15.434, de 16 de junho de 2026, para dispor sobre os efeitos dos atos emanados dos Sistemas Internacionais de Direitos Humanos no âmbito do Conselho Nacional de Justiça",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2648620"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5633",
+            "ano": 2026,
+            "ementa": "Revoga a Lei nº 15.434, de 16 de junho de 2026, que cria, no âmbito do Conselho Nacional de Justiça, o Departamento de Monitoramento e Fiscalização das Decisões dos Sistemas Internacionais de Direitos Humanos (DDH).",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Autorização)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2648619"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5549",
+            "ano": 2026,
+            "ementa": "Dispõe sobre a autonomia da gestante e da parturiente na escolha informada da via de parto, assegura o acesso à analgesia no parto vaginal, estabelece regras destinadas a impedir incentivos econômicos indevidos na assistência obstétrica, altera as Leis nº 8.080, de 19 de setembro de 1990, e nº 9.656, de 3 de junho de 1998, e dá outras providências",
+            "situacao": "Sem situação informada",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2647489"
+          },
+          {
+            "sigla": "PL",
             "numero": "5168",
             "ano": 2026,
             "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, a Lei nº 8.069, de 13 de julho de 1990, o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, e o Decreto-Lei nº 5.452, de 1º de maio de 1943, para disciplinar a educação domiciliar como forma de cumprimento do dever de educação básica, instituir regime declaratório simplificado, assegurar liberdade pedagógica, avaliação objetiva da aprendizagem, proteção integral do educando e segurança jurídica às famílias.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2644538"
           },
           {
@@ -101939,32 +102076,8 @@ var candidatesData = _root.candidatesData = [
             "numero": "5153",
             "ano": 2026,
             "ementa": "Extingue a modalidade lotérica de apostas de quota fixa, proíbe sua exploração, oferta, promoção e facilitação em território nacional, estabelece medidas para o encerramento das autorizações vigentes, o bloqueio de acesso e a interrupção de fluxos financeiros relacionados à atividade, e dá outras providências.",
-            "situacao": "Sem situação informada",
+            "situacao": "Tramitando em Conjunto",
             "url": "https://www.camara.leg.br/propostas-legislativas/2644371"
-          },
-          {
-            "sigla": "PLP",
-            "numero": "177",
-            "ano": 2026,
-            "ementa": "Autoriza os Estados e o Distrito Federal a legislarem sobre questões específicas relacionadas à imigração, emigração, entrada, extradição e expulsão de estrangeiros, nos termos do art. 22, parágrafo único, da Constituição Federal.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2632842"
-          },
-          {
-            "sigla": "PL",
-            "numero": "2577",
-            "ano": 2026,
-            "ementa": "Concede anistia a pais ou responsáveis que tenham sido investigados, processados, condenados ou penalizados administrativa, civil ou criminalmente pela prática de educação domiciliar (homeschooling), e dá outras providências.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2627428"
-          },
-          {
-            "sigla": "PL",
-            "numero": "1590",
-            "ano": 2026,
-            "ementa": "Concede anistia aos caminhoneiros e motoristas penalizados em decorrência de manifestações ocorridas no território nacional no ano de 2022, e dá outras providências.",
-            "situacao": "Aguardando Parecer",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2613344"
           }
         ],
         "tamanhoGrupo": 105
@@ -101978,7 +102091,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3932",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275982.32,
         "transferenciasEspeciaisPct": 47.45,
@@ -101994,7 +102107,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204369",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 370221.1,
         "tetoAnual": 548058.96,
@@ -102023,7 +102136,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senadora",
@@ -102035,7 +102148,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "240002541931",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SC"
     },
     "status": {
@@ -102045,7 +102158,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SC",
       "idOficial": "204369",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -102084,20 +102197,20 @@ var candidatesData = _root.candidatesData = [
       "ano": 2025
     },
     "salary": {
-      "spendingCeapMonthly": "R$ 43.536,58",
-      "spendingCeapMonthlyNum": 43536.58,
+      "spendingCeapMonthly": "R$ 43.355,72",
+      "spendingCeapMonthlyNum": 43355.72,
       "limitCeapMonthly": "R$ 45.671,58",
       "limitCeapMonthlyNum": 45671.58,
       "spendingPercentage": 95,
-      "savedCeapTotal": "R$ 25.620,00",
+      "savedCeapTotal": "R$ 27.790,36",
       "iprSevero": 76,
       "custoMinuto": "R$ 0,10 / min",
       "iprJustification": "Boa taxa de assiduidade em plenário e atuação expressiva nas redes e em comissões temáticas.",
       "ceapSource": {
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "ano": 2025,
-        "totalAno": 522438.96,
-        "notasFiscais": 492,
+        "totalAno": 520268.6,
+        "notasFiscais": 495,
         "mesesComDespesa": 12,
         "tetoMensalUF": 45671.58,
         "maioresDespesas": [
@@ -102111,10 +102224,10 @@ var candidatesData = _root.candidatesData = [
           },
           {
             "tipo": "PASSAGEM AÉREA - SIGEPA",
-            "valor": 47833.94
+            "valor": 45663.58
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/220559"
       }
@@ -102287,7 +102400,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "220559",
       "nomeParlamentar": "Julia Zanatta",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -102305,7 +102418,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/220559/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 121,
@@ -102318,25 +102431,49 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 81,
+        "valor": 84,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "81 proposições (74 PL, 5 PLP, 2 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "detalhe": "84 proposições (77 PL, 5 PLP, 2 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
         "percentil": 88,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=220559",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
             "sigla": "PL",
+            "numero": "6244",
+            "ano": 2026,
+            "ementa": "Altera os arts. 317 e 333 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e lhe acrescenta o art. 333-A, para tipificar a troca de emendas parlamentares e de outros recursos orçamentários por voto, abstenção, obstrução ou ausência em deliberação legislativa",
+            "situacao": "Aguardando Autorização do Despacho",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2664337"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5867",
+            "ano": 2026,
+            "ementa": "Reconhece a Schützenfest – Festa dos Atiradores, realizada no Município de Jaraguá do Sul, no Estado de Santa Catarina, como manifestação da cultura nacional",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2654303"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5841",
+            "ano": 2026,
+            "ementa": "Reconhece a Schlachtfest, realizada no Município de São Bento do Sul, no Estado de Santa Catarina, como manifestação da cultura nacional.",
+            "situacao": "Aguardando Designação de Relator(a)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2653293"
+          },
+          {
+            "sigla": "PL",
             "numero": "5444",
             "ano": 2026,
             "ementa": "Altera a Lei nº 11.033, de 21 de dezembro de 2004, para atualizar e indexar o limite mensal de isenção do imposto sobre a renda incidente sobre os ganhos líquidos auferidos por pessoa física em bolsa de valores ou em mercado de balcão organizado, estendê-lo a outros ativos financeiros e às operações de day trade, instituir isenção para os ganhos auferidos por pessoa física em investimentos de longo prazo em títulos e valores mobiliários de financiamento da atividade produtiva, e para fixar limites às despesas do Poder Executivo federal com publicidade institucional, diárias, passagens e eventos, como medida de compensação da renúncia de receita.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2646937"
           },
           {
@@ -102344,32 +102481,8 @@ var candidatesData = _root.candidatesData = [
             "numero": "5227",
             "ano": 2026,
             "ementa": "Dispõe sobre a atualização monetária do custo de aquisição de bens e direitos na apuração do ganho de capital das pessoas físicas e das pessoas jurídicas não tributadas com base no lucro real; institui regime opcional de atualização de bens a valor de mercado, com incidência do imposto sobre a renda e da Contribuição Social sobre o Lucro Líquido; e altera as Leis nºs 7.713, de 22 de dezembro de 1988, 9.249, de 26 de dezembro de 1995, 9.430, de 27 de dezembro de 1996, e 13.259, de 16 de março de 2016.",
-            "situacao": "Sem situação informada",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2644883"
-          },
-          {
-            "sigla": "PL",
-            "numero": "5174",
-            "ano": 2026,
-            "ementa": "Proíbe a execução de atividades e de experimentos de campo de modificação da radiação solar no território nacional e nos demais espaços sujeitos à jurisdição brasileira, nos limites do direito internacional, e dá outras providências.",
-            "situacao": "Sem situação informada",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2644551"
-          },
-          {
-            "sigla": "PLP",
-            "numero": "211",
-            "ano": 2026,
-            "ementa": "Altera a Lei Complementar nº 227, de 13 de janeiro de 2026, para vedar o pagamento de remuneração acima do teto constitucional, de jetons e de outras parcelas vinculadas à participação em reuniões, bem como a acumulação de remuneração no âmbito do Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), e para estabelecer limites, transparência e responsabilização em matéria remuneratória.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2639611"
-          },
-          {
-            "sigla": "PL",
-            "numero": "3567",
-            "ano": 2026,
-            "ementa": "Limita o crescimento dos encargos setoriais incidentes sobre as tarifas de energia elétrica, veda a criação, ampliação ou prorrogação de subsídios tarifários sem indicação de fonte orçamentária diversa da tarifa, estabelece obrigações de transparência nas faturas de energia elétrica e altera o art. 13 da Lei nº 10.438, de 26 de abril de 2002.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2638260"
           }
         ],
         "tamanhoGrupo": 105
@@ -102383,7 +102496,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=4401",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37275767.79,
         "transferenciasEspeciaisPct": 48.39,
@@ -102391,17 +102504,17 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 98
       },
       "cotaParlamentar": {
-        "valor": 95.33,
+        "valor": 94.93,
         "unidade": "%",
         "rotulo": "Uso da cota parlamentar (CEAP) em 2025",
-        "detalhe": "R$ 522.438,96 gastos de um teto anual de R$ 548.058,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
-        "percentil": 52,
+        "detalhe": "R$ 520.268,60 gastos de um teto anual de R$ 548.058,96 (12 meses com despesa). Percentil indica ECONOMIA: quanto maior, menos o parlamentar gastou em relação aos pares.",
+        "percentil": 55,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/220559",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
-        "totalAno": 522438.96,
+        "totalAno": 520268.6,
         "tetoAnual": 548058.96,
         "sentidoPercentil": "economia",
         "tamanhoGrupo": 105
@@ -102428,7 +102541,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputada Federal",
@@ -102440,7 +102553,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "240002539378",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SC"
     },
     "status": {
@@ -102450,7 +102563,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "SC",
       "idOficial": "220559",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -102677,7 +102790,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -102689,7 +102802,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "250002546631",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SP"
     },
     "status": {
@@ -102698,7 +102811,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "TSE — Eleições 2022 (eleito)",
       "cargo": "DEPUTADO ESTADUAL",
       "uf": "SP",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -102767,7 +102880,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 66333.88
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/152605"
       }
@@ -102940,7 +103053,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "152605",
       "nomeParlamentar": "Glauber Braga",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -102958,7 +103071,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/152605/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 116,
@@ -102979,7 +103092,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=152605",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
@@ -102989,7 +103102,7 @@ var candidatesData = _root.candidatesData = [
             "numero": "3163",
             "ano": 2026,
             "ementa": "Dispõe sobre a revogação da Lei nº 9.491, de 9 de dezembro de 1997, que “Altera procedimentos relativos ao Programa Nacional de Desestatização, revoga a Lei n° 8.031, de 12 de abril de 1990, e dá outras providências.",
-            "situacao": "Aguardando Designação de Relator(a)",
+            "situacao": "Aguardando Parecer",
             "url": "https://www.camara.leg.br/propostas-legislativas/2633078"
           },
           {
@@ -103028,15 +103141,15 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 18594450.73,
+        "valor": 20090730.71,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 18.594.450,73 pagos (inclui restos a pagar) de R$ 30.314.411,94 empenhados em 21 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "detalhe": "R$ 20.090.730,71 pagos (inclui restos a pagar) de R$ 30.314.411,94 empenhados em 21 emendas de 2025; 0% do empenhado em Transferências Especiais (\"emenda Pix\").",
         "percentil": 2,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=2616",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 30314411.94,
         "transferenciasEspeciaisPct": 0,
@@ -103052,7 +103165,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/152605",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 409753.72,
         "tetoAnual": 498645.24,
@@ -103081,7 +103194,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -103093,7 +103206,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "190002536155",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RJ"
     },
     "status": {
@@ -103103,7 +103216,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "RJ",
       "idOficial": "152605",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -103172,7 +103285,7 @@ var candidatesData = _root.candidatesData = [
             "valor": 22000.57
           }
         ],
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "url": "https://www.camara.leg.br/cotas/Ano-2025.csv.zip",
         "painel": "https://www.camara.leg.br/deputados/204515"
       }
@@ -103345,7 +103458,7 @@ var candidatesData = _root.candidatesData = [
       "fonte": "Câmara dos Deputados",
       "idOficial": "204515",
       "nomeParlamentar": "André Janones",
-      "verificadoEm": "2026-10-10",
+      "verificadoEm": "2026-12-20",
       "situacao": "Exercício",
       "campos": [
         "identidade",
@@ -103363,7 +103476,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — relatório oficial de presença em plenário (Ato da Mesa 191/2017)",
         "url": "https://www.camara.leg.br/deputados/204515/presenca-plenario/2025",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "bruto": {
           "diasComSessao": 91,
@@ -103376,25 +103489,41 @@ var candidatesData = _root.candidatesData = [
         "tamanhoGrupo": 101
       },
       "producaoLegislativa": {
-        "valor": 10,
+        "valor": 12,
         "unidade": "qtd",
         "rotulo": "Proposições como primeiro autor",
-        "detalhe": "10 proposições (9 PL, 1 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
-        "percentil": 20,
+        "detalhe": "12 proposições (10 PL, 2 PLP, 0 PEC) apresentadas como primeiro autor desde fev/2023; 0 transformadas em norma jurídica.",
+        "percentil": 21,
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivos de proposições e autores (dados abertos)",
         "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada?autor=204515",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2026,
         "transformadasEmLei": 0,
         "periodo": "2023-02-01 a hoje",
         "destaques": [
           {
+            "sigla": "PLP",
+            "numero": "323",
+            "ano": 2026,
+            "ementa": "Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para dispor sobre a contribuição das emendas parlamentares ao equilíbrio fiscal.",
+            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2660453"
+          },
+          {
+            "sigla": "PL",
+            "numero": "5592",
+            "ano": 2026,
+            "ementa": "Altera a Lei nº 8.213, de 24 de julho de 1991, para assegurar o pagamento em dobro do abono anual a todos os aposentados do Regime Geral de Previdência Social.",
+            "situacao": "Tramitando em Conjunto",
+            "url": "https://www.camara.leg.br/propostas-legislativas/2648334"
+          },
+          {
             "sigla": "PL",
             "numero": "4767",
             "ano": 2026,
             "ementa": "Altera a Lei nº 14.790, de 29 de dezembro de 2023, e a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para dispor sobre a publicidade da loteria de apostas de quota fixa e para reforçar a responsabilização administrativa, civil e penal por publicidade ilegal.",
-            "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
+            "situacao": "Aguardando Designação de Relator(a)",
             "url": "https://www.camara.leg.br/propostas-legislativas/2641547"
           },
           {
@@ -103412,36 +103541,20 @@ var candidatesData = _root.candidatesData = [
             "ementa": "Altera a Lei nº 10.741, de 1º de outubro de 2003, que “dispõe sobre o Estatuto da Pessoa Idosa e dá outras providências”, para dispor sobre a criação de um programa de saúde mental voltado à população idosa de baixa renda.",
             "situacao": "Aguardando Apreciação pelo Senado Federal",
             "url": "https://www.camara.leg.br/propostas-legislativas/2417172"
-          },
-          {
-            "sigla": "PL",
-            "numero": "126",
-            "ano": 2024,
-            "ementa": "Altera a Lei nº 10.741, de 1º de outubro  de 2003, que “dispõe sobre o Estatuto da  Pessoa Idosa e dá outras providências”, para dispor sobre a criação de programa de saúde mental para cuidadores de pessoas idosas.",
-            "situacao": "Tramitando em Conjunto",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2417171"
-          },
-          {
-            "sigla": "PL",
-            "numero": "124",
-            "ano": 2024,
-            "ementa": "Altera a legislação trabalhista para dispor sobre condições especiais do contrato de trabalho do empregado que dorme no estabelecimento do empregador.",
-            "situacao": "Aguardando Designação de Relator(a)",
-            "url": "https://www.camara.leg.br/propostas-legislativas/2417169"
           }
         ],
         "tamanhoGrupo": 105
       },
       "emendas": {
-        "valor": 33951342.95,
+        "valor": 35937528.04,
         "unidade": "R$",
         "rotulo": "Emendas pagas em 2025",
-        "detalhe": "R$ 33.951.342,95 pagos (inclui restos a pagar) de R$ 37.195.091,18 empenhados em 9 emendas de 2025; 30,15% do empenhado em Transferências Especiais (\"emenda Pix\").",
-        "percentil": 49,
+        "detalhe": "R$ 35.937.528,04 pagos (inclui restos a pagar) de R$ 37.195.091,18 empenhados em 9 emendas de 2025; 30,15% do empenhado em Transferências Especiais (\"emenda Pix\").",
+        "percentil": 65,
         "grupoComparacao": "Deputados federais",
         "fonte": "Portal da Transparência (CGU) — emendas parlamentares",
         "url": "https://portaldatransparencia.gov.br/emendas/consulta?autor=3914",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "empenhado": 37195091.18,
         "transferenciasEspeciaisPct": 30.15,
@@ -103457,7 +103570,7 @@ var candidatesData = _root.candidatesData = [
         "grupoComparacao": "Deputados federais",
         "fonte": "Câmara dos Deputados — arquivo oficial de despesas da CEAP + API de dados abertos (passagens SIGEPA)",
         "url": "https://www.camara.leg.br/deputados/204515",
-        "consultadoEm": "2026-10-10",
+        "consultadoEm": "2026-12-20",
         "ano": 2025,
         "totalAno": 369873.35,
         "tetoAnual": 502638.12,
@@ -103486,7 +103599,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -103498,7 +103611,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "130002539715",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/MG"
     },
     "status": {
@@ -103508,7 +103621,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "DEPUTADO FEDERAL",
       "uf": "MG",
       "idOficial": "204515",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -103735,7 +103848,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "em_exercicio",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Senador",
@@ -103747,7 +103860,7 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "240002541935",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/SC"
     },
     "status": {
@@ -103757,7 +103870,7 @@ var candidatesData = _root.candidatesData = [
       "cargo": "VEREADOR",
       "uf": "RJ",
       "municipio": "Rio de Janeiro",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     }
   },
   {
@@ -103981,7 +104094,7 @@ var candidatesData = _root.candidatesData = [
         "parliamentaryAmendments"
       ],
       "status": "sem_mandato",
-      "atualizadoEm": "2026-10-10"
+      "atualizadoEm": "2026-12-20"
     },
     "tse2026": {
       "cargo": "Deputado Federal",
@@ -103993,14 +104106,14 @@ var candidatesData = _root.candidatesData = [
       "sqCandidato": "190002543092",
       "situacaoCandidatura": "#NE",
       "fonte": "TSE — Candidaturas 2026 (dados abertos)",
-      "consultadoEm": "2026-10-10",
+      "consultadoEm": "2026-12-20",
       "url": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/RJ"
     },
     "status": {
       "situacao": "sem_mandato",
       "mandatoAtual": "Sem mandato eletivo identificado no TSE (2022/2024) nem nas Casas",
       "fonte": "TSE 2022/2024/2026",
-      "verificadoEm": "2026-10-10"
+      "verificadoEm": "2026-12-20"
     },
     "reviewAlerts": [
       {
